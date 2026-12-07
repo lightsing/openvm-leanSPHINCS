@@ -1,0 +1,18 @@
+{
+  "compiled_source_harness_cli_executable_config_corpus_key_hashes_match": true,
+  "all_commands_succeeded": true,
+  "proofs_generated_and_verified": 24,
+  "measured_proofs": 20,
+  "measured_meter_samples": 40,
+  "vm_smoke_commands": 20,
+  "deterministic_instruction_and_cell_counts_across_repeats": true,
+  "unmeasured_proof_batches": [
+    32,
+    128
+  ],
+  "added_post_freeze_helpers": [
+    "audit_auth_results.py",
+    "auth_extend_proofs.py",
+    "render_auth_results.py"
+  ]
+}

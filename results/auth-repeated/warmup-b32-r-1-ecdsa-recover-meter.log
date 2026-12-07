@@ -1,0 +1,25 @@
+$ cargo openvm run --exe /Users/hhq/workspace/openvm-leanSPHINCS/target/auth-guest/openvm/release/auth-guest.vmexe --config /Users/hhq/workspace/openvm-leanSPHINCS/auth-openvm.toml --target-dir /Users/hhq/workspace/openvm-leanSPHINCS/target/auth-keys/1849490d43b52f9c --input /Users/hhq/workspace/openvm-leanSPHINCS/results/auth-repeated/input-ecdsa-recover-b32-valid.json --mode meter
+[1;32mINFO    [0m coset_lde_batch [ 2.89ms | 100.00% ] dims: 9x65536 | added_bits: 1
+[1;32mINFO    [0m execute_metered_cost [ 26.7ms | 100.00% ]
+[1;32mINFO    [0m ｉ [info]: instructions_executed=759564
+Execution output: [151, 16, 222, 108, 168, 32, 57, 65, 123, 146, 172, 155, 232, 181, 62, 70, 64, 57, 253, 168, 10, 59, 145, 142, 64, 217, 156, 196, 171, 125, 23, 235]
+Number of instructions executed: 759564
+Total cost: 147157589
+        0.26 real         0.25 user         0.08 sys
+           595984384  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               47541  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+                 718  involuntary context switches
+          3837778216  instructions retired
+          1165926833  cycles elapsed
+           587760576  peak memory footprint

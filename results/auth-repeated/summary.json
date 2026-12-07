@@ -1,0 +1,876 @@
+{
+  "schema": 1,
+  "statistic": "median/min/max of measured repetitions; warmups excluded",
+  "rows": [
+    {
+      "batch": 1,
+      "scheme": "ecdsa-recover",
+      "phase": "meter",
+      "metrics": {
+        "cli_wall_seconds": {
+          "median": 0.2071672499878332,
+          "min": 0.2015049170004204,
+          "max": 0.29270391701720655,
+          "samples": 5
+        },
+        "internal_meter_seconds": {
+          "median": 0.0009109999999999999,
+          "min": 0.0008759999999999999,
+          "max": 0.00109,
+          "samples": 5
+        },
+        "peak_rss_bytes": {
+          "median": 596475904,
+          "min": 596099072,
+          "max": 599408640,
+          "samples": 5
+        },
+        "instructions": {
+          "median": 24577,
+          "min": 24577,
+          "max": 24577,
+          "samples": 5
+        },
+        "estimated_trace_cells": {
+          "median": 4783497,
+          "min": 4783497,
+          "max": 4783497,
+          "samples": 5
+        },
+        "instructions_per_signature": {
+          "median": 24577.0,
+          "min": 24577.0,
+          "max": 24577.0,
+          "samples": 5
+        },
+        "estimated_trace_cells_per_signature": {
+          "median": 4783497.0,
+          "min": 4783497.0,
+          "max": 4783497.0,
+          "samples": 5
+        }
+      }
+    },
+    {
+      "batch": 1,
+      "scheme": "ecdsa-recover",
+      "phase": "prove",
+      "metrics": {
+        "cli_wall_seconds": {
+          "median": 6.385316416970454,
+          "min": 6.1829377909889445,
+          "max": 7.669933874974959,
+          "samples": 5
+        },
+        "internal_app_prove_seconds": {
+          "median": 1.74,
+          "min": 1.32,
+          "max": 2.23,
+          "samples": 5
+        },
+        "peak_rss_bytes": {
+          "median": 2067415040,
+          "min": 2064859136,
+          "max": 2073477120,
+          "samples": 5
+        },
+        "proof_bytes": {
+          "median": 11226929,
+          "min": 11226929,
+          "max": 11226929,
+          "samples": 5
+        },
+        "segments": {
+          "median": 1,
+          "min": 1,
+          "max": 1,
+          "samples": 5
+        }
+      }
+    },
+    {
+      "batch": 1,
+      "scheme": "ecdsa-recover",
+      "phase": "pure",
+      "metrics": {
+        "cli_wall_seconds": {
+          "median": 0.05456750001758337,
+          "min": 0.05254950001835823,
+          "max": 0.1155772500205785,
+          "samples": 5
+        },
+        "internal_execute_seconds": {
+          "median": 0.000856,
+          "min": 0.0008129999999999999,
+          "max": 0.000914,
+          "samples": 5
+        },
+        "peak_rss_bytes": {
+          "median": 48103424,
+          "min": 48070656,
+          "max": 48218112,
+          "samples": 5
+        }
+      }
+    },
+    {
+      "batch": 1,
+      "scheme": "ecdsa-recover",
+      "phase": "verify",
+      "metrics": {
+        "cli_wall_seconds": {
+          "median": 1.4006059580715373,
+          "min": 1.3701877079438418,
+          "max": 1.504279165994376,
+          "samples": 5
+        },
+        "peak_rss_bytes": {
+          "median": 35143680,
+          "min": 35110912,
+          "max": 35176448,
+          "samples": 5
+        },
+        "proof_bytes": {
+          "median": 11226929,
+          "min": 11226929,
+          "max": 11226929,
+          "samples": 5
+        }
+      }
+    },
+    {
+      "batch": 1,
+      "scheme": "leansphincs-full-native",
+      "phase": "meter",
+      "metrics": {
+        "cli_wall_seconds": {
+          "median": 0.22075379104353487,
+          "min": 0.20763208309654146,
+          "max": 0.26147833303548396,
+          "samples": 5
+        },
+        "internal_meter_seconds": {
+          "median": 0.000605,
+          "min": 0.0005949999999999999,
+          "max": 0.0006569999999999999,
+          "samples": 5
+        },
+        "peak_rss_bytes": {
+          "median": 596262912,
+          "min": 596082688,
+          "max": 596623360,
+          "samples": 5
+        },
+        "instructions": {
+          "median": 108640,
+          "min": 108640,
+          "max": 108640,
+          "samples": 5
+        },
+        "estimated_trace_cells": {
+          "median": 62156044,
+          "min": 62156044,
+          "max": 62156044,
+          "samples": 5
+        },
+        "instructions_per_signature": {
+          "median": 108640.0,
+          "min": 108640.0,
+          "max": 108640.0,
+          "samples": 5
+        },
+        "estimated_trace_cells_per_signature": {
+          "median": 62156044.0,
+          "min": 62156044.0,
+          "max": 62156044.0,
+          "samples": 5
+        }
+      }
+    },
+    {
+      "batch": 1,
+      "scheme": "leansphincs-full-native",
+      "phase": "prove",
+      "metrics": {
+        "cli_wall_seconds": {
+          "median": 5.946446832967922,
+          "min": 5.7843884578906,
+          "max": 7.319794374983758,
+          "samples": 5
+        },
+        "internal_app_prove_seconds": {
+          "median": 2.97,
+          "min": 2.78,
+          "max": 4.02,
+          "samples": 5
+        },
+        "peak_rss_bytes": {
+          "median": 2736193536,
+          "min": 2729345024,
+          "max": 2740813824,
+          "samples": 5
+        },
+        "proof_bytes": {
+          "median": 6824537,
+          "min": 6824537,
+          "max": 6824537,
+          "samples": 5
+        },
+        "segments": {
+          "median": 1,
+          "min": 1,
+          "max": 1,
+          "samples": 5
+        }
+      }
+    },
+    {
+      "batch": 1,
+      "scheme": "leansphincs-full-native",
+      "phase": "pure",
+      "metrics": {
+        "cli_wall_seconds": {
+          "median": 0.05834395799320191,
+          "min": 0.05292899999767542,
+          "max": 0.06292408402077854,
+          "samples": 5
+        },
+        "internal_execute_seconds": {
+          "median": 0.00044699999999999997,
+          "min": 0.000415,
+          "max": 0.000536,
+          "samples": 5
+        },
+        "peak_rss_bytes": {
+          "median": 48021504,
+          "min": 47955968,
+          "max": 48136192,
+          "samples": 5
+        }
+      }
+    },
+    {
+      "batch": 1,
+      "scheme": "leansphincs-full-native",
+      "phase": "verify",
+      "metrics": {
+        "cli_wall_seconds": {
+          "median": 0.8480662920046598,
+          "min": 0.8448358329478651,
+          "max": 0.9146242919377983,
+          "samples": 5
+        },
+        "peak_rss_bytes": {
+          "median": 29671424,
+          "min": 29622272,
+          "max": 29671424,
+          "samples": 5
+        },
+        "proof_bytes": {
+          "median": 6824537,
+          "min": 6824537,
+          "max": 6824537,
+          "samples": 5
+        }
+      }
+    },
+    {
+      "batch": 8,
+      "scheme": "ecdsa-recover",
+      "phase": "meter",
+      "metrics": {
+        "cli_wall_seconds": {
+          "median": 0.22302737494464964,
+          "min": 0.20685516705270857,
+          "max": 0.23373425006866455,
+          "samples": 5
+        },
+        "internal_meter_seconds": {
+          "median": 0.0069299999999999995,
+          "min": 0.006500000000000001,
+          "max": 0.007030000000000001,
+          "samples": 5
+        },
+        "peak_rss_bytes": {
+          "median": 596230144,
+          "min": 595886080,
+          "max": 596328448,
+          "samples": 5
+        },
+        "instructions": {
+          "median": 190659,
+          "min": 190659,
+          "max": 190659,
+          "samples": 5
+        },
+        "estimated_trace_cells": {
+          "median": 36943589,
+          "min": 36943589,
+          "max": 36943589,
+          "samples": 5
+        },
+        "instructions_per_signature": {
+          "median": 23832.375,
+          "min": 23832.375,
+          "max": 23832.375,
+          "samples": 5
+        },
+        "estimated_trace_cells_per_signature": {
+          "median": 4617948.625,
+          "min": 4617948.625,
+          "max": 4617948.625,
+          "samples": 5
+        }
+      }
+    },
+    {
+      "batch": 8,
+      "scheme": "ecdsa-recover",
+      "phase": "prove",
+      "metrics": {
+        "cli_wall_seconds": {
+          "median": 7.308582791010849,
+          "min": 6.7773351250216365,
+          "max": 7.747793290996924,
+          "samples": 5
+        },
+        "internal_app_prove_seconds": {
+          "median": 2.25,
+          "min": 1.99,
+          "max": 2.76,
+          "samples": 5
+        },
+        "peak_rss_bytes": {
+          "median": 2331672576,
+          "min": 2330066944,
+          "max": 2352152576,
+          "samples": 5
+        },
+        "proof_bytes": {
+          "median": 11226929,
+          "min": 11226929,
+          "max": 11226929,
+          "samples": 5
+        },
+        "segments": {
+          "median": 1,
+          "min": 1,
+          "max": 1,
+          "samples": 5
+        }
+      }
+    },
+    {
+      "batch": 8,
+      "scheme": "ecdsa-recover",
+      "phase": "pure",
+      "metrics": {
+        "cli_wall_seconds": {
+          "median": 0.060400792048312724,
+          "min": 0.05768633296247572,
+          "max": 0.06586858292575926,
+          "samples": 5
+        },
+        "internal_execute_seconds": {
+          "median": 0.00631,
+          "min": 0.0061600000000000005,
+          "max": 0.00659,
+          "samples": 5
+        },
+        "peak_rss_bytes": {
+          "median": 47972352,
+          "min": 47923200,
+          "max": 48005120,
+          "samples": 5
+        }
+      }
+    },
+    {
+      "batch": 8,
+      "scheme": "ecdsa-recover",
+      "phase": "verify",
+      "metrics": {
+        "cli_wall_seconds": {
+          "median": 1.4577813749201596,
+          "min": 1.3843758329749107,
+          "max": 1.5016254159854725,
+          "samples": 5
+        },
+        "peak_rss_bytes": {
+          "median": 35127296,
+          "min": 35110912,
+          "max": 35176448,
+          "samples": 5
+        },
+        "proof_bytes": {
+          "median": 11226929,
+          "min": 11226929,
+          "max": 11226929,
+          "samples": 5
+        }
+      }
+    },
+    {
+      "batch": 8,
+      "scheme": "leansphincs-full-native",
+      "phase": "meter",
+      "metrics": {
+        "cli_wall_seconds": {
+          "median": 0.21294050000142306,
+          "min": 0.20765945804305375,
+          "max": 0.27058716700412333,
+          "samples": 5
+        },
+        "internal_meter_seconds": {
+          "median": 0.00454,
+          "min": 0.0044800000000000005,
+          "max": 0.00471,
+          "samples": 5
+        },
+        "peak_rss_bytes": {
+          "median": 596656128,
+          "min": 596443136,
+          "max": 596951040,
+          "samples": 5
+        },
+        "instructions": {
+          "median": 865779,
+          "min": 865779,
+          "max": 865779,
+          "samples": 5
+        },
+        "estimated_trace_cells": {
+          "median": 496255525,
+          "min": 496255525,
+          "max": 496255525,
+          "samples": 5
+        },
+        "instructions_per_signature": {
+          "median": 108222.375,
+          "min": 108222.375,
+          "max": 108222.375,
+          "samples": 5
+        },
+        "estimated_trace_cells_per_signature": {
+          "median": 62031940.625,
+          "min": 62031940.625,
+          "max": 62031940.625,
+          "samples": 5
+        }
+      }
+    },
+    {
+      "batch": 8,
+      "scheme": "leansphincs-full-native",
+      "phase": "prove",
+      "metrics": {
+        "cli_wall_seconds": {
+          "median": 40.63150916597806,
+          "min": 39.07272204197943,
+          "max": 45.46778679196723,
+          "samples": 5
+        },
+        "internal_app_prove_seconds": {
+          "median": 20.2,
+          "min": 19.5,
+          "max": 25.4,
+          "samples": 5
+        },
+        "peak_rss_bytes": {
+          "median": 2848899072,
+          "min": 2841985024,
+          "max": 2854895616,
+          "samples": 5
+        },
+        "proof_bytes": {
+          "median": 47198615,
+          "min": 47198615,
+          "max": 47198615,
+          "samples": 5
+        },
+        "segments": {
+          "median": 7,
+          "min": 7,
+          "max": 7,
+          "samples": 5
+        }
+      }
+    },
+    {
+      "batch": 8,
+      "scheme": "leansphincs-full-native",
+      "phase": "pure",
+      "metrics": {
+        "cli_wall_seconds": {
+          "median": 0.05994979199022055,
+          "min": 0.055852332967333496,
+          "max": 0.09357379097491503,
+          "samples": 5
+        },
+        "internal_execute_seconds": {
+          "median": 0.0033900000000000002,
+          "min": 0.00334,
+          "max": 0.00348,
+          "samples": 5
+        },
+        "peak_rss_bytes": {
+          "median": 48070656,
+          "min": 47923200,
+          "max": 48185344,
+          "samples": 5
+        }
+      }
+    },
+    {
+      "batch": 8,
+      "scheme": "leansphincs-full-native",
+      "phase": "verify",
+      "metrics": {
+        "cli_wall_seconds": {
+          "median": 5.871355707990006,
+          "min": 5.701793708954938,
+          "max": 6.060245917062275,
+          "samples": 5
+        },
+        "peak_rss_bytes": {
+          "median": 77742080,
+          "min": 77709312,
+          "max": 77807616,
+          "samples": 5
+        },
+        "proof_bytes": {
+          "median": 47198615,
+          "min": 47198615,
+          "max": 47198615,
+          "samples": 5
+        }
+      }
+    },
+    {
+      "batch": 32,
+      "scheme": "ecdsa-recover",
+      "phase": "meter",
+      "metrics": {
+        "cli_wall_seconds": {
+          "median": 0.25421283300966024,
+          "min": 0.24424162495415658,
+          "max": 0.28424841596279293,
+          "samples": 5
+        },
+        "internal_meter_seconds": {
+          "median": 0.0269,
+          "min": 0.0263,
+          "max": 0.027800000000000002,
+          "samples": 5
+        },
+        "peak_rss_bytes": {
+          "median": 596197376,
+          "min": 596049920,
+          "max": 596312064,
+          "samples": 5
+        },
+        "instructions": {
+          "median": 759564,
+          "min": 759564,
+          "max": 759564,
+          "samples": 5
+        },
+        "estimated_trace_cells": {
+          "median": 147157589,
+          "min": 147157589,
+          "max": 147157589,
+          "samples": 5
+        },
+        "instructions_per_signature": {
+          "median": 23736.375,
+          "min": 23736.375,
+          "max": 23736.375,
+          "samples": 5
+        },
+        "estimated_trace_cells_per_signature": {
+          "median": 4598674.65625,
+          "min": 4598674.65625,
+          "max": 4598674.65625,
+          "samples": 5
+        }
+      }
+    },
+    {
+      "batch": 32,
+      "scheme": "ecdsa-recover",
+      "phase": "pure",
+      "metrics": {
+        "cli_wall_seconds": {
+          "median": 0.08439345797523856,
+          "min": 0.08091283310204744,
+          "max": 0.08770545898005366,
+          "samples": 5
+        },
+        "internal_execute_seconds": {
+          "median": 0.025500000000000002,
+          "min": 0.0252,
+          "max": 0.026000000000000002,
+          "samples": 5
+        },
+        "peak_rss_bytes": {
+          "median": 48005120,
+          "min": 47939584,
+          "max": 48037888,
+          "samples": 5
+        }
+      }
+    },
+    {
+      "batch": 32,
+      "scheme": "leansphincs-full-native",
+      "phase": "meter",
+      "metrics": {
+        "cli_wall_seconds": {
+          "median": 0.24080329202115536,
+          "min": 0.23467375000473112,
+          "max": 0.26468837494030595,
+          "samples": 5
+        },
+        "internal_meter_seconds": {
+          "median": 0.0182,
+          "min": 0.0178,
+          "max": 0.0195,
+          "samples": 5
+        },
+        "peak_rss_bytes": {
+          "median": 597229568,
+          "min": 597164032,
+          "max": 597295104,
+          "samples": 5
+        },
+        "instructions": {
+          "median": 3461556,
+          "min": 3461556,
+          "max": 3461556,
+          "samples": 5
+        },
+        "estimated_trace_cells": {
+          "median": 1984586329,
+          "min": 1984586329,
+          "max": 1984586329,
+          "samples": 5
+        },
+        "instructions_per_signature": {
+          "median": 108173.625,
+          "min": 108173.625,
+          "max": 108173.625,
+          "samples": 5
+        },
+        "estimated_trace_cells_per_signature": {
+          "median": 62018322.78125,
+          "min": 62018322.78125,
+          "max": 62018322.78125,
+          "samples": 5
+        }
+      }
+    },
+    {
+      "batch": 32,
+      "scheme": "leansphincs-full-native",
+      "phase": "pure",
+      "metrics": {
+        "cli_wall_seconds": {
+          "median": 0.0742822919273749,
+          "min": 0.07210158300586045,
+          "max": 0.08418095810338855,
+          "samples": 5
+        },
+        "internal_execute_seconds": {
+          "median": 0.0136,
+          "min": 0.0135,
+          "max": 0.0165,
+          "samples": 5
+        },
+        "peak_rss_bytes": {
+          "median": 48726016,
+          "min": 48660480,
+          "max": 48758784,
+          "samples": 5
+        }
+      }
+    },
+    {
+      "batch": 128,
+      "scheme": "ecdsa-recover",
+      "phase": "meter",
+      "metrics": {
+        "cli_wall_seconds": {
+          "median": 0.32711616600863636,
+          "min": 0.31010925001464784,
+          "max": 0.3502626669360325,
+          "samples": 5
+        },
+        "internal_meter_seconds": {
+          "median": 0.105,
+          "min": 0.10200000000000001,
+          "max": 0.105,
+          "samples": 5
+        },
+        "peak_rss_bytes": {
+          "median": 596148224,
+          "min": 596066304,
+          "max": 596475904,
+          "samples": 5
+        },
+        "instructions": {
+          "median": 3035184,
+          "min": 3035184,
+          "max": 3035184,
+          "samples": 5
+        },
+        "estimated_trace_cells": {
+          "median": 588013589,
+          "min": 588013589,
+          "max": 588013589,
+          "samples": 5
+        },
+        "instructions_per_signature": {
+          "median": 23712.375,
+          "min": 23712.375,
+          "max": 23712.375,
+          "samples": 5
+        },
+        "estimated_trace_cells_per_signature": {
+          "median": 4593856.1640625,
+          "min": 4593856.1640625,
+          "max": 4593856.1640625,
+          "samples": 5
+        }
+      }
+    },
+    {
+      "batch": 128,
+      "scheme": "ecdsa-recover",
+      "phase": "pure",
+      "metrics": {
+        "cli_wall_seconds": {
+          "median": 0.15844295895658433,
+          "min": 0.1565184589708224,
+          "max": 0.19708125002216548,
+          "samples": 5
+        },
+        "internal_execute_seconds": {
+          "median": 0.1,
+          "min": 0.0993,
+          "max": 0.132,
+          "samples": 5
+        },
+        "peak_rss_bytes": {
+          "median": 48119808,
+          "min": 48054272,
+          "max": 48250880,
+          "samples": 5
+        }
+      }
+    },
+    {
+      "batch": 128,
+      "scheme": "leansphincs-full-native",
+      "phase": "meter",
+      "metrics": {
+        "cli_wall_seconds": {
+          "median": 0.3191561669809744,
+          "min": 0.29704395902808756,
+          "max": 0.35538929200265557,
+          "samples": 5
+        },
+        "internal_meter_seconds": {
+          "median": 0.0724,
+          "min": 0.0721,
+          "max": 0.116,
+          "samples": 5
+        },
+        "peak_rss_bytes": {
+          "median": 600260608,
+          "min": 600162304,
+          "max": 603258880,
+          "samples": 5
+        },
+        "instructions": {
+          "median": 13844664,
+          "min": 13844664,
+          "max": 13844664,
+          "samples": 5
+        },
+        "estimated_trace_cells": {
+          "median": 7937909545,
+          "min": 7937909545,
+          "max": 7937909545,
+          "samples": 5
+        },
+        "instructions_per_signature": {
+          "median": 108161.4375,
+          "min": 108161.4375,
+          "max": 108161.4375,
+          "samples": 5
+        },
+        "estimated_trace_cells_per_signature": {
+          "median": 62014918.3203125,
+          "min": 62014918.3203125,
+          "max": 62014918.3203125,
+          "samples": 5
+        }
+      }
+    },
+    {
+      "batch": 128,
+      "scheme": "leansphincs-full-native",
+      "phase": "pure",
+      "metrics": {
+        "cli_wall_seconds": {
+          "median": 0.11919441598001868,
+          "min": 0.11276612500660121,
+          "max": 0.12401475000660866,
+          "samples": 5
+        },
+        "internal_execute_seconds": {
+          "median": 0.0531,
+          "min": 0.0523,
+          "max": 0.058100000000000006,
+          "samples": 5
+        },
+        "peak_rss_bytes": {
+          "median": 54198272,
+          "min": 54149120,
+          "max": 54345728,
+          "samples": 5
+        }
+      }
+    }
+  ],
+  "ratios": [
+    {
+      "batch": 1,
+      "direction": "leansphincs-full-native / ecdsa-recover",
+      "instructions_ratio": 4.420393050412987,
+      "estimated_trace_cells_ratio": 12.993850314947412,
+      "cli_wall_seconds_ratio": 0.9312689371452079,
+      "internal_app_prove_seconds_ratio": 1.7068965517241381
+    },
+    {
+      "batch": 8,
+      "direction": "leansphincs-full-native / ecdsa-recover",
+      "instructions_ratio": 4.54098154296414,
+      "estimated_trace_cells_ratio": 13.432791410709989,
+      "cli_wall_seconds_ratio": 5.559423807301267,
+      "internal_app_prove_seconds_ratio": 8.977777777777778
+    },
+    {
+      "batch": 32,
+      "direction": "leansphincs-full-native / ecdsa-recover",
+      "instructions_ratio": 4.557293394631657,
+      "estimated_trace_cells_ratio": 13.486129682377442
+    },
+    {
+      "batch": 128,
+      "direction": "leansphincs-full-native / ecdsa-recover",
+      "instructions_ratio": 4.561391994686319,
+      "estimated_trace_cells_ratio": 13.499534183384323
+    }
+  ]
+}

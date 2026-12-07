@@ -1,0 +1,22 @@
+$ cargo openvm run --exe /Users/hhq/workspace/openvm-leanSPHINCS/target/auth-guest/openvm/release/auth-guest.vmexe --config /Users/hhq/workspace/openvm-leanSPHINCS/auth-openvm.toml --target-dir /Users/hhq/workspace/openvm-leanSPHINCS/target/auth-keys/1849490d43b52f9c --input /Users/hhq/workspace/openvm-leanSPHINCS/results/auth-preflight/input-ecdsa-recover-b8-invalid-identity-prefix.json
+[1;32mINFO    [0m execute_e1 [ 37.1µs | 100.00% ]
+[1;32mINFO    [0m ｉ [info]: instructions_executed=5232
+Execution output: [4, 130, 231, 137, 33, 52, 49, 36, 210, 223, 56, 46, 118, 48, 246, 6, 151, 140, 37, 29, 52, 93, 105, 60, 187, 52, 54, 16, 0, 144, 75, 236]
+        0.05 real         0.03 user         0.01 sys
+            48201728  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                6631  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+                 160  involuntary context switches
+           545901879  instructions retired
+           171776450  cycles elapsed
+            39469584  peak memory footprint

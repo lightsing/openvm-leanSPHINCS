@@ -1,0 +1,21 @@
+$ cargo openvm verify app --app-vk /Users/hhq/workspace/openvm-leanSPHINCS/target/auth-keys/1849490d43b52f9c/openvm/app.vk --proof /Users/hhq/workspace/openvm-leanSPHINCS/results/auth-repeated/measured-b8-r0-leansphincs-full-native.app.proof
+Verifying application proof at /Users/hhq/workspace/openvm-leanSPHINCS/results/auth-repeated/measured-b8-r0-leansphincs-full-native.app.proof
+Proof verified successfully!
+        5.94 real         2.42 user         3.34 sys
+            77725696  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                8020  page reclaims
+                 373  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   1  voluntary context switches
+                1429  involuntary context switches
+         72326642368  instructions retired
+         20933338787  cycles elapsed
+            70124048  peak memory footprint

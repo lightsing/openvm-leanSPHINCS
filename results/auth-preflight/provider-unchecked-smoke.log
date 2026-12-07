@@ -1,0 +1,22 @@
+$ cargo openvm run --exe /Users/hhq/workspace/openvm-leanSPHINCS/target/auth-guest/openvm/release/auth-provider-smoke.vmexe --config /Users/hhq/workspace/openvm-leanSPHINCS/auth-openvm.toml --input /Users/hhq/workspace/openvm-leanSPHINCS/results/auth-preflight/input-ecdsa-recover-b8-valid.json
+[1;32mINFO    [0m execute_e1 [ 20.1ms | 100.00% ]
+[1;32mINFO    [0m ｉ [info]: instructions_executed=580089
+Execution output: [90, 90, 90, 90, 90, 90, 90, 90, 90, 90, 90, 90, 90, 90, 90, 90, 90, 90, 90, 90, 90, 90, 90, 90, 90, 90, 90, 90, 90, 90, 90, 90]
+        0.07 real         0.05 user         0.01 sys
+            47939584  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                6635  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+                 282  involuntary context switches
+           749240538  instructions retired
+           236402503  cycles elapsed
+            39223848  peak memory footprint

@@ -1,0 +1,28 @@
+[package]
+name = "auth-guest"
+version = "0.1.0"
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[dependencies]
+auth-core = { path = "../crates/auth-core" }
+alloy-primitives = { workspace = true, features = ["native-keccak"] }
+openvm = { git = "https://github.com/openvm-org/openvm.git", tag = "v1.7.0", default-features = false, features = ["std", "getrandom-unsupported"] }
+openvm-keccak256-guest = { git = "https://github.com/openvm-org/openvm.git", tag = "v1.7.0" }
+openvm-algebra-guest = { git = "https://github.com/openvm-org/openvm.git", tag = "v1.7.0" }
+openvm-ecc-guest = { git = "https://github.com/openvm-org/openvm.git", tag = "v1.7.0" }
+openvm-k256 = { git = "https://github.com/openvm-org/openvm.git", tag = "v1.7.0", package = "k256", features = ["std"] }
+
+[[bin]]
+name = "auth-guest"
+path = "src/main.rs"
+
+[[bin]]
+name = "auth-provider-smoke"
+path = "src/provider_smoke.rs"
+
+[dependencies.alloy-consensus]
+version = "=1.8.2"
+default-features = false
+features = ["std", "k256", "crypto-backend"]

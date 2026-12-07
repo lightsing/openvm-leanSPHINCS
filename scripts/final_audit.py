@@ -1,74 +1,47 @@
 #!/usr/bin/env python3
-"""Record final source/CLI identity and strengthened audits without changing raw logs."""
-from datetime import datetime, timezone
+"""Strict READ-ONLY audit of the historical lean-only snapshot and saved evidence.
+
+The current workspace has evolved. Resolve source identities against the original
+publication commit, never claim new code matches old measured inputs, and never
+rewrite old raw logs/metadata or final-source-audit.json.
+"""
 import hashlib
 import json
-import os
 from pathlib import Path
-import shutil
 import subprocess
-import sys
 
 ROOT = Path(__file__).resolve().parents[1]
-FOLDERS = ('initial', 'batch8-meter', 'batch8-full-native')
+HISTORICAL_COMMIT = 'c9cfcf35d0cb4c2ac8b1973cb426652fd3b0048f'
 
 
-def sha(path):
-    return hashlib.sha256(path.read_bytes()).hexdigest()
+def original(name):
+    return subprocess.check_output(['git','show',f'{HISTORICAL_COMMIT}:{name}'],cwd=ROOT)
 
 
-def write(path, data):
-    path.write_text(json.dumps(data, indent=2) + '\n')
+def digest(data):
+    return hashlib.sha256(data).hexdigest()
 
 
 def main():
-    binary = Path(shutil.which('cargo-openvm')).resolve()
-    cargo_receipts = Path(os.environ.get('CARGO_HOME', Path.home() / '.cargo')) / '.crates2.json'
-    receipts = []
-    if cargo_receipts.exists():
-        installs = json.loads(cargo_receipts.read_text()).get('installs', {})
-        for name, receipt in installs.items():
-            if name.startswith('cargo-openvm '):
-                selected = {key: receipt[key] for key in ('bins', 'features', 'all_features', 'no_default_features', 'profile', 'target', 'rustc') if key in receipt}
-                receipts.append({'package': name, 'receipt': selected})
-    write(ROOT / 'results/cli-build-receipt.json', {
-        'binary_sha256': sha(binary),
-        'version': subprocess.check_output(['cargo', 'openvm', '--version'], cwd=ROOT, text=True).strip(),
-        'sanitized_cargo_install_receipts': receipts,
-        'pinned_default_features_when_defaults_enabled': ['parallel', 'jemalloc', 'evm-verify', 'metrics'],
-    })
-    for mode in ('software', 'native-hook', 'full-native'):
-        elf = ROOT / 'target/guests' / mode / 'riscv32im-risc0-zkvm-elf/release/leansphincs-guest'
-        output = subprocess.check_output([sys.executable, ROOT / 'scripts/audit_elf.py', elf, '--mode', mode], cwd=ROOT, text=True)
-        result = json.loads(output)
-        raw_log = (ROOT / 'results/initial' / f'{mode}-elf-audit.log').read_text()
-        original = json.loads(raw_log[raw_log.index('{'):])
-        assert result['elf_sha256'] == original['elf_sha256'], 'guest ELF changed after timing'
-        write(ROOT / 'results/initial' / f'{mode}-final-elf-audit.json', result)
-    source_hashes = {}
-    for folder, dirs, files in os.walk(ROOT):
-        dirs[:] = [name for name in dirs if name not in ('.git', 'target', 'results', '__pycache__')]
-        for name in files:
-            path = Path(folder) / name
-            if name != '.DS_Store':
-                source_hashes[str(path.relative_to(ROOT))] = sha(path)
-    comparisons = {}
-    for name in FOLDERS:
-        folder = ROOT / 'results' / name
-        metadata = json.loads((folder / 'metadata.json').read_text())
-        changed = [file for file, old in metadata['source_sha256'].items() if source_hashes.get(file) != old]
-        assert set(changed) <= {'scripts/audit_elf.py'}, changed
-        assert metadata['cargo_lock_sha256'] == sha(ROOT / 'Cargo.lock')
-        assert metadata['config_sha256'] == sha(ROOT / 'openvm.toml')
-        comparisons[name] = {'changed_existing_source_files': changed,
-                             'compiled_source_manifest_lock_config_unchanged': True}
-    write(ROOT / 'results/final-source-audit.json', {
-        'checked_utc': datetime.now(timezone.utc).isoformat(),
-        'source_sha256': source_hashes, 'comparisons_to_measurement_metadata': comparisons,
-        'note': 'Audit helper enforcement/documentation added after initial timings. Raw measurement/audit logs preserved. No compiled code changed.',
-    })
-    print('Final ELF hashes, software-permutation differential, compiled inputs and CLI receipt checked.')
+    final = json.loads(original('results/final-source-audit.json'))
+    for name, expected in final['source_sha256'].items():
+        assert digest(original(name)) == expected, f'historical source mismatch: {name}'
+    for folder in ('initial','batch8-meter','batch8-full-native'):
+        metadata=json.loads(original(f'results/{folder}/metadata.json'))
+        for name, expected in metadata['source_sha256'].items():
+            if name=='scripts/audit_elf.py' and folder=='initial':
+                # The exact pre-strengthening helper was not committed; the
+                # publication's final audit explicitly records this exception.
+                assert final['comparisons_to_measurement_metadata'][folder]['changed_existing_source_files']==[name]
+                continue
+            assert digest(original(name))==expected, f'historical measured source mismatch: {name}'
+        assert digest(original('Cargo.lock'))==metadata['cargo_lock_sha256']
+        assert digest(original('openvm.toml'))==metadata['config_sha256']
+    tracked=subprocess.check_output(['git','ls-tree','-r','--name-only',HISTORICAL_COMMIT,'results'],cwd=ROOT,text=True).splitlines()
+    for name in tracked:
+        if name=='results/README.md':continue  # index can describe new experiments
+        assert (ROOT/name).read_bytes()==original(name), f'historical evidence modified: {name}'
+    print(f'Historical source/evidence verified against {HISTORICAL_COMMIT}; no claim about current source identity.')
 
 
-if __name__ == '__main__':
-    main()
+if __name__=='__main__':main()

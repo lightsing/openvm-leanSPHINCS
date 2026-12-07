@@ -1,0 +1,12 @@
+{
+  "repository": "https://github.com/DogeOS69/scroll-zkvm-prover",
+  "revision": "09660efa1706c25f52e443fbe8b1976c3cad90bf",
+  "source_sha256": {
+    "crates/types/chunk/src/crypto.rs": "bee2ad06c91d90da9e3f94dd886b5377c3b636f3d6f90f4b677c7cf890cca2a0",
+    "crates/types/chunk/src/crypto/secp256k1.rs": "c3e3fc1ce3a2adc22eaedfad4dd88f42d79bbcf7c7f6c6809a801c358cc57c83",
+    "crates/circuits/chunk-circuit/openvm.toml": "6b12a340566f0b70fd6c754e481267aeaf551d4d123aeecf73fdf6f4a48c9cd2"
+  },
+  "license": "MIT",
+  "ancestry": "axiom-crypto/revm v75-openvm crates/precompile/src/secp256k1/openvm_k256.rs (as attributed upstream)",
+  "upstream_repository": "https://github.com/scroll-tech/zkvm-prover"
+}

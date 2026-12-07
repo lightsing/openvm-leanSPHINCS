@@ -1,5 +1,5 @@
 [workspace]
-members = ["vendor/lean-sphincs", "crates/bench-core", "guest"]
+members = ["vendor/lean-sphincs", "crates/bench-core", "guest", "crates/auth-core", "crates/auth-fixtures", "auth-guest"]
 default-members = ["vendor/lean-sphincs", "crates/bench-core"]
 resolver = "3"
 
@@ -28,3 +28,6 @@ redundant_clone = "warn"
 lto = "thin"
 codegen-units = 1
 panic = "abort"
+
+[patch.crates-io]
+alloy-primitives = { git = "https://github.com/alloy-rs/core", rev = "70a63bd609da78dcf03e593ae772fec883ce7768" }

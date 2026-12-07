@@ -1,0 +1,134 @@
+{
+  "schema": 1,
+  "frozen_utc": "2026-12-07T09:06:56.252662+00:00",
+  "source_sha256": {
+    "Cargo.lock": "dbdeb96dca7e66eddc87d48e46b52f4c753014957a020f9a1010b0ec89e09517",
+    "Cargo.toml": "963895f56690a46f9ee2ef70fcdaee274a2d370a83ba07ff99a7af14f57412d1",
+    "auth-guest/Cargo.toml": "816e986a4ba17816ffba233b8b0e9b0d74210a3d5b2968a21471c4e45d31983e",
+    "auth-guest/openvm_init.rs": "9819b9fca13111bf078f76cbef2bc8f85362a7558e45b97757fd13ac9ce23ed4",
+    "auth-guest/src/main.rs": "84fce7e71c2858eed56a3a06b8b45fdda55a6827e8427f3bb9021096683a3dd5",
+    "auth-guest/src/provider_smoke.rs": "08df06888dfabd1371bbda5b4300fe0104b8062b1d39728c776f0b2a82be96e6",
+    "auth-openvm.toml": "1849490d43b52f9cb0ccc2b0b51f1baa4d39c4a353f8137a888d6737e8392f81",
+    "crates/auth-core/Cargo.toml": "e2bdc58f9b097bbf0ee069be4a6280ed33649407f832de5f736d3e66dd7b0663",
+    "crates/auth-core/src/lib.rs": "98e2ef3aece1e9cc8c75ef611518ad290e0d8274188f4ac483d47bf87ad63bf2",
+    "crates/auth-core/src/provider/mod.rs": "3169b127e37e094fae985b20b4345335248f7f7ccc6cdb335124b19bff048372",
+    "crates/auth-core/src/provider/secp256k1.rs": "85eaf07dd5b2f987c59db5edc96052c76222bbd6826de363a8125e6c9565647a",
+    "crates/auth-core/tests/provider_dispatch.rs": "d1f2d0a2af00606357e53e21d9fd16d1fce2da280667aa5893b7f8c63e013844",
+    "crates/auth-fixtures/Cargo.toml": "d8a61f29f68dfb46f2b4f2e55328bbcd7c7c29f8ef444e331e7b9efaaac838e6",
+    "crates/auth-fixtures/src/lib.rs": "1c61423ff3324a8e87ff0e709ddc945a84035c76cecd958d48c8316ff118dfaf",
+    "crates/auth-fixtures/src/main.rs": "b3cbf2470eda34417365ab9a0851446462547e3464a3aebe63e1757c601a389e",
+    "crates/auth-fixtures/tests/corpus.rs": "8b43cc6747f15e175101ac4c2e3f825a7b809e9e3cde566a78498a3c884d9592",
+    "fixtures/auth/corpus.json": "ef3b46f340893e452e1044d51130c76f76c0c80af6e5003246b8a75176605827",
+    "rust-toolchain.toml": "22e53d6fa6fc040ec0d51d0c2a7b18178155bc8ebaf268577c35bf9568dee3ad",
+    "vendor/lean-sphincs/Cargo.toml": "be86b5bc9db698af7de52adfdd835bd40383566d10bf3b38bf5f3e03532724d7",
+    "vendor/lean-sphincs/LICENSE-APACHE": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a",
+    "vendor/lean-sphincs/LICENSE-MIT": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3",
+    "vendor/lean-sphincs/README.md": "620d5167c2fad99ae27c4d4ebf0dbbbea24be8fdb9e1c43445a7a13ea587801e",
+    "vendor/lean-sphincs/src/formal_tests.rs": "989fed75d4e5bc3e832c6958ceba5a31c7eacc12ca19708578633eb35303ffaf",
+    "vendor/lean-sphincs/src/fors.rs": "56b87956999c83e5d029633d0aedf21ccbe40e28d22a6b1ae10d08bc41128846",
+    "vendor/lean-sphincs/src/hash/batch.rs": "7e8a01e66d50cc223ddd8e2192baaea7a82ddc781ca25cb64b820bbf85e7e6c0",
+    "vendor/lean-sphincs/src/hash/buffered.rs": "12782869a10121a92d686bd9e7a6816f7d7b88c5724afdd5989af55727826fc6",
+    "vendor/lean-sphincs/src/hash.rs": "a6512e4229023548bb29988fedbba906355f2a82b1af30993d5fdc76c231ed1f",
+    "vendor/lean-sphincs/src/lib.rs": "7712291fa9f35da2b58e11518d9a8994c267aad74a8a6d4ee9b846eabe4c07e2",
+    "vendor/lean-sphincs/src/params.rs": "206d05f97ada39d7067f0004a01330f614dc0baef46104d9edf119fbeb8b2d3d",
+    "vendor/lean-sphincs/src/signature.rs": "f1485d7fb5a8a3ee6cf85efed77acf09a57fabce33eb72f0f990389146b15ff5",
+    "vendor/lean-sphincs/src/signing.rs": "751f949811fe9c3ff5b28dabd79c9e00277405112f349951c4c42c057c638430",
+    "vendor/lean-sphincs/src/tree.rs": "85a2ed88668506d130c588a122874df059080e117cd76f89ad7228bd4a4500aa",
+    "vendor/lean-sphincs/src/verifier.rs": "812685d966f3ed716f89b7da2b33ee332db895df59a1c34208b17561ce99005b",
+    "vendor/lean-sphincs/src/wots.rs": "fdc4a04414887d90489bb61837b90a4dd482a62e4180d26132fe5b4a085688f1",
+    "vendor/lean-sphincs/tests/common/mod.rs": "45767811bd28f7efc556e3a493f6e9d39a906cfc7e8179d426b6a5cd87a6aadc",
+    "vendor/lean-sphincs/tests/conformance.rs": "d8b9932ae309ee9447f9fa7e49ae249823de58cafe10aa53879fc2f9beff22a5",
+    "vendor/lean-sphincs/tests/vectors/README.md": "37491ff4cc408c57b422f9b71cb1fcd459e6568f6c8ac64e448e280bf5fe9b41",
+    "vendor/lean-sphincs/tests/vectors/SHA256SUMS": "9793f7e1adea1e8e771b1edfc6286abc2b49b64c9c45e99a1022ed1dd0dd17a0",
+    "vendor/lean-sphincs/tests/vectors/ethlib.json": "3583225bcaca18d274b70d3355c3dfd4d8f5816372ec1b34a1d700e30dbff8a1"
+  },
+  "harness_sha256": {
+    "check_vendor.py": "288e240c8582aa4d3086a43a579bb17d6158d1c784e55b6bc95e5e158fe16812",
+    "final_audit.py": "9c247705d872b943134e5d303a5fa8949b452a6d9d7cf60c2e0cce5003081373",
+    "summarize.py": "ed0c13cc690b3d2936805293e7156814ea05704ec65e2c6eecb9c0a45d062afa",
+    "audit_elf.py": "b654e995f0f836b76a88775dc6de78ff45d0fbdbab38be89c9c6c80e675e387e",
+    "auth_bench.py": "1b7aef5c29af64bd925361af13a35e03b9fa55b0e8c129b294e1482ecc780633",
+    "bench.py": "66c5fc2caaa085a03ae8baf7544b3ba6d735c4b9a52e665426784ee0696f8aff"
+  },
+  "config_sha256": "1849490d43b52f9cb0ccc2b0b51f1baa4d39c4a353f8137a888d6737e8392f81",
+  "elf_sha256": "96528c3120537ef22338993148bde37979d4157421b804ddd3ed8ebe2183656f",
+  "vmexe_sha256": "1b2e8480e220e362f855fdaff37e834d4715a09bafc98a9d88e1c08aff6cbe45",
+  "app_vk_sha256": "b31812bfe495c26a15c573d09ea92c1243311547759806836b821abcbcdf09c0",
+  "cli_binary_sha256": "e164a7d62580e424f00bb36a3a1b7467039c957e6276e56128c58423d9f5830b",
+  "cli_version": {
+    "command": [
+      "cargo",
+      "openvm",
+      "--version"
+    ],
+    "returncode": 0,
+    "output": "cargo-openvm v1.7.0 (425913bd)"
+  },
+  "rustc": {
+    "command": [
+      "rustc",
+      "-Vv"
+    ],
+    "returncode": 0,
+    "output": "rustc 1.96.0-nightly (3645249d7 2026-03-16)\nbinary: rustc\ncommit-hash: 3645249d79dfb136b5d8de3ce153d19d6698d92d\ncommit-date: 2026-03-16\nhost: aarch64-apple-darwin\nrelease: 1.96.0-nightly\nLLVM version: 22.1.0"
+  },
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "logical_cpus": 12,
+  "rayon_threads": 6,
+  "hardware": [
+    {
+      "command": [
+        "sysctl",
+        "-n",
+        "machdep.cpu.brand_string"
+      ],
+      "returncode": 0,
+      "output": "Apple M3 Pro"
+    },
+    {
+      "command": [
+        "sysctl",
+        "-n",
+        "hw.memsize"
+      ],
+      "returncode": 0,
+      "output": "38654705664"
+    },
+    {
+      "command": [
+        "sysctl",
+        "-n",
+        "hw.physicalcpu"
+      ],
+      "returncode": 0,
+      "output": "12"
+    },
+    {
+      "command": [
+        "sysctl",
+        "-n",
+        "hw.logicalcpu"
+      ],
+      "returncode": 0,
+      "output": "12"
+    }
+  ],
+  "repeats": 5,
+  "warmups": 1,
+  "batches": [
+    1,
+    8,
+    32,
+    128
+  ],
+  "proof_batches": [
+    1,
+    8
+  ],
+  "segment_max_cells": 120000000,
+  "segment_max_height_bits": 22,
+  "corpus_sha256": "ef3b46f340893e452e1044d51130c76f76c0c80af6e5003246b8a75176605827",
+  "statement_note": "same exe/config, scheme-separated commitment to ordered identity32,digest32,result; 65/7740 signature bytes",
+  "proof_binding_limit": "CLI verify app validates internal proof consistency without binding expected executable or public statement. Pure/meter outputs checked independently.",
+  "ordering": "each repetition reverses scheme order; warmups excluded; all subprocesses sequential"
+}

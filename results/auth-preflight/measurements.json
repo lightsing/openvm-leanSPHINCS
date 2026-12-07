@@ -1,0 +1,747 @@
+{
+  "schema": 1,
+  "records": [
+    {
+      "step": "host-fixture-build",
+      "command": [
+        "cargo",
+        "build",
+        "--release",
+        "--locked",
+        "-p",
+        "auth-fixtures"
+      ],
+      "returncode": 0,
+      "log": "host-fixture-build.log",
+      "cli_wall_seconds": 0.16191358398646116,
+      "peak_rss_bytes": 96600064,
+      "rss_source": "/usr/bin/time per-process maximum; macOS bytes / Linux KiB converted to bytes",
+      "internal_spans": []
+    },
+    {
+      "step": "guest-build",
+      "command": [
+        "cargo",
+        "openvm",
+        "build",
+        "--locked",
+        "--manifest-path",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/auth-guest/Cargo.toml",
+        "--bin",
+        "auth-guest",
+        "--bin",
+        "auth-provider-smoke",
+        "--config",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/auth-openvm.toml",
+        "--target-dir",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/target/auth-guest",
+        "--no-default-features"
+      ],
+      "returncode": 0,
+      "log": "guest-build.log",
+      "cli_wall_seconds": 1.0104475419502705,
+      "peak_rss_bytes": 200376320,
+      "rss_source": "/usr/bin/time per-process maximum; macOS bytes / Linux KiB converted to bytes",
+      "internal_spans": []
+    },
+    {
+      "step": "guest-features",
+      "command": [
+        "cargo",
+        "tree",
+        "--locked",
+        "-p",
+        "auth-guest",
+        "--target",
+        "riscv32im-risc0-zkvm-elf",
+        "--edges",
+        "normal,build",
+        "--format",
+        "{p} features=[{f}]"
+      ],
+      "returncode": 0,
+      "log": "guest-features.log",
+      "cli_wall_seconds": 0.15440920798573643,
+      "peak_rss_bytes": 90832896,
+      "rss_source": "/usr/bin/time per-process maximum; macOS bytes / Linux KiB converted to bytes",
+      "internal_spans": []
+    },
+    {
+      "step": "keygen",
+      "command": [
+        "cargo",
+        "openvm",
+        "keygen",
+        "--config",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/auth-openvm.toml",
+        "--target-dir",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/target/auth-keys/1849490d43b52f9c"
+      ],
+      "returncode": 0,
+      "log": "keygen.log",
+      "cli_wall_seconds": 0.9465087080607191,
+      "peak_rss_bytes": 1110704128,
+      "rss_source": "/usr/bin/time per-process maximum; macOS bytes / Linux KiB converted to bytes",
+      "internal_spans": []
+    },
+    {
+      "step": "commit",
+      "command": [
+        "cargo",
+        "openvm",
+        "commit",
+        "--exe",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/target/auth-guest/openvm/release/auth-guest.vmexe",
+        "--config",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/auth-openvm.toml",
+        "--target-dir",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/target/auth-keys/1849490d43b52f9c",
+        "--app-pk",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/target/auth-keys/1849490d43b52f9c/openvm/app.pk"
+      ],
+      "returncode": 0,
+      "log": "commit.log",
+      "cli_wall_seconds": 0.4148686669068411,
+      "peak_rss_bytes": 1017266176,
+      "rss_source": "/usr/bin/time per-process maximum; macOS bytes / Linux KiB converted to bytes",
+      "internal_spans": []
+    },
+    {
+      "step": "smoke-ecdsa-recover-wrong-identity",
+      "scheme": "ecdsa-recover",
+      "phase": "smoke",
+      "command": [
+        "cargo",
+        "openvm",
+        "run",
+        "--exe",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/target/auth-guest/openvm/release/auth-guest.vmexe",
+        "--config",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/auth-openvm.toml",
+        "--target-dir",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/target/auth-keys/1849490d43b52f9c",
+        "--input",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/results/auth-preflight/input-ecdsa-recover-b8-wrong-identity.json"
+      ],
+      "returncode": 0,
+      "log": "smoke-ecdsa-recover-wrong-identity.log",
+      "cli_wall_seconds": 0.06544154102448374,
+      "peak_rss_bytes": 47906816,
+      "rss_source": "/usr/bin/time per-process maximum; macOS bytes / Linux KiB converted to bytes",
+      "internal_spans": [
+        {
+          "span": "execute_e1",
+          "printed_duration": "6.53ms",
+          "seconds": 0.00653
+        }
+      ],
+      "internal_execute_seconds": 0.00653,
+      "public_output_matches_host": true
+    },
+    {
+      "step": "smoke-ecdsa-recover-flipped-message",
+      "scheme": "ecdsa-recover",
+      "phase": "smoke",
+      "command": [
+        "cargo",
+        "openvm",
+        "run",
+        "--exe",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/target/auth-guest/openvm/release/auth-guest.vmexe",
+        "--config",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/auth-openvm.toml",
+        "--target-dir",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/target/auth-keys/1849490d43b52f9c",
+        "--input",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/results/auth-preflight/input-ecdsa-recover-b8-flipped-message.json"
+      ],
+      "returncode": 0,
+      "log": "smoke-ecdsa-recover-flipped-message.log",
+      "cli_wall_seconds": 0.06127212499268353,
+      "peak_rss_bytes": 47988736,
+      "rss_source": "/usr/bin/time per-process maximum; macOS bytes / Linux KiB converted to bytes",
+      "internal_spans": [
+        {
+          "span": "execute_e1",
+          "printed_duration": "6.16ms",
+          "seconds": 0.0061600000000000005
+        }
+      ],
+      "internal_execute_seconds": 0.0061600000000000005,
+      "public_output_matches_host": true
+    },
+    {
+      "step": "smoke-ecdsa-recover-flipped-signature",
+      "scheme": "ecdsa-recover",
+      "phase": "smoke",
+      "command": [
+        "cargo",
+        "openvm",
+        "run",
+        "--exe",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/target/auth-guest/openvm/release/auth-guest.vmexe",
+        "--config",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/auth-openvm.toml",
+        "--target-dir",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/target/auth-keys/1849490d43b52f9c",
+        "--input",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/results/auth-preflight/input-ecdsa-recover-b8-flipped-signature.json"
+      ],
+      "returncode": 0,
+      "log": "smoke-ecdsa-recover-flipped-signature.log",
+      "cli_wall_seconds": 0.05881462502293289,
+      "peak_rss_bytes": 48185344,
+      "rss_source": "/usr/bin/time per-process maximum; macOS bytes / Linux KiB converted to bytes",
+      "internal_spans": [
+        {
+          "span": "execute_e1",
+          "printed_duration": "3.48ms",
+          "seconds": 0.00348
+        }
+      ],
+      "internal_execute_seconds": 0.00348,
+      "public_output_matches_host": true
+    },
+    {
+      "step": "smoke-ecdsa-recover-truncated",
+      "scheme": "ecdsa-recover",
+      "phase": "smoke",
+      "command": [
+        "cargo",
+        "openvm",
+        "run",
+        "--exe",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/target/auth-guest/openvm/release/auth-guest.vmexe",
+        "--config",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/auth-openvm.toml",
+        "--target-dir",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/target/auth-keys/1849490d43b52f9c",
+        "--input",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/results/auth-preflight/input-ecdsa-recover-b8-truncated.json"
+      ],
+      "returncode": 0,
+      "log": "smoke-ecdsa-recover-truncated.log",
+      "cli_wall_seconds": 0.05850266700144857,
+      "peak_rss_bytes": 47988736,
+      "rss_source": "/usr/bin/time per-process maximum; macOS bytes / Linux KiB converted to bytes",
+      "internal_spans": [
+        {
+          "span": "execute_e1",
+          "printed_duration": "33.2\u00b5s",
+          "seconds": 3.32e-05
+        }
+      ],
+      "internal_execute_seconds": 3.32e-05,
+      "public_output_matches_host": true
+    },
+    {
+      "step": "smoke-ecdsa-recover-extended",
+      "scheme": "ecdsa-recover",
+      "phase": "smoke",
+      "command": [
+        "cargo",
+        "openvm",
+        "run",
+        "--exe",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/target/auth-guest/openvm/release/auth-guest.vmexe",
+        "--config",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/auth-openvm.toml",
+        "--target-dir",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/target/auth-keys/1849490d43b52f9c",
+        "--input",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/results/auth-preflight/input-ecdsa-recover-b8-extended.json"
+      ],
+      "returncode": 0,
+      "log": "smoke-ecdsa-recover-extended.log",
+      "cli_wall_seconds": 0.05760116595774889,
+      "peak_rss_bytes": 48136192,
+      "rss_source": "/usr/bin/time per-process maximum; macOS bytes / Linux KiB converted to bytes",
+      "internal_spans": [
+        {
+          "span": "execute_e1",
+          "printed_duration": "42.9\u00b5s",
+          "seconds": 4.29e-05
+        }
+      ],
+      "internal_execute_seconds": 4.29e-05,
+      "public_output_matches_host": true
+    },
+    {
+      "step": "smoke-ecdsa-recover-invalid-identity-prefix",
+      "scheme": "ecdsa-recover",
+      "phase": "smoke",
+      "command": [
+        "cargo",
+        "openvm",
+        "run",
+        "--exe",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/target/auth-guest/openvm/release/auth-guest.vmexe",
+        "--config",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/auth-openvm.toml",
+        "--target-dir",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/target/auth-keys/1849490d43b52f9c",
+        "--input",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/results/auth-preflight/input-ecdsa-recover-b8-invalid-identity-prefix.json"
+      ],
+      "returncode": 0,
+      "log": "smoke-ecdsa-recover-invalid-identity-prefix.log",
+      "cli_wall_seconds": 0.05639387504197657,
+      "peak_rss_bytes": 48201728,
+      "rss_source": "/usr/bin/time per-process maximum; macOS bytes / Linux KiB converted to bytes",
+      "internal_spans": [
+        {
+          "span": "execute_e1",
+          "printed_duration": "37.1\u00b5s",
+          "seconds": 3.71e-05
+        }
+      ],
+      "internal_execute_seconds": 3.71e-05,
+      "public_output_matches_host": true
+    },
+    {
+      "step": "smoke-ecdsa-recover-invalid-parity",
+      "scheme": "ecdsa-recover",
+      "phase": "smoke",
+      "command": [
+        "cargo",
+        "openvm",
+        "run",
+        "--exe",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/target/auth-guest/openvm/release/auth-guest.vmexe",
+        "--config",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/auth-openvm.toml",
+        "--target-dir",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/target/auth-keys/1849490d43b52f9c",
+        "--input",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/results/auth-preflight/input-ecdsa-recover-b8-invalid-parity.json"
+      ],
+      "returncode": 0,
+      "log": "smoke-ecdsa-recover-invalid-parity.log",
+      "cli_wall_seconds": 0.060300500015728176,
+      "peak_rss_bytes": 47972352,
+      "rss_source": "/usr/bin/time per-process maximum; macOS bytes / Linux KiB converted to bytes",
+      "internal_spans": [
+        {
+          "span": "execute_e1",
+          "printed_duration": "47.8\u00b5s",
+          "seconds": 4.7799999999999996e-05
+        }
+      ],
+      "internal_execute_seconds": 4.7799999999999996e-05,
+      "public_output_matches_host": true
+    },
+    {
+      "step": "smoke-ecdsa-recover-zero-r",
+      "scheme": "ecdsa-recover",
+      "phase": "smoke",
+      "command": [
+        "cargo",
+        "openvm",
+        "run",
+        "--exe",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/target/auth-guest/openvm/release/auth-guest.vmexe",
+        "--config",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/auth-openvm.toml",
+        "--target-dir",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/target/auth-keys/1849490d43b52f9c",
+        "--input",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/results/auth-preflight/input-ecdsa-recover-b8-zero-r.json"
+      ],
+      "returncode": 0,
+      "log": "smoke-ecdsa-recover-zero-r.log",
+      "cli_wall_seconds": 0.05467974999919534,
+      "peak_rss_bytes": 48168960,
+      "rss_source": "/usr/bin/time per-process maximum; macOS bytes / Linux KiB converted to bytes",
+      "internal_spans": [
+        {
+          "span": "execute_e1",
+          "printed_duration": "84.5\u00b5s",
+          "seconds": 8.45e-05
+        }
+      ],
+      "internal_execute_seconds": 8.45e-05,
+      "public_output_matches_host": true
+    },
+    {
+      "step": "smoke-ecdsa-recover-zero-s",
+      "scheme": "ecdsa-recover",
+      "phase": "smoke",
+      "command": [
+        "cargo",
+        "openvm",
+        "run",
+        "--exe",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/target/auth-guest/openvm/release/auth-guest.vmexe",
+        "--config",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/auth-openvm.toml",
+        "--target-dir",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/target/auth-keys/1849490d43b52f9c",
+        "--input",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/results/auth-preflight/input-ecdsa-recover-b8-zero-s.json"
+      ],
+      "returncode": 0,
+      "log": "smoke-ecdsa-recover-zero-s.log",
+      "cli_wall_seconds": 0.05637587490491569,
+      "peak_rss_bytes": 47988736,
+      "rss_source": "/usr/bin/time per-process maximum; macOS bytes / Linux KiB converted to bytes",
+      "internal_spans": [
+        {
+          "span": "execute_e1",
+          "printed_duration": "89.9\u00b5s",
+          "seconds": 8.99e-05
+        }
+      ],
+      "internal_execute_seconds": 8.99e-05,
+      "public_output_matches_host": true
+    },
+    {
+      "step": "smoke-ecdsa-recover-order-r",
+      "scheme": "ecdsa-recover",
+      "phase": "smoke",
+      "command": [
+        "cargo",
+        "openvm",
+        "run",
+        "--exe",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/target/auth-guest/openvm/release/auth-guest.vmexe",
+        "--config",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/auth-openvm.toml",
+        "--target-dir",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/target/auth-keys/1849490d43b52f9c",
+        "--input",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/results/auth-preflight/input-ecdsa-recover-b8-order-r.json"
+      ],
+      "returncode": 0,
+      "log": "smoke-ecdsa-recover-order-r.log",
+      "cli_wall_seconds": 0.059303499991074204,
+      "peak_rss_bytes": 48136192,
+      "rss_source": "/usr/bin/time per-process maximum; macOS bytes / Linux KiB converted to bytes",
+      "internal_spans": [
+        {
+          "span": "execute_e1",
+          "printed_duration": "98.8\u00b5s",
+          "seconds": 9.879999999999999e-05
+        }
+      ],
+      "internal_execute_seconds": 9.879999999999999e-05,
+      "public_output_matches_host": true
+    },
+    {
+      "step": "smoke-ecdsa-recover-order-s",
+      "scheme": "ecdsa-recover",
+      "phase": "smoke",
+      "command": [
+        "cargo",
+        "openvm",
+        "run",
+        "--exe",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/target/auth-guest/openvm/release/auth-guest.vmexe",
+        "--config",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/auth-openvm.toml",
+        "--target-dir",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/target/auth-keys/1849490d43b52f9c",
+        "--input",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/results/auth-preflight/input-ecdsa-recover-b8-order-s.json"
+      ],
+      "returncode": 0,
+      "log": "smoke-ecdsa-recover-order-s.log",
+      "cli_wall_seconds": 0.06285274995025247,
+      "peak_rss_bytes": 48070656,
+      "rss_source": "/usr/bin/time per-process maximum; macOS bytes / Linux KiB converted to bytes",
+      "internal_spans": [
+        {
+          "span": "execute_e1",
+          "printed_duration": "59.4\u00b5s",
+          "seconds": 5.9399999999999994e-05
+        }
+      ],
+      "internal_execute_seconds": 5.9399999999999994e-05,
+      "public_output_matches_host": true
+    },
+    {
+      "step": "smoke-ecdsa-recover-max-r",
+      "scheme": "ecdsa-recover",
+      "phase": "smoke",
+      "command": [
+        "cargo",
+        "openvm",
+        "run",
+        "--exe",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/target/auth-guest/openvm/release/auth-guest.vmexe",
+        "--config",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/auth-openvm.toml",
+        "--target-dir",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/target/auth-keys/1849490d43b52f9c",
+        "--input",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/results/auth-preflight/input-ecdsa-recover-b8-max-r.json"
+      ],
+      "returncode": 0,
+      "log": "smoke-ecdsa-recover-max-r.log",
+      "cli_wall_seconds": 0.0572772080777213,
+      "peak_rss_bytes": 48119808,
+      "rss_source": "/usr/bin/time per-process maximum; macOS bytes / Linux KiB converted to bytes",
+      "internal_spans": [
+        {
+          "span": "execute_e1",
+          "printed_duration": "88.5\u00b5s",
+          "seconds": 8.85e-05
+        }
+      ],
+      "internal_execute_seconds": 8.85e-05,
+      "public_output_matches_host": true
+    },
+    {
+      "step": "smoke-ecdsa-recover-max-s",
+      "scheme": "ecdsa-recover",
+      "phase": "smoke",
+      "command": [
+        "cargo",
+        "openvm",
+        "run",
+        "--exe",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/target/auth-guest/openvm/release/auth-guest.vmexe",
+        "--config",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/auth-openvm.toml",
+        "--target-dir",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/target/auth-keys/1849490d43b52f9c",
+        "--input",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/results/auth-preflight/input-ecdsa-recover-b8-max-s.json"
+      ],
+      "returncode": 0,
+      "log": "smoke-ecdsa-recover-max-s.log",
+      "cli_wall_seconds": 0.05605979193933308,
+      "peak_rss_bytes": 47972352,
+      "rss_source": "/usr/bin/time per-process maximum; macOS bytes / Linux KiB converted to bytes",
+      "internal_spans": [
+        {
+          "span": "execute_e1",
+          "printed_duration": "49.5\u00b5s",
+          "seconds": 4.95e-05
+        }
+      ],
+      "internal_execute_seconds": 4.95e-05,
+      "public_output_matches_host": true
+    },
+    {
+      "step": "smoke-ecdsa-recover-high-s",
+      "scheme": "ecdsa-recover",
+      "phase": "smoke",
+      "command": [
+        "cargo",
+        "openvm",
+        "run",
+        "--exe",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/target/auth-guest/openvm/release/auth-guest.vmexe",
+        "--config",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/auth-openvm.toml",
+        "--target-dir",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/target/auth-keys/1849490d43b52f9c",
+        "--input",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/results/auth-preflight/input-ecdsa-recover-b8-high-s.json"
+      ],
+      "returncode": 0,
+      "log": "smoke-ecdsa-recover-high-s.log",
+      "cli_wall_seconds": 0.05651383299846202,
+      "peak_rss_bytes": 47939584,
+      "rss_source": "/usr/bin/time per-process maximum; macOS bytes / Linux KiB converted to bytes",
+      "internal_spans": [
+        {
+          "span": "execute_e1",
+          "printed_duration": "49.8\u00b5s",
+          "seconds": 4.98e-05
+        }
+      ],
+      "internal_execute_seconds": 4.98e-05,
+      "public_output_matches_host": true
+    },
+    {
+      "step": "smoke-leansphincs-full-native-wrong-identity",
+      "scheme": "leansphincs-full-native",
+      "phase": "smoke",
+      "command": [
+        "cargo",
+        "openvm",
+        "run",
+        "--exe",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/target/auth-guest/openvm/release/auth-guest.vmexe",
+        "--config",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/auth-openvm.toml",
+        "--target-dir",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/target/auth-keys/1849490d43b52f9c",
+        "--input",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/results/auth-preflight/input-leansphincs-full-native-b8-wrong-identity.json"
+      ],
+      "returncode": 0,
+      "log": "smoke-leansphincs-full-native-wrong-identity.log",
+      "cli_wall_seconds": 0.05724787502549589,
+      "peak_rss_bytes": 48005120,
+      "rss_source": "/usr/bin/time per-process maximum; macOS bytes / Linux KiB converted to bytes",
+      "internal_spans": [
+        {
+          "span": "execute_e1",
+          "printed_duration": "1.71ms",
+          "seconds": 0.00171
+        }
+      ],
+      "internal_execute_seconds": 0.00171,
+      "public_output_matches_host": true
+    },
+    {
+      "step": "smoke-leansphincs-full-native-flipped-message",
+      "scheme": "leansphincs-full-native",
+      "phase": "smoke",
+      "command": [
+        "cargo",
+        "openvm",
+        "run",
+        "--exe",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/target/auth-guest/openvm/release/auth-guest.vmexe",
+        "--config",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/auth-openvm.toml",
+        "--target-dir",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/target/auth-keys/1849490d43b52f9c",
+        "--input",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/results/auth-preflight/input-leansphincs-full-native-b8-flipped-message.json"
+      ],
+      "returncode": 0,
+      "log": "smoke-leansphincs-full-native-flipped-message.log",
+      "cli_wall_seconds": 0.05736120801884681,
+      "peak_rss_bytes": 48021504,
+      "rss_source": "/usr/bin/time per-process maximum; macOS bytes / Linux KiB converted to bytes",
+      "internal_spans": [
+        {
+          "span": "execute_e1",
+          "printed_duration": "1.68ms",
+          "seconds": 0.00168
+        }
+      ],
+      "internal_execute_seconds": 0.00168,
+      "public_output_matches_host": true
+    },
+    {
+      "step": "smoke-leansphincs-full-native-flipped-signature",
+      "scheme": "leansphincs-full-native",
+      "phase": "smoke",
+      "command": [
+        "cargo",
+        "openvm",
+        "run",
+        "--exe",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/target/auth-guest/openvm/release/auth-guest.vmexe",
+        "--config",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/auth-openvm.toml",
+        "--target-dir",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/target/auth-keys/1849490d43b52f9c",
+        "--input",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/results/auth-preflight/input-leansphincs-full-native-b8-flipped-signature.json"
+      ],
+      "returncode": 0,
+      "log": "smoke-leansphincs-full-native-flipped-signature.log",
+      "cli_wall_seconds": 0.05572541709989309,
+      "peak_rss_bytes": 48152576,
+      "rss_source": "/usr/bin/time per-process maximum; macOS bytes / Linux KiB converted to bytes",
+      "internal_spans": [
+        {
+          "span": "execute_e1",
+          "printed_duration": "1.73ms",
+          "seconds": 0.00173
+        }
+      ],
+      "internal_execute_seconds": 0.00173,
+      "public_output_matches_host": true
+    },
+    {
+      "step": "smoke-leansphincs-full-native-truncated",
+      "scheme": "leansphincs-full-native",
+      "phase": "smoke",
+      "command": [
+        "cargo",
+        "openvm",
+        "run",
+        "--exe",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/target/auth-guest/openvm/release/auth-guest.vmexe",
+        "--config",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/auth-openvm.toml",
+        "--target-dir",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/target/auth-keys/1849490d43b52f9c",
+        "--input",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/results/auth-preflight/input-leansphincs-full-native-b8-truncated.json"
+      ],
+      "returncode": 0,
+      "log": "smoke-leansphincs-full-native-truncated.log",
+      "cli_wall_seconds": 0.05359074997249991,
+      "peak_rss_bytes": 48054272,
+      "rss_source": "/usr/bin/time per-process maximum; macOS bytes / Linux KiB converted to bytes",
+      "internal_spans": [
+        {
+          "span": "execute_e1",
+          "printed_duration": "129\u00b5s",
+          "seconds": 0.000129
+        }
+      ],
+      "internal_execute_seconds": 0.000129,
+      "public_output_matches_host": true
+    },
+    {
+      "step": "smoke-leansphincs-full-native-extended",
+      "scheme": "leansphincs-full-native",
+      "phase": "smoke",
+      "command": [
+        "cargo",
+        "openvm",
+        "run",
+        "--exe",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/target/auth-guest/openvm/release/auth-guest.vmexe",
+        "--config",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/auth-openvm.toml",
+        "--target-dir",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/target/auth-keys/1849490d43b52f9c",
+        "--input",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/results/auth-preflight/input-leansphincs-full-native-b8-extended.json"
+      ],
+      "returncode": 0,
+      "log": "smoke-leansphincs-full-native-extended.log",
+      "cli_wall_seconds": 0.052947667078115046,
+      "peak_rss_bytes": 48070656,
+      "rss_source": "/usr/bin/time per-process maximum; macOS bytes / Linux KiB converted to bytes",
+      "internal_spans": [
+        {
+          "span": "execute_e1",
+          "printed_duration": "128\u00b5s",
+          "seconds": 0.000128
+        }
+      ],
+      "internal_execute_seconds": 0.000128,
+      "public_output_matches_host": true
+    },
+    {
+      "step": "provider-unchecked-smoke",
+      "phase": "smoke",
+      "command": [
+        "cargo",
+        "openvm",
+        "run",
+        "--exe",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/target/auth-guest/openvm/release/auth-provider-smoke.vmexe",
+        "--config",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/auth-openvm.toml",
+        "--input",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/results/auth-preflight/input-ecdsa-recover-b8-valid.json"
+      ],
+      "returncode": 0,
+      "log": "provider-unchecked-smoke.log",
+      "cli_wall_seconds": 0.07400041597429663,
+      "peak_rss_bytes": 47939584,
+      "rss_source": "/usr/bin/time per-process maximum; macOS bytes / Linux KiB converted to bytes",
+      "internal_spans": [
+        {
+          "span": "execute_e1",
+          "printed_duration": "20.1ms",
+          "seconds": 0.020100000000000003
+        }
+      ],
+      "internal_execute_seconds": 0.020100000000000003,
+      "public_output_matches_host": true
+    }
+  ]
+}

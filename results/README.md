@@ -1,5 +1,25 @@
 # Measured evidence
 
+## Shared-config authentication comparison
+
+`auth-preflight/` retains successful host tests, shared guest build, dependency and
+ELF audits, 19 eight-entry malformed/mutation cases and the actual-provider
+unchecked recovery smoke. `auth-repeated/` is the new same-executable experiment:
+paired diverse fixtures, one warmup and five measured repeats, alternating scheme
+order, per-command RSS, and raw logs/JSON. Its `metadata.json` freezes compiled
+source, corpus, executable/config/key and CLI hashes before timing. `summary.json`
+contains medians/ranges and lean/ECDSA ratios; `completed.json` records successful
+completion and unchanged frozen source. Proof files are discarded only after
+successful verification plus size/hash recording.
+
+See [authentication comparison](../docs/auth-comparison.md) for semantics and
+protocol. **Do not compare these rows directly with the older lean-only tables.**
+The guest, config, statement wrapper and corpus differ. Host cycle counters printed
+by macOS `/usr/bin/time` are host-process counters, not guest VM cycles; VM cycle
+and dynamic Keccak counts remain `null`.
+
+## Original lean-only experiment (historical)
+
 `initial/` contains the curated first sequential three-mode single-signature
 experiment: exact input and expected public commitment, host test logs, feature
 trees, static ELF audits, executable commitments, meter/pure/prove/verify raw logs,

@@ -1,6 +1,7 @@
 /target/
 /results/*
 !/results/README.md
+!/results/auth-*/
 !/results/cli-build-receipt.json
 !/results/final-source-audit.json
 !/results/initial/

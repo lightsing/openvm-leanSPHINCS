@@ -1,0 +1,22 @@
+$ cargo openvm run --exe /Users/hhq/workspace/openvm-leanSPHINCS/target/auth-guest/openvm/release/auth-guest.vmexe --config /Users/hhq/workspace/openvm-leanSPHINCS/auth-openvm.toml --target-dir /Users/hhq/workspace/openvm-leanSPHINCS/target/auth-keys/1849490d43b52f9c --input /Users/hhq/workspace/openvm-leanSPHINCS/results/auth-repeated/input-leansphincs-full-native-b8-flipped-message.json
+[1;32mINFO    [0m execute_e1 [ 1.81ms | 100.00% ]
+[1;32mINFO    [0m ｉ [info]: instructions_executed=398488
+Execution output: [250, 122, 244, 83, 234, 105, 216, 133, 77, 90, 51, 164, 233, 163, 124, 242, 244, 84, 46, 242, 220, 130, 242, 35, 104, 46, 214, 38, 56, 159, 114, 206]
+        0.05 real         0.03 user         0.01 sys
+            47988736  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                6646  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+                 235  involuntary context switches
+           582302831  instructions retired
+           190108391  cycles elapsed
+            39273000  peak memory footprint

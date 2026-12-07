@@ -1,0 +1,312 @@
+$ cargo tree --locked -p auth-guest --target riscv32im-risc0-zkvm-elf --edges normal,build --format {p} features=[{f}]
+auth-guest v0.1.0 (/Users/hhq/workspace/openvm-leanSPHINCS/auth-guest) features=[]
+├── alloy-consensus v1.8.2 features=[crypto-backend,k256,std]
+│   ├── alloy-eips v1.8.3 features=[k256,kzg-sidecar,sha2,std]
+│   │   ├── alloy-eip2124 v0.2.0 features=[std]
+│   │   │   ├── alloy-primitives v1.7.3 (https://github.com/alloy-rs/core?rev=70a63bd609da78dcf03e593ae772fec883ce7768#70a63bd6) features=[k256,map,native-keccak,rlp,std]
+│   │   │   │   ├── alloy-rlp v0.3.17 features=[arrayvec,core-error,core-net,derive,std]
+│   │   │   │   │   ├── alloy-rlp-derive v0.3.17 (proc-macro) features=[]
+│   │   │   │   │   │   ├── proc-macro2 v1.0.107 features=[default,proc-macro]
+│   │   │   │   │   │   │   └── unicode-ident v1.0.27 features=[]
+│   │   │   │   │   │   ├── quote v1.0.47 features=[default,proc-macro]
+│   │   │   │   │   │   │   └── proc-macro2 v1.0.107 features=[default,proc-macro] (*)
+│   │   │   │   │   │   └── syn v2.0.119 features=[clone-impls,default,derive,extra-traits,full,parsing,printing,proc-macro,visit,visit-mut]
+│   │   │   │   │   │       ├── proc-macro2 v1.0.107 features=[default,proc-macro] (*)
+│   │   │   │   │   │       ├── quote v1.0.47 features=[default,proc-macro] (*)
+│   │   │   │   │   │       └── unicode-ident v1.0.27 features=[]
+│   │   │   │   │   ├── arrayvec v0.7.9 features=[std]
+│   │   │   │   │   └── bytes v1.12.2 features=[std]
+│   │   │   │   ├── bytes v1.12.2 features=[std]
+│   │   │   │   ├── cfg-if v1.0.5 features=[]
+│   │   │   │   ├── const-hex v1.20.0 features=[alloc,core-error,std]
+│   │   │   │   │   └── cfg-if v1.0.5 features=[]
+│   │   │   │   ├── derive_more v2.1.1 features=[add,add_assign,as_ref,deref,deref_mut,display,from,from_str,index,index_mut,into,into_iterator,not,std]
+│   │   │   │   │   └── derive_more-impl v2.1.1 (proc-macro) features=[add,add_assign,as_ref,default,deref,deref_mut,display,from,from_str,index,index_mut,into,into_iterator,not]
+│   │   │   │   │       ├── convert_case v0.10.0 features=[]
+│   │   │   │   │       │   └── unicode-segmentation v1.13.3 features=[]
+│   │   │   │   │       ├── proc-macro2 v1.0.107 features=[default,proc-macro] (*)
+│   │   │   │   │       ├── quote v1.0.47 features=[default,proc-macro] (*)
+│   │   │   │   │       ├── syn v2.0.119 features=[clone-impls,default,derive,extra-traits,full,parsing,printing,proc-macro,visit,visit-mut] (*)
+│   │   │   │   │       └── unicode-xid v0.2.6 features=[default]
+│   │   │   │   │       [build-dependencies]
+│   │   │   │   │       └── rustc_version v0.4.1 features=[]
+│   │   │   │   │           └── semver v1.0.28 features=[default,std]
+│   │   │   │   ├── foldhash v0.2.0 features=[std]
+│   │   │   │   ├── hashbrown v0.17.2 features=[default-hasher,inline-more]
+│   │   │   │   │   └── foldhash v0.2.0 features=[std]
+│   │   │   │   ├── itoa v1.0.19 features=[]
+│   │   │   │   ├── k256 v0.13.4 features=[alloc,arithmetic,digest,ecdsa,ecdsa-core,sha2,sha256,std]
+│   │   │   │   │   ├── cfg-if v1.0.5 features=[]
+│   │   │   │   │   ├── ecdsa v0.16.9 features=[alloc,arithmetic,der,digest,hazmat,rfc6979,signing,spki,std,verifying]
+│   │   │   │   │   │   ├── der v0.7.10 features=[alloc,oid,std,zeroize]
+│   │   │   │   │   │   │   ├── const-oid v0.9.6 features=[]
+│   │   │   │   │   │   │   └── zeroize v1.9.2 features=[alloc]
+│   │   │   │   │   │   ├── digest v0.10.7 features=[alloc,block-buffer,const-oid,core-api,default,mac,oid,std,subtle]
+│   │   │   │   │   │   │   ├── block-buffer v0.10.4 features=[]
+│   │   │   │   │   │   │   │   └── generic-array v0.14.9 features=[more_lengths,zeroize]
+│   │   │   │   │   │   │   │       ├── typenum v1.20.1 features=[const-generics]
+│   │   │   │   │   │   │   │       └── zeroize v1.9.2 features=[alloc]
+│   │   │   │   │   │   │   │       [build-dependencies]
+│   │   │   │   │   │   │   │       └── version_check v0.9.5 features=[]
+│   │   │   │   │   │   │   ├── const-oid v0.9.6 features=[]
+│   │   │   │   │   │   │   ├── crypto-common v0.1.6 features=[std]
+│   │   │   │   │   │   │   │   ├── generic-array v0.14.9 features=[more_lengths,zeroize] (*)
+│   │   │   │   │   │   │   │   └── typenum v1.20.1 features=[const-generics]
+│   │   │   │   │   │   │   └── subtle v2.6.1 features=[i128]
+│   │   │   │   │   │   ├── elliptic-curve v0.13.8 features=[alloc,arithmetic,digest,ff,group,hazmat,sec1,std]
+│   │   │   │   │   │   │   ├── base16ct v0.2.0 features=[alloc]
+│   │   │   │   │   │   │   ├── crypto-bigint v0.5.5 features=[generic-array,rand_core,zeroize]
+│   │   │   │   │   │   │   │   ├── generic-array v0.14.9 features=[more_lengths,zeroize] (*)
+│   │   │   │   │   │   │   │   ├── rand_core v0.6.4 features=[alloc,getrandom,std]
+│   │   │   │   │   │   │   │   │   └── getrandom v0.2.17 features=[custom,std]
+│   │   │   │   │   │   │   │   │       └── cfg-if v1.0.5 features=[]
+│   │   │   │   │   │   │   │   ├── subtle v2.6.1 features=[i128]
+│   │   │   │   │   │   │   │   └── zeroize v1.9.2 features=[alloc]
+│   │   │   │   │   │   │   ├── digest v0.10.7 features=[alloc,block-buffer,const-oid,core-api,default,mac,oid,std,subtle] (*)
+│   │   │   │   │   │   │   ├── ff v0.13.1 features=[alloc]
+│   │   │   │   │   │   │   │   ├── rand_core v0.6.4 features=[alloc,getrandom,std] (*)
+│   │   │   │   │   │   │   │   └── subtle v2.6.1 features=[i128]
+│   │   │   │   │   │   │   ├── generic-array v0.14.9 features=[more_lengths,zeroize] (*)
+│   │   │   │   │   │   │   ├── group v0.13.0 features=[alloc,default]
+│   │   │   │   │   │   │   │   ├── ff v0.13.1 features=[alloc] (*)
+│   │   │   │   │   │   │   │   ├── rand_core v0.6.4 features=[alloc,getrandom,std] (*)
+│   │   │   │   │   │   │   │   └── subtle v2.6.1 features=[i128]
+│   │   │   │   │   │   │   ├── rand_core v0.6.4 features=[alloc,getrandom,std] (*)
+│   │   │   │   │   │   │   ├── sec1 v0.7.3 features=[alloc,default,der,point,std,subtle,zeroize]
+│   │   │   │   │   │   │   │   ├── base16ct v0.2.0 features=[alloc]
+│   │   │   │   │   │   │   │   ├── der v0.7.10 features=[alloc,oid,std,zeroize] (*)
+│   │   │   │   │   │   │   │   ├── generic-array v0.14.9 features=[more_lengths,zeroize] (*)
+│   │   │   │   │   │   │   │   ├── subtle v2.6.1 features=[i128]
+│   │   │   │   │   │   │   │   └── zeroize v1.9.2 features=[alloc]
+│   │   │   │   │   │   │   ├── subtle v2.6.1 features=[i128]
+│   │   │   │   │   │   │   └── zeroize v1.9.2 features=[alloc]
+│   │   │   │   │   │   ├── rfc6979 v0.4.0 features=[]
+│   │   │   │   │   │   │   ├── hmac v0.12.1 features=[reset]
+│   │   │   │   │   │   │   │   └── digest v0.10.7 features=[alloc,block-buffer,const-oid,core-api,default,mac,oid,std,subtle] (*)
+│   │   │   │   │   │   │   └── subtle v2.6.1 features=[i128]
+│   │   │   │   │   │   ├── signature v2.2.0 features=[alloc,digest,rand_core,std]
+│   │   │   │   │   │   │   ├── digest v0.10.7 features=[alloc,block-buffer,const-oid,core-api,default,mac,oid,std,subtle] (*)
+│   │   │   │   │   │   │   └── rand_core v0.6.4 features=[alloc,getrandom,std] (*)
+│   │   │   │   │   │   └── spki v0.7.3 features=[alloc]
+│   │   │   │   │   │       └── der v0.7.10 features=[alloc,oid,std,zeroize] (*)
+│   │   │   │   │   ├── elliptic-curve v0.13.8 features=[alloc,arithmetic,digest,ff,group,hazmat,sec1,std] (*)
+│   │   │   │   │   └── sha2 v0.10.9 features=[std]
+│   │   │   │   │       ├── cfg-if v1.0.5 features=[]
+│   │   │   │   │       └── digest v0.10.7 features=[alloc,block-buffer,const-oid,core-api,default,mac,oid,std,subtle] (*)
+│   │   │   │   ├── paste v1.0.15 (proc-macro) features=[]
+│   │   │   │   ├── ruint v1.21.1 features=[alloc,alloy-rlp,std]
+│   │   │   │   │   ├── alloy-rlp v0.3.17 features=[arrayvec,core-error,core-net,derive,std] (*)
+│   │   │   │   │   └── ruint-macro v1.2.1 (proc-macro) features=[]
+│   │   │   │   └── sha3 v0.11.0 features=[]
+│   │   │   │       ├── digest v0.11.3 features=[block-api,default]
+│   │   │   │       │   ├── block-buffer v0.12.1 features=[]
+│   │   │   │       │   │   └── hybrid-array v0.4.15 features=[]
+│   │   │   │       │   │       └── typenum v1.20.1 features=[const-generics]
+│   │   │   │       │   └── crypto-common v0.2.2 features=[]
+│   │   │   │       │       └── hybrid-array v0.4.15 features=[] (*)
+│   │   │   │       └── keccak v0.2.2 features=[]
+│   │   │   │           └── cfg-if v1.0.5 features=[]
+│   │   │   ├── alloy-rlp v0.3.17 features=[arrayvec,core-error,core-net,derive,std] (*)
+│   │   │   ├── crc v3.4.0 features=[]
+│   │   │   │   └── crc-catalog v2.5.0 features=[]
+│   │   │   └── thiserror v2.0.21 features=[std]
+│   │   │       └── thiserror-impl v2.0.21 (proc-macro) features=[]
+│   │   │           ├── proc-macro2 v1.0.107 features=[default,proc-macro] (*)
+│   │   │           ├── quote v1.0.47 features=[default,proc-macro] (*)
+│   │   │           └── syn v3.0.10 features=[clone-impls,default,derive,full,parsing,printing,proc-macro,visit,visit-mut]
+│   │   │               ├── proc-macro2 v1.0.107 features=[default,proc-macro] (*)
+│   │   │               ├── quote v1.0.47 features=[default,proc-macro] (*)
+│   │   │               └── unicode-ident v1.0.27 features=[]
+│   │   ├── alloy-eip2930 v0.2.4 features=[std]
+│   │   │   ├── alloy-primitives v1.7.3 (https://github.com/alloy-rs/core?rev=70a63bd609da78dcf03e593ae772fec883ce7768#70a63bd6) features=[k256,map,native-keccak,rlp,std] (*)
+│   │   │   └── alloy-rlp v0.3.17 features=[arrayvec,core-error,core-net,derive,std] (*)
+│   │   ├── alloy-eip7702 v0.6.4 features=[k256,std]
+│   │   │   ├── alloy-primitives v1.7.3 (https://github.com/alloy-rs/core?rev=70a63bd609da78dcf03e593ae772fec883ce7768#70a63bd6) features=[k256,map,native-keccak,rlp,std] (*)
+│   │   │   ├── alloy-rlp v0.3.17 features=[arrayvec,core-error,core-net,derive,std] (*)
+│   │   │   ├── k256 v0.13.4 features=[alloc,arithmetic,digest,ecdsa,ecdsa-core,sha2,sha256,std] (*)
+│   │   │   └── thiserror v2.0.21 features=[std] (*)
+│   │   ├── alloy-eip7928 v0.3.7 features=[std]
+│   │   │   ├── alloy-primitives v1.7.3 (https://github.com/alloy-rs/core?rev=70a63bd609da78dcf03e593ae772fec883ce7768#70a63bd6) features=[k256,map,native-keccak,rlp,std] (*)
+│   │   │   ├── alloy-rlp v0.3.17 features=[arrayvec,core-error,core-net,derive,std] (*)
+│   │   │   ├── once_cell v1.21.4 features=[alloc,default,race,std]
+│   │   │   └── thiserror v2.0.21 features=[std] (*)
+│   │   ├── alloy-primitives v1.7.3 (https://github.com/alloy-rs/core?rev=70a63bd609da78dcf03e593ae772fec883ce7768#70a63bd6) features=[k256,map,native-keccak,rlp,std] (*)
+│   │   ├── alloy-rlp v0.3.17 features=[arrayvec,core-error,core-net,derive,std] (*)
+│   │   ├── auto_impl v1.4.0 (proc-macro) features=[]
+│   │   │   ├── proc-macro2 v1.0.107 features=[default,proc-macro] (*)
+│   │   │   ├── quote v1.0.47 features=[default,proc-macro] (*)
+│   │   │   └── syn v3.0.10 features=[clone-impls,default,derive,full,parsing,printing,proc-macro,visit,visit-mut] (*)
+│   │   ├── derive_more v2.1.1 features=[add,add_assign,as_ref,deref,deref_mut,display,from,from_str,index,index_mut,into,into_iterator,not,std] (*)
+│   │   ├── either v1.19.0 features=[std]
+│   │   └── sha2 v0.10.9 features=[std] (*)
+│   ├── alloy-primitives v1.7.3 (https://github.com/alloy-rs/core?rev=70a63bd609da78dcf03e593ae772fec883ce7768#70a63bd6) features=[k256,map,native-keccak,rlp,std] (*)
+│   ├── alloy-rlp v0.3.17 features=[arrayvec,core-error,core-net,derive,std] (*)
+│   ├── alloy-trie v0.9.9 features=[ethereum,std]
+│   │   ├── alloy-primitives v1.7.3 (https://github.com/alloy-rs/core?rev=70a63bd609da78dcf03e593ae772fec883ce7768#70a63bd6) features=[k256,map,native-keccak,rlp,std] (*)
+│   │   ├── alloy-rlp v0.3.17 features=[arrayvec,core-error,core-net,derive,std] (*)
+│   │   ├── derive_more v2.1.1 features=[add,add_assign,as_ref,deref,deref_mut,display,from,from_str,index,index_mut,into,into_iterator,not,std] (*)
+│   │   ├── nybbles v0.4.9 features=[std]
+│   │   │   ├── cfg-if v1.0.5 features=[]
+│   │   │   ├── ruint v1.21.1 features=[alloc,alloy-rlp,std] (*)
+│   │   │   └── smallvec v1.16.6 features=[const_generics,const_new,union]
+│   │   ├── smallvec v1.16.6 features=[const_generics,const_new,union]
+│   │   ├── thiserror v2.0.21 features=[std] (*)
+│   │   └── tracing v0.1.44 features=[std]
+│   │       ├── pin-project-lite v0.2.19 features=[]
+│   │       └── tracing-core v0.1.36 features=[once_cell,std]
+│   │           └── once_cell v1.21.4 features=[alloc,default,race,std]
+│   ├── alloy-tx-macros v1.8.3 (proc-macro) features=[]
+│   │   ├── darling v0.23.0 features=[default,suggestions]
+│   │   │   ├── darling_core v0.23.0 features=[strsim,suggestions]
+│   │   │   │   ├── ident_case v1.0.1 features=[]
+│   │   │   │   ├── proc-macro2 v1.0.107 features=[default,proc-macro] (*)
+│   │   │   │   ├── quote v1.0.47 features=[default,proc-macro] (*)
+│   │   │   │   ├── strsim v0.11.1 features=[]
+│   │   │   │   └── syn v2.0.119 features=[clone-impls,default,derive,extra-traits,full,parsing,printing,proc-macro,visit,visit-mut] (*)
+│   │   │   └── darling_macro v0.23.0 (proc-macro) features=[]
+│   │   │       ├── darling_core v0.23.0 features=[strsim,suggestions] (*)
+│   │   │       ├── quote v1.0.47 features=[default,proc-macro] (*)
+│   │   │       └── syn v2.0.119 features=[clone-impls,default,derive,extra-traits,full,parsing,printing,proc-macro,visit,visit-mut] (*)
+│   │   ├── proc-macro2 v1.0.107 features=[default,proc-macro] (*)
+│   │   ├── quote v1.0.47 features=[default,proc-macro] (*)
+│   │   └── syn v2.0.119 features=[clone-impls,default,derive,extra-traits,full,parsing,printing,proc-macro,visit,visit-mut] (*)
+│   ├── auto_impl v1.4.0 (proc-macro) features=[] (*)
+│   ├── derive_more v2.1.1 features=[add,add_assign,as_ref,deref,deref_mut,display,from,from_str,index,index_mut,into,into_iterator,not,std] (*)
+│   ├── either v1.19.0 features=[std]
+│   ├── k256 v0.13.4 features=[alloc,arithmetic,digest,ecdsa,ecdsa-core,sha2,sha256,std] (*)
+│   ├── once_cell v1.21.4 features=[alloc,default,race,std]
+│   └── thiserror v2.0.21 features=[std] (*)
+├── alloy-primitives v1.7.3 (https://github.com/alloy-rs/core?rev=70a63bd609da78dcf03e593ae772fec883ce7768#70a63bd6) features=[k256,map,native-keccak,rlp,std] (*)
+├── auth-core v0.1.0 (/Users/hhq/workspace/openvm-leanSPHINCS/crates/auth-core) features=[]
+│   ├── alloy-consensus v1.8.2 features=[crypto-backend,k256,std] (*)
+│   ├── alloy-primitives v1.7.3 (https://github.com/alloy-rs/core?rev=70a63bd609da78dcf03e593ae772fec883ce7768#70a63bd6) features=[k256,map,native-keccak,rlp,std] (*)
+│   ├── k256 v0.13.4 (https://github.com/openvm-org/openvm.git?tag=v1.7.0#425913bd) features=[arithmetic,default,ecdsa,ecdsa-core,std]
+│   │   ├── ecdsa v0.16.9 features=[alloc,arithmetic,der,digest,hazmat,rfc6979,signing,spki,std,verifying] (*)
+│   │   ├── elliptic-curve v0.13.8 features=[alloc,arithmetic,digest,ff,group,hazmat,sec1,std] (*)
+│   │   ├── ff v0.13.1 features=[alloc] (*)
+│   │   ├── hex-literal v0.4.1 features=[]
+│   │   ├── openvm v1.7.0 (https://github.com/openvm-org/openvm.git?tag=v1.7.0#425913bd) features=[getrandom-unsupported,std]
+│   │   │   ├── bytemuck v1.25.2 features=[extern_crate_alloc]
+│   │   │   ├── getrandom v0.2.17 features=[custom,std] (*)
+│   │   │   ├── getrandom v0.3.4 features=[]
+│   │   │   │   └── cfg-if v1.0.5 features=[]
+│   │   │   ├── openvm-custom-insn v0.1.0 (proc-macro) (https://github.com/openvm-org/openvm.git?tag=v1.7.0#425913bd) features=[]
+│   │   │   │   ├── proc-macro2 v1.0.107 features=[default,proc-macro] (*)
+│   │   │   │   ├── quote v1.0.47 features=[default,proc-macro] (*)
+│   │   │   │   └── syn v2.0.119 features=[clone-impls,default,derive,extra-traits,full,parsing,printing,proc-macro,visit,visit-mut] (*)
+│   │   │   ├── openvm-platform v1.7.0 (https://github.com/openvm-org/openvm.git?tag=v1.7.0#425913bd) features=[export-libm,rust-runtime,std]
+│   │   │   │   ├── libm v0.2.16 features=[arch,default]
+│   │   │   │   ├── openvm-custom-insn v0.1.0 (proc-macro) (https://github.com/openvm-org/openvm.git?tag=v1.7.0#425913bd) features=[] (*)
+│   │   │   │   └── openvm-rv32im-guest v1.7.0 (https://github.com/openvm-org/openvm.git?tag=v1.7.0#425913bd) features=[]
+│   │   │   │       ├── openvm-custom-insn v0.1.0 (proc-macro) (https://github.com/openvm-org/openvm.git?tag=v1.7.0#425913bd) features=[] (*)
+│   │   │   │       └── strum_macros v0.26.4 (proc-macro) features=[]
+│   │   │   │           ├── heck v0.5.0 features=[]
+│   │   │   │           ├── proc-macro2 v1.0.107 features=[default,proc-macro] (*)
+│   │   │   │           ├── quote v1.0.47 features=[default,proc-macro] (*)
+│   │   │   │           ├── rustversion v1.0.23 (proc-macro) features=[]
+│   │   │   │           └── syn v2.0.119 features=[clone-impls,default,derive,extra-traits,full,parsing,printing,proc-macro,visit,visit-mut] (*)
+│   │   │   ├── openvm-rv32im-guest v1.7.0 (https://github.com/openvm-org/openvm.git?tag=v1.7.0#425913bd) features=[] (*)
+│   │   │   └── serde v1.0.229 features=[alloc,derive,serde_derive,std]
+│   │   │       ├── serde_core v1.0.229 features=[alloc,result,std]
+│   │   │       └── serde_derive v1.0.229 (proc-macro) features=[default]
+│   │   │           ├── proc-macro2 v1.0.107 features=[default,proc-macro] (*)
+│   │   │           ├── quote v1.0.47 features=[default,proc-macro] (*)
+│   │   │           └── syn v3.0.10 features=[clone-impls,default,derive,full,parsing,printing,proc-macro,visit,visit-mut] (*)
+│   │   ├── openvm-algebra-guest v1.7.0 (https://github.com/openvm-org/openvm.git?tag=v1.7.0#425913bd) features=[default]
+│   │   │   ├── once_cell v1.21.4 features=[alloc,default,race,std]
+│   │   │   ├── openvm-algebra-complex-macros v1.7.0 (proc-macro) (https://github.com/openvm-org/openvm.git?tag=v1.7.0#425913bd) features=[]
+│   │   │   │   ├── openvm-macros-common v1.7.0 (https://github.com/openvm-org/openvm.git?tag=v1.7.0#425913bd) features=[]
+│   │   │   │   │   └── syn v2.0.119 features=[clone-impls,default,derive,extra-traits,full,parsing,printing,proc-macro,visit,visit-mut] (*)
+│   │   │   │   ├── quote v1.0.47 features=[default,proc-macro] (*)
+│   │   │   │   └── syn v2.0.119 features=[clone-impls,default,derive,extra-traits,full,parsing,printing,proc-macro,visit,visit-mut] (*)
+│   │   │   ├── openvm-algebra-moduli-macros v1.7.0 (proc-macro) (https://github.com/openvm-org/openvm.git?tag=v1.7.0#425913bd) features=[]
+│   │   │   │   ├── num-bigint v0.4.8 features=[default,rand,std]
+│   │   │   │   │   ├── num-integer v0.1.47 features=[default,i128,std]
+│   │   │   │   │   │   └── num-traits v0.2.19 features=[default,i128,std]
+│   │   │   │   │   │       [build-dependencies]
+│   │   │   │   │   │       └── autocfg v1.5.1 features=[]
+│   │   │   │   │   ├── num-traits v0.2.19 features=[default,i128,std] (*)
+│   │   │   │   │   └── rand v0.8.8 features=[alloc,default,getrandom,libc,rand_chacha,std,std_rng]
+│   │   │   │   │       ├── libc v0.2.191 features=[]
+│   │   │   │   │       ├── rand_chacha v0.3.1 features=[std]
+│   │   │   │   │       │   ├── ppv-lite86 v0.2.21 features=[simd,std]
+│   │   │   │   │       │   │   └── zerocopy v0.8.66 features=[simd]
+│   │   │   │   │       │   └── rand_core v0.6.4 features=[alloc,getrandom,std]
+│   │   │   │   │       │       └── getrandom v0.2.17 features=[std]
+│   │   │   │   │       │           ├── cfg-if v1.0.5 features=[]
+│   │   │   │   │       │           └── libc v0.2.191 features=[]
+│   │   │   │   │       └── rand_core v0.6.4 features=[alloc,getrandom,std] (*)
+│   │   │   │   ├── num-prime v0.4.4 features=[big-int,num-bigint]
+│   │   │   │   │   ├── bitvec v1.1.1 features=[alloc,atomic,default,std]
+│   │   │   │   │   │   ├── funty v2.0.0 features=[]
+│   │   │   │   │   │   ├── radium v0.7.0 features=[]
+│   │   │   │   │   │   ├── tap v1.0.1 features=[]
+│   │   │   │   │   │   └── wyz v0.5.1 features=[]
+│   │   │   │   │   │       └── tap v1.0.1 features=[]
+│   │   │   │   │   ├── either v1.19.0 features=[default,std]
+│   │   │   │   │   ├── lru v0.12.5 features=[default,hashbrown]
+│   │   │   │   │   │   └── hashbrown v0.15.5 features=[allocator-api2,default,default-hasher,equivalent,inline-more,raw-entry]
+│   │   │   │   │   │       ├── allocator-api2 v0.2.22 features=[alloc]
+│   │   │   │   │   │       ├── equivalent v1.0.3 features=[]
+│   │   │   │   │   │       └── foldhash v0.1.5 features=[]
+│   │   │   │   │   ├── num-bigint v0.4.8 features=[default,rand,std] (*)
+│   │   │   │   │   ├── num-integer v0.1.47 features=[default,i128,std] (*)
+│   │   │   │   │   ├── num-modular v0.5.1 features=[num-bigint]
+│   │   │   │   │   │   ├── num-bigint v0.4.8 features=[default,rand,std] (*)
+│   │   │   │   │   │   ├── num-integer v0.1.47 features=[default,i128,std] (*)
+│   │   │   │   │   │   └── num-traits v0.2.19 features=[default,i128,std] (*)
+│   │   │   │   │   ├── num-traits v0.2.19 features=[default,i128,std] (*)
+│   │   │   │   │   └── rand v0.8.8 features=[alloc,default,getrandom,libc,rand_chacha,std,std_rng] (*)
+│   │   │   │   ├── openvm-macros-common v1.7.0 (https://github.com/openvm-org/openvm.git?tag=v1.7.0#425913bd) features=[] (*)
+│   │   │   │   ├── quote v1.0.47 features=[default,proc-macro] (*)
+│   │   │   │   └── syn v2.0.119 features=[clone-impls,default,derive,extra-traits,full,parsing,printing,proc-macro,visit,visit-mut] (*)
+│   │   │   ├── openvm-custom-insn v0.1.0 (proc-macro) (https://github.com/openvm-org/openvm.git?tag=v1.7.0#425913bd) features=[] (*)
+│   │   │   ├── openvm-rv32im-guest v1.7.0 (https://github.com/openvm-org/openvm.git?tag=v1.7.0#425913bd) features=[] (*)
+│   │   │   ├── serde-big-array v0.5.1 features=[]
+│   │   │   │   └── serde v1.0.229 features=[alloc,derive,serde_derive,std] (*)
+│   │   │   └── strum_macros v0.26.4 (proc-macro) features=[] (*)
+│   │   ├── openvm-algebra-moduli-macros v1.7.0 (proc-macro) (https://github.com/openvm-org/openvm.git?tag=v1.7.0#425913bd) features=[] (*)
+│   │   ├── openvm-ecc-guest v1.7.0 (https://github.com/openvm-org/openvm.git?tag=v1.7.0#425913bd) features=[alloc,default,std]
+│   │   │   ├── ecdsa v0.16.9 features=[alloc,arithmetic,der,digest,hazmat,rfc6979,signing,spki,std,verifying] (*)
+│   │   │   ├── elliptic-curve v0.13.8 features=[alloc,arithmetic,digest,ff,group,hazmat,sec1,std] (*)
+│   │   │   ├── group v0.13.0 features=[alloc,default] (*)
+│   │   │   ├── once_cell v1.21.4 features=[alloc,default,race,std]
+│   │   │   ├── openvm v1.7.0 (https://github.com/openvm-org/openvm.git?tag=v1.7.0#425913bd) features=[getrandom-unsupported,std] (*)
+│   │   │   ├── openvm-algebra-guest v1.7.0 (https://github.com/openvm-org/openvm.git?tag=v1.7.0#425913bd) features=[default] (*)
+│   │   │   ├── openvm-custom-insn v0.1.0 (proc-macro) (https://github.com/openvm-org/openvm.git?tag=v1.7.0#425913bd) features=[] (*)
+│   │   │   ├── openvm-ecc-sw-macros v1.7.0 (proc-macro) (https://github.com/openvm-org/openvm.git?tag=v1.7.0#425913bd) features=[]
+│   │   │   │   ├── openvm-macros-common v1.7.0 (https://github.com/openvm-org/openvm.git?tag=v1.7.0#425913bd) features=[] (*)
+│   │   │   │   ├── quote v1.0.47 features=[default,proc-macro] (*)
+│   │   │   │   └── syn v2.0.119 features=[clone-impls,default,derive,extra-traits,full,parsing,printing,proc-macro,visit,visit-mut] (*)
+│   │   │   ├── openvm-rv32im-guest v1.7.0 (https://github.com/openvm-org/openvm.git?tag=v1.7.0#425913bd) features=[] (*)
+│   │   │   ├── serde v1.0.229 features=[alloc,derive,serde_derive,std] (*)
+│   │   │   └── strum_macros v0.26.4 (proc-macro) features=[] (*)
+│   │   ├── openvm-ecc-sw-macros v1.7.0 (proc-macro) (https://github.com/openvm-org/openvm.git?tag=v1.7.0#425913bd) features=[] (*)
+│   │   └── serde v1.0.229 features=[alloc,derive,serde_derive,std] (*)
+│   ├── lean-sphincs v0.1.0 (/Users/hhq/workspace/openvm-leanSPHINCS/vendor/lean-sphincs) features=[full-native]
+│   │   └── alloy-primitives v1.7.3 (https://github.com/alloy-rs/core?rev=70a63bd609da78dcf03e593ae772fec883ce7768#70a63bd6) features=[k256,map,native-keccak,rlp,std] (*)
+│   └── openvm-ecc-guest v1.7.0 (https://github.com/openvm-org/openvm.git?tag=v1.7.0#425913bd) features=[alloc,default,std] (*)
+├── k256 v0.13.4 (https://github.com/openvm-org/openvm.git?tag=v1.7.0#425913bd) features=[arithmetic,default,ecdsa,ecdsa-core,std] (*)
+├── openvm v1.7.0 (https://github.com/openvm-org/openvm.git?tag=v1.7.0#425913bd) features=[getrandom-unsupported,std] (*)
+├── openvm-algebra-guest v1.7.0 (https://github.com/openvm-org/openvm.git?tag=v1.7.0#425913bd) features=[default] (*)
+├── openvm-ecc-guest v1.7.0 (https://github.com/openvm-org/openvm.git?tag=v1.7.0#425913bd) features=[alloc,default,std] (*)
+└── openvm-keccak256-guest v1.7.0 (https://github.com/openvm-org/openvm.git?tag=v1.7.0#425913bd) features=[default]
+    └── openvm-platform v1.7.0 (https://github.com/openvm-org/openvm.git?tag=v1.7.0#425913bd) features=[export-libm,rust-runtime,std] (*)
+        0.17 real         0.08 user         0.06 sys
+            90341376  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                8124  page reclaims
+                   2  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 100  voluntary context switches
+                 177  involuntary context switches
+          1606133989  instructions retired
+           533127992  cycles elapsed
+            66323224  peak memory footprint

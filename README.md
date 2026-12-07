@@ -1,5 +1,12 @@
 # leanSPHINCS verification in OpenVM
 
+The new [authentication comparison](docs/auth-comparison.md) measures actual Alloy
+ecrecover and full-native leanSPHINCS with a shared guest/config, diverse paired
+fixtures, and repeated measurements. See the [new measured table](results/auth-repeated/REPORT.md)
+for five-repeat medians/ranges and the explicit unmeasured large-proof sizes.
+The tables below retain the original lean-only
+experiment; do not compare them directly with the new config.
+
 An independent, reproducible experiment measuring **verification only** for the
 experimental Keccak leanSPHINCS configuration in OpenVM **v1.7.0**. This is not a
 standard FIPS 205 parameter set or audited production cryptography.

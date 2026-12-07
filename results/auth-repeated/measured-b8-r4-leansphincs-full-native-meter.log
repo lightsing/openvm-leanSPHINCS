@@ -1,0 +1,25 @@
+$ cargo openvm run --exe /Users/hhq/workspace/openvm-leanSPHINCS/target/auth-guest/openvm/release/auth-guest.vmexe --config /Users/hhq/workspace/openvm-leanSPHINCS/auth-openvm.toml --target-dir /Users/hhq/workspace/openvm-leanSPHINCS/target/auth-keys/1849490d43b52f9c --input /Users/hhq/workspace/openvm-leanSPHINCS/results/auth-repeated/input-leansphincs-full-native-b8-valid.json --mode meter
+[1;32mINFO    [0m coset_lde_batch [ 2.82ms | 100.00% ] dims: 9x65536 | added_bits: 1
+[1;32mINFO    [0m execute_metered_cost [ 4.71ms | 100.00% ]
+[1;32mINFO    [0m ｉ [info]: instructions_executed=865779
+Execution output: [180, 142, 235, 240, 128, 135, 99, 171, 65, 121, 6, 37, 189, 90, 233, 153, 103, 160, 31, 71, 6, 97, 225, 180, 79, 97, 196, 16, 253, 148, 50, 16]
+Number of instructions executed: 865779
+Total cost: 496255525
+        0.22 real         0.21 user         0.08 sys
+           596443136  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               49595  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+                 773  involuntary context switches
+          3678844180  instructions retired
+          1046939822  cycles elapsed
+           588219328  peak memory footprint

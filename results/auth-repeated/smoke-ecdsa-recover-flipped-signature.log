@@ -1,0 +1,22 @@
+$ cargo openvm run --exe /Users/hhq/workspace/openvm-leanSPHINCS/target/auth-guest/openvm/release/auth-guest.vmexe --config /Users/hhq/workspace/openvm-leanSPHINCS/auth-openvm.toml --target-dir /Users/hhq/workspace/openvm-leanSPHINCS/target/auth-keys/1849490d43b52f9c --input /Users/hhq/workspace/openvm-leanSPHINCS/results/auth-repeated/input-ecdsa-recover-b8-flipped-signature.json
+[1;32mINFO    [0m execute_e1 [ 3.52ms | 100.00% ]
+[1;32mINFO    [0m ｉ [info]: instructions_executed=121373
+Execution output: [20, 176, 149, 20, 28, 151, 17, 14, 218, 90, 51, 223, 119, 224, 32, 70, 123, 167, 30, 66, 201, 246, 113, 171, 249, 146, 214, 24, 146, 213, 205, 97]
+        0.05 real         0.03 user         0.01 sys
+            48005120  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                6641  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+                 208  involuntary context switches
+           584628411  instructions retired
+           192698865  cycles elapsed
+            39272976  peak memory footprint

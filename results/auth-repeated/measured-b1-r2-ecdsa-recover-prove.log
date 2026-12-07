@@ -1,0 +1,908 @@
+$ cargo openvm prove app --exe /Users/hhq/workspace/openvm-leanSPHINCS/target/auth-guest/openvm/release/auth-guest.vmexe --config /Users/hhq/workspace/openvm-leanSPHINCS/auth-openvm.toml --target-dir /Users/hhq/workspace/openvm-leanSPHINCS/target/auth-keys/1849490d43b52f9c --input /Users/hhq/workspace/openvm-leanSPHINCS/results/auth-repeated/input-ecdsa-recover-b1-valid.json --app-pk /Users/hhq/workspace/openvm-leanSPHINCS/target/auth-keys/1849490d43b52f9c/openvm/app.pk --proof /Users/hhq/workspace/openvm-leanSPHINCS/results/auth-repeated/measured-b1-r2-ecdsa-recover.app.proof --segment-max-cells 120000000
+[1;32mINFO    [0m coset_lde_batch [ 2.03ms | 100.00% ] dims: 9x65536 | added_bits: 1
+[1;32mINFO    [0m generate Keccak trace [ 40.7µs | 100.00% ]
+[1;32mINFO    [0m generate Keccak trace [ 67.0µs | 100.00% ]
+[1;32mINFO    [0m generate Keccak trace [ 37.5µs | 100.00% ]
+[1;32mINFO    [0m generate Keccak trace [ 29.5µs | 100.00% ]
+[1;32mINFO    [0m app_prove [ 1.32s | 2.41% / 100.00% ] group: "app_proof"
+[1;32mINFO    [0m ┝━ execute_metered [ 902µs | 0.07% ]
+[1;32mINFO    [0m │  ┕━ ｉ [info]: Segment   0 | instret          0 |    24577 instructions |   19392692 cells |    1865479 interactions |   524288 max height (RangeTupleCheckerAir<2>) [TERMINATED]
+[1;32mINFO    [0m ┝━ ｉ [info]: instructions_executed=24577
+[1;32mINFO    [0m ┝━ prove_segment [ 1.29s | 0.00% / 97.52% ] segment: 0
+[1;32mINFO    [0m │  ┕━ total_proof [ 1.29s | 2.98% / 97.52% ]
+[1;32mINFO    [0m │     ┝━ execute_preflight [ 10.2ms | 0.75% / 0.78% ]
+[1;32mINFO    [0m │     │  ┝━ ｉ [info]: instructions_executed=24577
+[1;32mINFO    [0m │     │  ┕━ memory_finalize [ 278µs | 0.02% ]
+[1;32mINFO    [0m │     ┝━ trace_gen [ 196ms | 0.52% / 14.86% ]
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 4.09ms | 0.31% ] air: "VmAirWrapper<Rv32VecHeapAdapterAir<1, 2, 2, 32, 32>, FieldExpressionCoreAir>"
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 2.43ms | 0.18% ] air: "VmAirWrapper<Rv32VecHeapAdapterAir<2, 2, 2, 32, 32>, FieldExpressionCoreAir>"
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 27.4µs | 0.00% ] air: "VmAirWrapper<Rv32IsEqualModAdapterAir<2, 1, 32, 32>, ModularIsEqualCoreAir<32, 4, 8>"
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 89.0µs | 0.01% ] air: "VmAirWrapper<Rv32VecHeapAdapterAir<2, 1, 1, 32, 32>, FieldExpressionCoreAir>"
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 22.0µs | 0.00% ] air: "VmAirWrapper<Rv32VecHeapAdapterAir<2, 1, 1, 32, 32>, FieldExpressionCoreAir>"
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 224µs | 0.02% ] air: "VmAirWrapper<Rv32IsEqualModAdapterAir<2, 1, 32, 32>, ModularIsEqualCoreAir<32, 4, 8>"
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 48.9µs | 0.00% ] air: "VmAirWrapper<Rv32VecHeapAdapterAir<2, 1, 1, 32, 32>, FieldExpressionCoreAir>"
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 18.2µs | 0.00% ] air: "VmAirWrapper<Rv32VecHeapAdapterAir<2, 1, 1, 32, 32>, FieldExpressionCoreAir>"
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 15.0µs | 0.00% ] air: "VmAirWrapper<Rv32MultAdapterAir, MultiplicationCoreAir<4, 8>"
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 255µs | 0.02% ] air: "KeccakVmAir"
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 25.3µs | 0.00% ] air: "Rv32HintStoreAir"
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 39.5µs | 0.00% ] air: "VmAirWrapper<Rv32RdWriteAdapterAir, Rv32AuipcCoreAir>"
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 94.1µs | 0.01% ] air: "VmAirWrapper<Rv32JalrAdapterAir, Rv32JalrCoreAir>"
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 54.3µs | 0.00% ] air: "VmAirWrapper<Rv32CondRdWriteAdapterAir, Rv32JalLuiCoreAir>"
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 108µs | 0.01% ] air: "VmAirWrapper<Rv32BranchAdapterAir, BranchLessThanCoreAir<4, 8>"
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 332µs | 0.03% ] air: "VmAirWrapper<Rv32BranchAdapterAir, BranchEqualCoreAir<4>"
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 179µs | 0.01% ] air: "VmAirWrapper<Rv32LoadStoreAdapterAir, LoadSignExtendCoreAir<4, 8>"
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 1.31ms | 0.10% ] air: "VmAirWrapper<Rv32LoadStoreAdapterAir, LoadStoreCoreAir<4>"
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 354µs | 0.03% ] air: "VmAirWrapper<Rv32BaseAluAdapterAir, ShiftCoreAir<4, 8>"
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 93.7µs | 0.01% ] air: "VmAirWrapper<Rv32BaseAluAdapterAir, LessThanCoreAir<4, 8>"
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 1.05ms | 0.08% ] air: "VmAirWrapper<Rv32BaseAluAdapterAir, BaseAluCoreAir<4, 8>"
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 56.1µs | 0.00% ] air: "PhantomAir"
+[1;32mINFO    [0m │     │  ┝━ generate Poseidon2 trace [ 694µs | 0.05% ]
+[1;32mINFO    [0m │     │  ┝━ system_trace_gen [ 178ms | 11.27% / 13.46% ]
+[1;32mINFO    [0m │     │  │  ┕━ memory_to_vec_partition [ 28.8ms | 2.19% ]
+[1;32mINFO    [0m │     │  ┕━ ｉ [info]:  | main_cells_used: 2981473 | total_cells_used: 13610995
+[1;32mINFO    [0m │     ┕━ stark_prove_excluding_trace [ 1.04s | 0.34% / 78.91% ]
+[1;32mINFO    [0m │        ┝━ ｉ [info]:  | num_air: 33
+[1;32mINFO    [0m │        ┝━ main_trace_commit [ 163ms | 9.38% / 12.33% ]
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 1.28ms | 0.10% ] dims: 1x65536 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 98.9µs | 0.01% ] dims: 5x2 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 356µs | 0.03% ] dims: 20x2048 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 262µs | 0.02% ] dims: 33x2048 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 292µs | 0.02% ] dims: 17x4096 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 242µs | 0.02% ] dims: 25x1024 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 227µs | 0.02% ] dims: 41x512 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 431µs | 0.03% ] dims: 547x256 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 348µs | 0.03% ] dims: 625x256 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 71.5µs | 0.01% ] dims: 166x8 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 73.1µs | 0.01% ] dims: 263x4 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 58.2µs | 0.00% ] dims: 199x2 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 775µs | 0.06% ] dims: 166x1024 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 78.1µs | 0.01% ] dims: 263x8 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 60.5µs | 0.00% ] dims: 199x4 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 57.1µs | 0.00% ] dims: 31x4 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 19.6ms | 1.48% ] dims: 1x524288 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 573µs | 0.04% ] dims: 3163x128 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 126µs | 0.01% ] dims: 32x64 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 210µs | 0.02% ] dims: 20x256 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 182µs | 0.01% ] dims: 28x512 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 258µs | 0.02% ] dims: 18x512 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 213µs | 0.02% ] dims: 32x1024 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 338µs | 0.03% ] dims: 26x4096 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 203µs | 0.02% ] dims: 36x1024 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 863µs | 0.07% ] dims: 41x8192 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 370µs | 0.03% ] dims: 53x2048 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 246µs | 0.02% ] dims: 37x512 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 950µs | 0.07% ] dims: 36x8192 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 1.44ms | 0.11% ] dims: 2x65536 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 76.2µs | 0.01% ] dims: 6x2 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 1.33ms | 0.10% ] dims: 300x2048 | added_bits: 1
+[1;32mINFO    [0m │        │  ┕━ coset_lde_batch [ 7.36ms | 0.56% ] dims: 1x262144 | added_bits: 1
+[1;32mINFO    [0m │        ┝━ ｉ [info]: total_trace_cells = 13_616_520 (excluding preprocessed)
+[1;32mINFO    [0m │        ┝━ ｉ [info]: preprocessed_trace_cells = 1_769_474
+[1;32mINFO    [0m │        ┝━ ｉ [info]: main_trace_cells = 4_257_856
+[1;32mINFO    [0m │        ┝━ ｉ [info]: perm_trace_cells = 9_358_664
+[1;32mINFO    [0m │        ┝━ ｉ [info]: quotient_poly_cells = 4_251_408
+[1;32mINFO    [0m │        ┝━ grind for proof-of-work witness [ 11.0ms | 0.84% ]
+[1;32mINFO    [0m │        ┝━ generate_perm_trace [ 14.2ms | 1.08% ]
+[1;32mINFO    [0m │        ┝━ perm_trace_commit [ 142ms | 9.01% / 10.73% ]
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 1.25ms | 0.09% ] dims: 8x65536 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 46.5µs | 0.00% ] dims: 16x2 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 241µs | 0.02% ] dims: 12x2048 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 178µs | 0.01% ] dims: 16x2048 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 213µs | 0.02% ] dims: 16x4096 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 133µs | 0.01% ] dims: 16x1024 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 96.7µs | 0.01% ] dims: 16x512 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 349µs | 0.03% ] dims: 836x256 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 442µs | 0.03% ] dims: 860x256 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 92.3µs | 0.01% ] dims: 56x8 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 73.0µs | 0.01% ] dims: 320x4 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 37.9µs | 0.00% ] dims: 192x2 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 218µs | 0.02% ] dims: 56x1024 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 73.6µs | 0.01% ] dims: 320x8 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 79.5µs | 0.01% ] dims: 192x4 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 56.8µs | 0.00% ] dims: 52x4 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 9.93ms | 0.75% ] dims: 8x524288 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 235µs | 0.02% ] dims: 1056x128 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 97.8µs | 0.01% ] dims: 44x64 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 137µs | 0.01% ] dims: 28x256 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 130µs | 0.01% ] dims: 36x512 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 118µs | 0.01% ] dims: 28x512 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 170µs | 0.01% ] dims: 32x1024 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 280µs | 0.02% ] dims: 28x4096 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 171µs | 0.01% ] dims: 52x1024 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 663µs | 0.05% ] dims: 52x8192 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 316µs | 0.02% ] dims: 52x2048 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 145µs | 0.01% ] dims: 40x512 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 700µs | 0.05% ] dims: 52x8192 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 1.18ms | 0.09% ] dims: 8x65536 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 72.3µs | 0.01% ] dims: 12x2 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 186µs | 0.01% ] dims: 8x2048 | added_bits: 1
+[1;32mINFO    [0m │        │  ┕━ coset_lde_batch [ 4.58ms | 0.35% ] dims: 8x262144 | added_bits: 1
+[1;32mINFO    [0m │        ┝━ quotient_poly_compute [ 51.5ms | 3.91% ]
+[1;32mINFO    [0m │        ┝━ quotient_poly_commit [ 135ms | 8.12% / 10.25% ]
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 1.56ms | 0.12% ] dims: 4x65536 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 50.2µs | 0.00% ] dims: 4x2 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 46.1µs | 0.00% ] dims: 4x2 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 171µs | 0.01% ] dims: 4x2048 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 152µs | 0.01% ] dims: 4x2048 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 169µs | 0.01% ] dims: 4x2048 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 194µs | 0.01% ] dims: 4x2048 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 345µs | 0.03% ] dims: 4x4096 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 188µs | 0.01% ] dims: 4x4096 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 145µs | 0.01% ] dims: 4x1024 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 146µs | 0.01% ] dims: 4x1024 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 103µs | 0.01% ] dims: 4x512 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 91.4µs | 0.01% ] dims: 4x512 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 106µs | 0.01% ] dims: 4x256 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 89.1µs | 0.01% ] dims: 4x256 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 95.5µs | 0.01% ] dims: 4x256 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 87.4µs | 0.01% ] dims: 4x256 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 74.1µs | 0.01% ] dims: 4x8 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 61.6µs | 0.00% ] dims: 4x8 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 59.5µs | 0.00% ] dims: 4x4 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 72.1µs | 0.01% ] dims: 4x4 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 54.7µs | 0.00% ] dims: 4x2 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 55.5µs | 0.00% ] dims: 4x2 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 129µs | 0.01% ] dims: 4x1024 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 95.5µs | 0.01% ] dims: 4x1024 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 91.1µs | 0.01% ] dims: 4x8 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 56.3µs | 0.00% ] dims: 4x8 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 76.2µs | 0.01% ] dims: 4x4 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 82.6µs | 0.01% ] dims: 4x4 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 93.7µs | 0.01% ] dims: 4x4 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 70.9µs | 0.01% ] dims: 4x4 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 11.7ms | 0.88% ] dims: 4x524288 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 121µs | 0.01% ] dims: 4x128 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 87.4µs | 0.01% ] dims: 4x128 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 104µs | 0.01% ] dims: 4x64 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 111µs | 0.01% ] dims: 4x64 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 71.9µs | 0.01% ] dims: 4x256 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 102µs | 0.01% ] dims: 4x256 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 105µs | 0.01% ] dims: 4x512 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 80.4µs | 0.01% ] dims: 4x512 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 96.6µs | 0.01% ] dims: 4x512 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 121µs | 0.01% ] dims: 4x512 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 140µs | 0.01% ] dims: 4x1024 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 210µs | 0.02% ] dims: 4x1024 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 340µs | 0.03% ] dims: 4x4096 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 204µs | 0.02% ] dims: 4x4096 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 97.9µs | 0.01% ] dims: 4x1024 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 119µs | 0.01% ] dims: 4x1024 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 288µs | 0.02% ] dims: 4x8192 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 244µs | 0.02% ] dims: 4x8192 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 112µs | 0.01% ] dims: 4x2048 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 122µs | 0.01% ] dims: 4x2048 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 77.5µs | 0.01% ] dims: 4x512 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 115µs | 0.01% ] dims: 4x512 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 200µs | 0.02% ] dims: 4x8192 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 179µs | 0.01% ] dims: 4x8192 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 951µs | 0.07% ] dims: 4x65536 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 1.21ms | 0.09% ] dims: 4x65536 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 71.2µs | 0.01% ] dims: 4x2 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 45.0µs | 0.00% ] dims: 4x2 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 149µs | 0.01% ] dims: 4x2048 | added_bits: 1
+[1;32mINFO    [0m │        │  ┝━ coset_lde_batch [ 106µs | 0.01% ] dims: 4x2048 | added_bits: 1
+[1;32mINFO    [0m │        │  ┕━ coset_lde_batch [ 5.62ms | 0.43% ] dims: 4x262144 | added_bits: 1
+[1;32mINFO    [0m │        ┕━ pcs_opening [ 520ms | 0.26% / 39.43% ]
+[1;32mINFO    [0m │           ┝━ grind for proof-of-work witness [ 32.1µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ compute_inverse_denominators [ 11.2ms | 0.85% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 18.8µs | 0.00% / 0.00% ] dims: 1x4
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 17.0µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 20.2µs | 0.00% / 0.00% ] dims: 1x4
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 18.4µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 1.17ms | 0.00% / 0.09% ] dims: 2x1048576
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 1.16ms | 0.09% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 1.42ms | 0.00% / 0.11% ] dims: 2x1048576
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 1.42ms | 0.11% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 186µs | 0.00% / 0.01% ] dims: 3x131072
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 181µs | 0.01% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 172µs | 0.00% / 0.01% ] dims: 3x131072
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 164µs | 0.01% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 679µs | 0.00% / 0.05% ] dims: 2x524288
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 677µs | 0.05% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 535µs | 0.00% / 0.04% ] dims: 2x524288
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 533µs | 0.04% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 248µs | 0.00% / 0.02% ] dims: 9x131072
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 244µs | 0.02% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 195µs | 0.00% / 0.01% ] dims: 9x131072
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 189µs | 0.01% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 118µs | 0.00% / 0.01% ] dims: 1x131072
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 118µs | 0.01% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 116µs | 0.00% / 0.01% ] dims: 1x131072
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 115µs | 0.01% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 22.8µs | 0.00% / 0.00% ] dims: 5x4
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 19.8µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 19.5µs | 0.00% / 0.00% ] dims: 5x4
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 15.2µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 67.0µs | 0.00% / 0.01% ] dims: 20x4096
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 56.8µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 93.5µs | 0.00% / 0.01% ] dims: 20x4096
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 81.5µs | 0.01% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 82.6µs | 0.00% / 0.01% ] dims: 33x4096
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 66.1µs | 0.01% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 71.0µs | 0.00% / 0.01% ] dims: 33x4096
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 54.6µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 102µs | 0.00% / 0.01% ] dims: 17x8192
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 73.9µs | 0.01% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 71.4µs | 0.00% / 0.01% ] dims: 17x8192
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 62.1µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 62.9µs | 0.00% / 0.00% ] dims: 25x2048
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 51.3µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 49.2µs | 0.00% / 0.00% ] dims: 25x2048
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 32.7µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 65.7µs | 0.00% / 0.00% ] dims: 41x1024
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 46.6µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 66.1µs | 0.00% / 0.01% ] dims: 41x1024
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 46.3µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 325µs | 0.02% / 0.02% ] dims: 547x512
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 78.5µs | 0.01% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 318µs | 0.02% / 0.02% ] dims: 547x512
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 70.5µs | 0.01% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 350µs | 0.02% / 0.03% ] dims: 625x512
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 73.6µs | 0.01% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 354µs | 0.02% / 0.03% ] dims: 625x512
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 68.6µs | 0.01% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 113µs | 0.01% / 0.01% ] dims: 166x16
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 31.8µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 112µs | 0.01% / 0.01% ] dims: 166x16
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 28.1µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 152µs | 0.01% / 0.01% ] dims: 263x8
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 28.2µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 151µs | 0.01% / 0.01% ] dims: 263x8
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 26.7µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 121µs | 0.01% / 0.01% ] dims: 199x4
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 29.3µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 126µs | 0.01% / 0.01% ] dims: 199x4
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 34.0µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 151µs | 0.01% / 0.01% ] dims: 166x2048
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 74.8µs | 0.01% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 145µs | 0.01% / 0.01% ] dims: 166x2048
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 65.8µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 156µs | 0.01% / 0.01% ] dims: 263x16
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 38.0µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 153µs | 0.01% / 0.01% ] dims: 263x16
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 32.0µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 122µs | 0.01% / 0.01% ] dims: 199x8
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 30.9µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 134µs | 0.01% / 0.01% ] dims: 199x8
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 34.1µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 44.8µs | 0.00% / 0.00% ] dims: 31x8
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 26.9µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 41.3µs | 0.00% / 0.00% ] dims: 31x8
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 25.5µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 1.09ms | 0.00% / 0.08% ] dims: 1x1048576
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 1.09ms | 0.08% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 1.12ms | 0.00% / 0.08% ] dims: 1x1048576
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 1.11ms | 0.08% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 1.65ms | 0.11% / 0.12% ] dims: 3163x256
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 203µs | 0.02% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 1.56ms | 0.11% / 0.12% ] dims: 3163x256
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 169µs | 0.01% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 49.8µs | 0.00% / 0.00% ] dims: 32x128
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 34.2µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 37.6µs | 0.00% / 0.00% ] dims: 32x128
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 22.2µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 27.0µs | 0.00% / 0.00% ] dims: 20x512
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 17.2µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 55.2µs | 0.00% / 0.00% ] dims: 20x512
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 45.4µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 42.0µs | 0.00% / 0.00% ] dims: 28x1024
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 27.9µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 49.0µs | 0.00% / 0.00% ] dims: 28x1024
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 34.4µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 48.1µs | 0.00% / 0.00% ] dims: 18x1024
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 39.2µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 38.9µs | 0.00% / 0.00% ] dims: 18x1024
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 30.1µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 73.4µs | 0.00% / 0.01% ] dims: 32x2048
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 54.1µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 80.3µs | 0.00% / 0.01% ] dims: 32x2048
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 65.0µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 86.8µs | 0.00% / 0.01% ] dims: 26x8192
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 74.3µs | 0.01% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 66.2µs | 0.00% / 0.01% ] dims: 26x8192
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 52.3µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 55.4µs | 0.00% / 0.00% ] dims: 36x2048
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 38.4µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 52.9µs | 0.00% / 0.00% ] dims: 36x2048
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 35.5µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 120µs | 0.00% / 0.01% ] dims: 41x16384
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 97.5µs | 0.01% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 115µs | 0.00% / 0.01% ] dims: 41x16384
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 95.1µs | 0.01% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 99.9µs | 0.00% / 0.01% ] dims: 53x4096
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 75.5µs | 0.01% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 94.0µs | 0.00% / 0.01% ] dims: 53x4096
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 65.4µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 61.0µs | 0.00% / 0.00% ] dims: 37x1024
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 43.8µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 74.7µs | 0.00% / 0.01% ] dims: 37x1024
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 56.7µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 104µs | 0.00% / 0.01% ] dims: 36x16384
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 86.2µs | 0.01% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 102µs | 0.00% / 0.01% ] dims: 36x16384
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 83.5µs | 0.01% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 119µs | 0.00% / 0.01% ] dims: 2x131072
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 117µs | 0.01% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 114µs | 0.00% / 0.01% ] dims: 2x131072
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 112µs | 0.01% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 14.6µs | 0.00% / 0.00% ] dims: 6x4
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 11.2µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 16.8µs | 0.00% / 0.00% ] dims: 6x4
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 13.6µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 266µs | 0.01% / 0.02% ] dims: 300x4096
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 110µs | 0.01% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 255µs | 0.01% / 0.02% ] dims: 300x4096
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 117µs | 0.01% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 444µs | 0.00% / 0.03% ] dims: 1x524288
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 443µs | 0.03% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 422µs | 0.00% / 0.03% ] dims: 1x524288
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 418µs | 0.03% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 161µs | 0.00% / 0.01% ] dims: 8x131072
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 151µs | 0.01% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 174µs | 0.00% / 0.01% ] dims: 8x131072
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 168µs | 0.01% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 33.3µs | 0.00% / 0.00% ] dims: 16x4
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 24.7µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 21.8µs | 0.00% / 0.00% ] dims: 16x4
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 12.3µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 40.2µs | 0.00% / 0.00% ] dims: 12x4096
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 34.3µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 59.7µs | 0.00% / 0.00% ] dims: 12x4096
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 53.8µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 47.5µs | 0.00% / 0.00% ] dims: 16x4096
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 39.8µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 51.7µs | 0.00% / 0.00% ] dims: 16x4096
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 43.9µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 49.1µs | 0.00% / 0.00% ] dims: 16x8192
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 41.4µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 55.2µs | 0.00% / 0.00% ] dims: 16x8192
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 47.5µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 53.8µs | 0.00% / 0.00% ] dims: 16x2048
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 46.1µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 37.5µs | 0.00% / 0.00% ] dims: 16x2048
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 29.7µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 50.4µs | 0.00% / 0.00% ] dims: 16x1024
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 42.5µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 37.6µs | 0.00% / 0.00% ] dims: 16x1024
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 29.8µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 494µs | 0.03% / 0.04% ] dims: 836x512
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 110µs | 0.01% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 456µs | 0.03% / 0.03% ] dims: 836x512
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 87.8µs | 0.01% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 472µs | 0.03% / 0.04% ] dims: 860x512
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 90.1µs | 0.01% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 494µs | 0.03% / 0.04% ] dims: 860x512
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 98.6µs | 0.01% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 68.8µs | 0.00% / 0.01% ] dims: 56x16
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 42.6µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 88.0µs | 0.00% / 0.01% ] dims: 56x16
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 55.4µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 172µs | 0.01% / 0.01% ] dims: 320x8
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 27.3µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 234µs | 0.01% / 0.02% ] dims: 320x8
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 77.2µs | 0.01% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 116µs | 0.01% / 0.01% ] dims: 192x4
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 26.8µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 112µs | 0.01% / 0.01% ] dims: 192x4
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 19.6µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 79.0µs | 0.00% / 0.01% ] dims: 56x2048
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 52.8µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 77.8µs | 0.00% / 0.01% ] dims: 56x2048
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 51.5µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 170µs | 0.01% / 0.01% ] dims: 320x16
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 26.6µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 195µs | 0.01% / 0.01% ] dims: 320x16
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 24.3µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 118µs | 0.01% / 0.01% ] dims: 192x8
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 25.3µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 128µs | 0.01% / 0.01% ] dims: 192x8
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 28.8µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 56.8µs | 0.00% / 0.00% ] dims: 52x8
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 26.3µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 51.0µs | 0.00% / 0.00% ] dims: 52x8
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 25.5µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 1.22ms | 0.00% / 0.09% ] dims: 8x1048576
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 1.21ms | 0.09% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 1.10ms | 0.00% / 0.08% ] dims: 8x1048576
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 1.10ms | 0.08% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 573µs | 0.04% / 0.04% ] dims: 1056x256
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 98.5µs | 0.01% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 561µs | 0.04% / 0.04% ] dims: 1056x256
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 86.2µs | 0.01% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 77.6µs | 0.00% / 0.01% ] dims: 44x128
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 56.8µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 41.0µs | 0.00% / 0.00% ] dims: 44x128
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 20.2µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 65.2µs | 0.00% / 0.00% ] dims: 28x512
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 51.5µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 53.5µs | 0.00% / 0.00% ] dims: 28x512
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 39.5µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 87.5µs | 0.00% / 0.01% ] dims: 36x1024
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 70.5µs | 0.01% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 54.5µs | 0.00% / 0.00% ] dims: 36x1024
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 36.0µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 76.5µs | 0.00% / 0.01% ] dims: 28x1024
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 62.8µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 72.8µs | 0.00% / 0.01% ] dims: 28x1024
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 59.3µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 113µs | 0.00% / 0.01% ] dims: 32x2048
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 97.3µs | 0.01% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 53.8µs | 0.00% / 0.00% ] dims: 32x2048
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 38.6µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 108µs | 0.00% / 0.01% ] dims: 28x8192
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 94.5µs | 0.01% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 61.7µs | 0.00% / 0.00% ] dims: 28x8192
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 48.3µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 91.8µs | 0.00% / 0.01% ] dims: 52x2048
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 46.6µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 71.2µs | 0.00% / 0.01% ] dims: 52x2048
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 46.1µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 130µs | 0.00% / 0.01% ] dims: 52x16384
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 105µs | 0.01% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 133µs | 0.00% / 0.01% ] dims: 52x16384
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 108µs | 0.01% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 86.0µs | 0.00% / 0.01% ] dims: 52x4096
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 61.3µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 86.6µs | 0.00% / 0.01% ] dims: 52x4096
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 61.8µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 60.0µs | 0.00% / 0.00% ] dims: 40x1024
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 41.1µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 75.9µs | 0.00% / 0.01% ] dims: 40x1024
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 55.8µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 135µs | 0.00% / 0.01% ] dims: 52x16384
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 111µs | 0.01% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 112µs | 0.00% / 0.01% ] dims: 52x16384
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 87.4µs | 0.01% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 182µs | 0.00% / 0.01% ] dims: 8x131072
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 177µs | 0.01% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 355µs | 0.00% / 0.03% ] dims: 8x131072
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 346µs | 0.03% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 26.0µs | 0.00% / 0.00% ] dims: 12x4
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 18.1µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 33.0µs | 0.00% / 0.00% ] dims: 12x4
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 25.7µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 70.2µs | 0.00% / 0.01% ] dims: 8x4096
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 66.1µs | 0.01% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 31.0µs | 0.00% / 0.00% ] dims: 8x4096
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 27.0µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 438µs | 0.00% / 0.03% ] dims: 8x524288
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 434µs | 0.03% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 526µs | 0.00% / 0.04% ] dims: 8x524288
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 522µs | 0.04% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 130µs | 0.00% / 0.01% ] dims: 4x131072
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 127µs | 0.01% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 16.9µs | 0.00% / 0.00% ] dims: 4x4
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 14.5µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 15.8µs | 0.00% / 0.00% ] dims: 4x4
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 13.5µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 32.7µs | 0.00% / 0.00% ] dims: 4x4096
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 30.3µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 48.8µs | 0.00% / 0.00% ] dims: 4x4096
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 46.5µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 38.5µs | 0.00% / 0.00% ] dims: 4x4096
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 36.2µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 33.5µs | 0.00% / 0.00% ] dims: 4x4096
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 31.2µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 58.0µs | 0.00% / 0.00% ] dims: 4x8192
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 55.6µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 51.1µs | 0.00% / 0.00% ] dims: 4x8192
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 48.8µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 34.2µs | 0.00% / 0.00% ] dims: 4x2048
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 31.8µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 29.6µs | 0.00% / 0.00% ] dims: 4x2048
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 27.3µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 32.4µs | 0.00% / 0.00% ] dims: 4x1024
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 30.0µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 66.8µs | 0.00% / 0.01% ] dims: 4x1024
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 64.0µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 40.1µs | 0.00% / 0.00% ] dims: 4x512
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 37.3µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 43.2µs | 0.00% / 0.00% ] dims: 4x512
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 40.9µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 23.8µs | 0.00% / 0.00% ] dims: 4x512
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 21.3µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 32.9µs | 0.00% / 0.00% ] dims: 4x512
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 30.6µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 18.5µs | 0.00% / 0.00% ] dims: 4x16
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 16.0µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 19.1µs | 0.00% / 0.00% ] dims: 4x16
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 16.8µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 15.3µs | 0.00% / 0.00% ] dims: 4x8
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 13.1µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 17.0µs | 0.00% / 0.00% ] dims: 4x8
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 13.8µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 21.0µs | 0.00% / 0.00% ] dims: 4x4
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 18.5µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 15.8µs | 0.00% / 0.00% ] dims: 4x4
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 13.5µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 38.6µs | 0.00% / 0.00% ] dims: 4x2048
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 36.2µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 53.1µs | 0.00% / 0.00% ] dims: 4x2048
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 50.8µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 20.1µs | 0.00% / 0.00% ] dims: 4x16
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 17.6µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 18.4µs | 0.00% / 0.00% ] dims: 4x16
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 16.0µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 20.5µs | 0.00% / 0.00% ] dims: 4x8
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 18.0µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 17.0µs | 0.00% / 0.00% ] dims: 4x8
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 14.8µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 15.2µs | 0.00% / 0.00% ] dims: 4x8
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 12.1µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 18.3µs | 0.00% / 0.00% ] dims: 4x8
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 16.0µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 1.11ms | 0.00% / 0.08% ] dims: 4x1048576
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 1.10ms | 0.08% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 41.6µs | 0.00% / 0.00% ] dims: 4x256
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 39.2µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 36.9µs | 0.00% / 0.00% ] dims: 4x256
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 34.5µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 33.6µs | 0.00% / 0.00% ] dims: 4x128
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 31.1µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 32.0µs | 0.00% / 0.00% ] dims: 4x128
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 29.7µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 67.9µs | 0.00% / 0.01% ] dims: 4x512
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 65.6µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 18.8µs | 0.00% / 0.00% ] dims: 4x512
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 16.5µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 18.8µs | 0.00% / 0.00% ] dims: 4x1024
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 15.4µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 34.3µs | 0.00% / 0.00% ] dims: 4x1024
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 32.0µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 32.4µs | 0.00% / 0.00% ] dims: 4x1024
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 29.6µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 32.0µs | 0.00% / 0.00% ] dims: 4x1024
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 29.0µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 32.1µs | 0.00% / 0.00% ] dims: 4x2048
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 29.8µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 39.0µs | 0.00% / 0.00% ] dims: 4x2048
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 36.8µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 35.5µs | 0.00% / 0.00% ] dims: 4x8192
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 33.2µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 89.3µs | 0.00% / 0.01% ] dims: 4x8192
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 86.5µs | 0.01% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 37.7µs | 0.00% / 0.00% ] dims: 4x2048
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 34.7µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 27.4µs | 0.00% / 0.00% ] dims: 4x2048
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 25.1µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 42.4µs | 0.00% / 0.00% ] dims: 4x16384
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 40.0µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 36.6µs | 0.00% / 0.00% ] dims: 4x16384
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 34.3µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 29.2µs | 0.00% / 0.00% ] dims: 4x4096
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 26.8µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 25.9µs | 0.00% / 0.00% ] dims: 4x4096
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 23.5µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 18.7µs | 0.00% / 0.00% ] dims: 4x1024
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 16.4µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 28.3µs | 0.00% / 0.00% ] dims: 4x1024
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 25.9µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 47.5µs | 0.00% / 0.00% ] dims: 4x16384
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 45.2µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 33.3µs | 0.00% / 0.00% ] dims: 4x16384
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 31.0µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 113µs | 0.00% / 0.01% ] dims: 4x131072
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 110µs | 0.01% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 148µs | 0.00% / 0.01% ] dims: 4x131072
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 146µs | 0.01% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 52.9µs | 0.00% / 0.00% ] dims: 4x4
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 50.0µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 14.7µs | 0.00% / 0.00% ] dims: 4x4
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 11.5µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 33.5µs | 0.00% / 0.00% ] dims: 4x4096
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 31.2µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 26.2µs | 0.00% / 0.00% ] dims: 4x4096
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 23.9µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ evaluate matrix [ 415µs | 0.00% / 0.03% ] dims: 4x524288
+[1;32mINFO    [0m │           │  ┕━ compute opened values with Lagrange interpolation [ 413µs | 0.03% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 30.5µs | 0.00% / 0.00% ] dims: 1x4
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 6.96µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 7.61ms | 0.32% / 0.58% ] dims: 2x1048576
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 3.43ms | 0.26% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 865µs | 0.03% / 0.07% ] dims: 3x131072
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 425µs | 0.03% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 3.71ms | 0.16% / 0.28% ] dims: 2x524288
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 1.58ms | 0.12% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 985µs | 0.03% / 0.07% ] dims: 9x131072
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 525µs | 0.04% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 761µs | 0.03% / 0.06% ] dims: 1x131072
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 371µs | 0.03% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 30.1µs | 0.00% / 0.00% ] dims: 5x4
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 8.58µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 90.1µs | 0.00% / 0.01% ] dims: 20x4096
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 48.6µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 84.1µs | 0.00% / 0.01% ] dims: 33x4096
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 44.8µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 132µs | 0.01% / 0.01% ] dims: 17x8192
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 57.6µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 79.4µs | 0.00% / 0.01% ] dims: 25x2048
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 31.4µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 60.2µs | 0.00% / 0.00% ] dims: 41x1024
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 28.6µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 90.0µs | 0.00% / 0.01% ] dims: 547x512
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 57.6µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 92.5µs | 0.00% / 0.01% ] dims: 625x512
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 58.8µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 24.8µs | 0.00% / 0.00% ] dims: 166x16
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 9.42µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 27.0µs | 0.00% / 0.00% ] dims: 263x8
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 13.0µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 20.8µs | 0.00% / 0.00% ] dims: 199x4
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 6.71µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 93.9µs | 0.00% / 0.01% ] dims: 166x2048
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 60.6µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 37.1µs | 0.00% / 0.00% ] dims: 263x16
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 16.5µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 46.0µs | 0.00% / 0.00% ] dims: 199x8
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 6.96µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 23.0µs | 0.00% / 0.00% ] dims: 31x8
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 7.62µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 6.13ms | 0.23% / 0.46% ] dims: 1x1048576
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 3.07ms | 0.23% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 205µs | 0.00% / 0.02% ] dims: 3163x256
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 141µs | 0.01% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 47.0µs | 0.00% / 0.00% ] dims: 32x128
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 13.6µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 42.5µs | 0.00% / 0.00% ] dims: 20x512
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 15.6µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 88.1µs | 0.00% / 0.01% ] dims: 28x1024
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 28.3µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 56.0µs | 0.00% / 0.00% ] dims: 18x1024
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 17.2µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 97.5µs | 0.01% / 0.01% ] dims: 32x2048
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 29.5µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 124µs | 0.01% / 0.01% ] dims: 26x8192
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 58.0µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 77.7µs | 0.00% / 0.01% ] dims: 36x2048
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 41.6µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 245µs | 0.01% / 0.02% ] dims: 41x16384
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 152µs | 0.01% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 103µs | 0.00% / 0.01% ] dims: 53x4096
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 50.5µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 55.0µs | 0.00% / 0.00% ] dims: 37x1024
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 26.5µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 202µs | 0.01% / 0.02% ] dims: 36x16384
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 115µs | 0.01% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 786µs | 0.03% / 0.06% ] dims: 2x131072
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 399µs | 0.03% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 31.3µs | 0.00% / 0.00% ] dims: 6x4
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 6.42µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 203µs | 0.00% / 0.02% ] dims: 300x4096
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 162µs | 0.01% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 3.32ms | 0.13% / 0.25% ] dims: 1x524288
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 1.59ms | 0.12% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 815µs | 0.03% / 0.06% ] dims: 8x131072
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 416µs | 0.03% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 20.6µs | 0.00% / 0.00% ] dims: 16x4
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 4.71µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 90.3µs | 0.00% / 0.01% ] dims: 12x4096
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 33.7µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 73.6µs | 0.00% / 0.01% ] dims: 16x4096
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 33.3µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 112µs | 0.00% / 0.01% ] dims: 16x8192
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 50.1µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 112µs | 0.01% / 0.01% ] dims: 16x2048
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 37.1µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 54.9µs | 0.00% / 0.00% ] dims: 16x1024
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 24.3µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 110µs | 0.00% / 0.01% ] dims: 836x512
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 72.6µs | 0.01% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 128µs | 0.00% / 0.01% ] dims: 860x512
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 76.2µs | 0.01% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 31.9µs | 0.00% / 0.00% ] dims: 56x16
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 10.5µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 41.1µs | 0.00% / 0.00% ] dims: 320x8
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 13.0µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 24.9µs | 0.00% / 0.00% ] dims: 192x4
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 9.83µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 118µs | 0.01% / 0.01% ] dims: 56x2048
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 39.0µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 58.5µs | 0.00% / 0.00% ] dims: 320x16
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 11.0µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 23.3µs | 0.00% / 0.00% ] dims: 192x8
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 8.38µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 17.6µs | 0.00% / 0.00% ] dims: 52x8
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 5.46µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 6.85ms | 0.25% / 0.52% ] dims: 8x1048576
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 3.50ms | 0.27% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 94.0µs | 0.00% / 0.01% ] dims: 1056x256
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 57.9µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 50.1µs | 0.00% / 0.00% ] dims: 44x128
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 22.6µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 99.5µs | 0.00% / 0.01% ] dims: 28x512
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 68.8µs | 0.01% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 48.0µs | 0.00% / 0.00% ] dims: 36x1024
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 17.4µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 62.9µs | 0.00% / 0.00% ] dims: 28x1024
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 25.5µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 114µs | 0.00% / 0.01% ] dims: 32x2048
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 52.0µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 182µs | 0.01% / 0.01% ] dims: 28x8192
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 103µs | 0.01% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 72.5µs | 0.00% / 0.01% ] dims: 52x2048
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 36.0µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 229µs | 0.01% / 0.02% ] dims: 52x16384
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 141µs | 0.01% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 95.9µs | 0.00% / 0.01% ] dims: 52x4096
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 56.8µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 50.8µs | 0.00% / 0.00% ] dims: 40x1024
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 24.0µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 262µs | 0.01% / 0.02% ] dims: 52x16384
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 170µs | 0.01% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 891µs | 0.04% / 0.07% ] dims: 8x131072
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 423µs | 0.03% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 25.9µs | 0.00% / 0.00% ] dims: 12x4
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 7.62µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 74.0µs | 0.00% / 0.01% ] dims: 8x4096
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 31.5µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 3.34ms | 0.13% / 0.25% ] dims: 8x524288
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 1.67ms | 0.13% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 758µs | 0.02% / 0.06% ] dims: 4x131072
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 444µs | 0.03% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 17.3µs | 0.00% / 0.00% ] dims: 4x4
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 8.00µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 11.0µs | 0.00% / 0.00% ] dims: 4x4
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 3.08µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 59.1µs | 0.00% / 0.00% ] dims: 4x4096
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 35.4µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 59.6µs | 0.00% / 0.00% ] dims: 4x4096
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 35.1µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 53.2µs | 0.00% / 0.00% ] dims: 4x4096
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 27.8µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 69.2µs | 0.00% / 0.01% ] dims: 4x4096
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 32.8µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 74.1µs | 0.00% / 0.01% ] dims: 4x8192
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 42.5µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 73.9µs | 0.00% / 0.01% ] dims: 4x8192
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 42.2µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 42.5µs | 0.00% / 0.00% ] dims: 4x2048
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 26.8µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 41.5µs | 0.00% / 0.00% ] dims: 4x2048
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 24.4µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 30.8µs | 0.00% / 0.00% ] dims: 4x1024
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 16.6µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 35.4µs | 0.00% / 0.00% ] dims: 4x1024
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 16.8µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 30.3µs | 0.00% / 0.00% ] dims: 4x512
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 11.2µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 29.4µs | 0.00% / 0.00% ] dims: 4x512
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 19.9µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 40.5µs | 0.00% / 0.00% ] dims: 4x512
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 21.5µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 64.0µs | 0.00% / 0.00% ] dims: 4x512
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 17.1µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 41.0µs | 0.00% / 0.00% ] dims: 4x16
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 25.2µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 25.7µs | 0.00% / 0.00% ] dims: 4x16
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 14.1µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 13.5µs | 0.00% / 0.00% ] dims: 4x8
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 9.92µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 18.0µs | 0.00% / 0.00% ] dims: 4x8
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 9.00µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 18.5µs | 0.00% / 0.00% ] dims: 4x4
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 9.17µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 26.7µs | 0.00% / 0.00% ] dims: 4x4
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 5.29µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 40.3µs | 0.00% / 0.00% ] dims: 4x2048
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 24.6µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 47.9µs | 0.00% / 0.00% ] dims: 4x2048
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 27.8µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 17.6µs | 0.00% / 0.00% ] dims: 4x16
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 8.25µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 20.0µs | 0.00% / 0.00% ] dims: 4x16
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 9.08µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 24.6µs | 0.00% / 0.00% ] dims: 4x8
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 17.5µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 16.7µs | 0.00% / 0.00% ] dims: 4x8
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 6.75µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 17.9µs | 0.00% / 0.00% ] dims: 4x8
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 7.50µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 15.6µs | 0.00% / 0.00% ] dims: 4x8
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 8.67µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 4.83ms | 0.13% / 0.37% ] dims: 4x1048576
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 3.16ms | 0.24% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 67.9µs | 0.00% / 0.01% ] dims: 4x256
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 42.0µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 29.0µs | 0.00% / 0.00% ] dims: 4x256
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 19.7µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 16.6µs | 0.00% / 0.00% ] dims: 4x128
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 7.92µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 25.4µs | 0.00% / 0.00% ] dims: 4x128
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 16.6µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 22.1µs | 0.00% / 0.00% ] dims: 4x512
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 13.6µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 26.3µs | 0.00% / 0.00% ] dims: 4x512
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 13.2µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 42.7µs | 0.00% / 0.00% ] dims: 4x1024
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 27.4µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 45.9µs | 0.00% / 0.00% ] dims: 4x1024
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 31.2µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 25.0µs | 0.00% / 0.00% ] dims: 4x1024
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 12.3µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 33.2µs | 0.00% / 0.00% ] dims: 4x1024
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 20.5µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 37.3µs | 0.00% / 0.00% ] dims: 4x2048
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 22.8µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 42.3µs | 0.00% / 0.00% ] dims: 4x2048
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 21.8µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 74.5µs | 0.00% / 0.01% ] dims: 4x8192
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 44.2µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 82.4µs | 0.00% / 0.01% ] dims: 4x8192
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 53.6µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 66.0µs | 0.00% / 0.01% ] dims: 4x2048
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 51.5µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 46.9µs | 0.00% / 0.00% ] dims: 4x2048
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 31.7µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 100µs | 0.00% / 0.01% ] dims: 4x16384
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 63.2µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 105µs | 0.00% / 0.01% ] dims: 4x16384
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 67.1µs | 0.01% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 138µs | 0.01% / 0.01% ] dims: 4x4096
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 57.3µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 49.8µs | 0.00% / 0.00% ] dims: 4x4096
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 32.1µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 50.7µs | 0.00% / 0.00% ] dims: 4x1024
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 16.8µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 38.0µs | 0.00% / 0.00% ] dims: 4x1024
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 16.1µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 115µs | 0.00% / 0.01% ] dims: 4x16384
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 68.1µs | 0.01% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 113µs | 0.00% / 0.01% ] dims: 4x16384
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 65.5µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 575µs | 0.02% / 0.04% ] dims: 4x131072
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 356µs | 0.03% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 577µs | 0.02% / 0.04% ] dims: 4x131072
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 372µs | 0.03% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 20.2µs | 0.00% / 0.00% ] dims: 4x4
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 9.83µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 17.2µs | 0.00% / 0.00% ] dims: 4x4
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 7.96µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 51.1µs | 0.00% / 0.00% ] dims: 4x4096
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 33.6µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 48.5µs | 0.00% / 0.00% ] dims: 4x4096
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 28.7µs | 0.00% ]
+[1;32mINFO    [0m │           ┝━ reduce matrix quotient [ 2.44ms | 0.07% / 0.19% ] dims: 4x524288
+[1;32mINFO    [0m │           │  ┕━ compress mat [ 1.57ms | 0.12% ]
+[1;32mINFO    [0m │           ┕━ FRI prover [ 420ms | 0.05% / 31.85% ]
+[1;32mINFO    [0m │              ┝━ commit phase [ 413ms | 6.28% / 31.31% ]
+[1;32mINFO    [0m │              │  ┝━ grind for proof-of-work witness [ 10.4ms | 0.79% ]
+[1;32mINFO    [0m │              │  ┝━ grind for proof-of-work witness [ 22.0ms | 1.67% ]
+[1;32mINFO    [0m │              │  ┝━ grind for proof-of-work witness [ 6.87ms | 0.52% ]
+[1;32mINFO    [0m │              │  ┝━ grind for proof-of-work witness [ 8.22ms | 0.62% ]
+[1;32mINFO    [0m │              │  ┝━ grind for proof-of-work witness [ 39.7ms | 3.01% ]
+[1;32mINFO    [0m │              │  ┝━ grind for proof-of-work witness [ 15.3ms | 1.16% ]
+[1;32mINFO    [0m │              │  ┝━ grind for proof-of-work witness [ 22.5ms | 1.71% ]
+[1;32mINFO    [0m │              │  ┝━ grind for proof-of-work witness [ 13.1ms | 0.99% ]
+[1;32mINFO    [0m │              │  ┝━ grind for proof-of-work witness [ 11.3ms | 0.86% ]
+[1;32mINFO    [0m │              │  ┝━ grind for proof-of-work witness [ 2.96ms | 0.22% ]
+[1;32mINFO    [0m │              │  ┝━ grind for proof-of-work witness [ 4.95ms | 0.37% ]
+[1;32mINFO    [0m │              │  ┝━ grind for proof-of-work witness [ 57.2ms | 4.34% ]
+[1;32mINFO    [0m │              │  ┝━ grind for proof-of-work witness [ 26.0ms | 1.97% ]
+[1;32mINFO    [0m │              │  ┝━ grind for proof-of-work witness [ 2.88ms | 0.22% ]
+[1;32mINFO    [0m │              │  ┝━ grind for proof-of-work witness [ 10.8ms | 0.82% ]
+[1;32mINFO    [0m │              │  ┝━ grind for proof-of-work witness [ 44.1ms | 3.35% ]
+[1;32mINFO    [0m │              │  ┝━ grind for proof-of-work witness [ 6.83ms | 0.52% ]
+[1;32mINFO    [0m │              │  ┝━ grind for proof-of-work witness [ 7.28ms | 0.55% ]
+[1;32mINFO    [0m │              │  ┕━ grind for proof-of-work witness [ 17.7ms | 1.34% ]
+[1;32mINFO    [0m │              ┝━ grind for proof-of-work witness [ 431µs | 0.03% ]
+[1;32mINFO    [0m │              ┕━ query phase [ 6.09ms | 0.46% ]
+[1;32mINFO    [0m ┕━ compute_user_public_values_proof [ 33.1µs | 0.00% ]
+App proof completed! Writing App proof to /Users/hhq/workspace/openvm-leanSPHINCS/results/auth-repeated/measured-b1-r2-ecdsa-recover.app.proof
+        6.28 real         6.70 user         4.86 sys
+          2067415040  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              174855  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                  52  voluntary context switches
+               27499  involuntary context switches
+        166469353944  instructions retired
+         41117061542  cycles elapsed
+          2056718352  peak memory footprint

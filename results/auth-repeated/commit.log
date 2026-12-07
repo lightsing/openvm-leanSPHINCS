@@ -1,0 +1,25 @@
+$ cargo openvm commit --exe /Users/hhq/workspace/openvm-leanSPHINCS/target/auth-guest/openvm/release/auth-guest.vmexe --config /Users/hhq/workspace/openvm-leanSPHINCS/auth-openvm.toml --target-dir /Users/hhq/workspace/openvm-leanSPHINCS/target/auth-keys/1849490d43b52f9c --app-pk /Users/hhq/workspace/openvm-leanSPHINCS/target/auth-keys/1849490d43b52f9c/openvm/app.pk
+[1;32mINFO    [0m coset_lde_batch [ 3.35ms | 100.00% ] dims: 9x65536 | added_bits: 1
+[1;32mINFO    [0m AppExecutionCommit::compute [ 201ms | 77.97% / 100.00% ]
+[1;32mINFO    [0m ┕━ memory_to_vec_partition [ 44.2ms | 22.03% ]
+exe commit: 19652161970873777227942317483737683706340914337041501888795421708774618846
+vm commit: 103428054027177847664322777499688627506153343148801368148259158613191580449
+Writing app commit to /Users/hhq/workspace/openvm-leanSPHINCS/target/auth-keys/1849490d43b52f9c/openvm/release/auth-guest.commit.json
+        0.43 real         1.13 user         0.17 sys
+          1017233408  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               90115  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   2  voluntary context switches
+                3991  involuntary context switches
+         11753563737  instructions retired
+          4215264498  cycles elapsed
+          1007994176  peak memory footprint

@@ -1,0 +1,7 @@
+$ cargo openvm commit --exe /Users/hhq/workspace/openvm-leanSPHINCS/target/guests/native-hook/openvm/release/leansphincs-guest.vmexe --config /Users/hhq/workspace/openvm-leanSPHINCS/openvm.toml --target-dir /Users/hhq/workspace/openvm-leanSPHINCS/target/bench-keys/b1fe14283bd9d6e3 --app-pk /Users/hhq/workspace/openvm-leanSPHINCS/target/bench-keys/b1fe14283bd9d6e3/openvm/app.pk
+[1;32mINFO    [0m coset_lde_batch [ 624µs | 100.00% ] dims: 9x8192 | added_bits: 1
+[1;32mINFO    [0m AppExecutionCommit::compute [ 145ms | 76.40% / 100.00% ]
+[1;32mINFO    [0m ┕━ memory_to_vec_partition [ 34.1ms | 23.60% ]
+exe commit: 53387798212573510458354715126035937968949565350266226014238296578761117425
+vm commit: 259936962106482746341589062693053727084014648788810391255692902596723626783
+Writing app commit to /Users/hhq/workspace/openvm-leanSPHINCS/target/bench-keys/b1fe14283bd9d6e3/openvm/release/leansphincs-guest.commit.json

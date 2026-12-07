@@ -1,0 +1,4 @@
+$ cargo openvm run --exe /Users/hhq/workspace/openvm-leanSPHINCS/target/guests/full-native/openvm/release/leansphincs-guest.vmexe --config /Users/hhq/workspace/openvm-leanSPHINCS/openvm.toml --target-dir /Users/hhq/workspace/openvm-leanSPHINCS/target/bench-keys/b1fe14283bd9d6e3 --input /Users/hhq/workspace/openvm-leanSPHINCS/results/initial/input-invalid-message-b1.json
+[1;32mINFO    [0m execute_e1 [ 227µs | 100.00% ]
+[1;32mINFO    [0m ｉ [info]: instructions_executed=50372
+Execution output: [123, 47, 222, 208, 22, 205, 253, 193, 116, 60, 83, 3, 44, 25, 47, 251, 26, 208, 201, 31, 130, 251, 172, 137, 110, 205, 128, 104, 172, 124, 176, 113]

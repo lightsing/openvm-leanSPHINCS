@@ -1,0 +1,26 @@
+{
+  "binary_sha256": "e164a7d62580e424f00bb36a3a1b7467039c957e6276e56128c58423d9f5830b",
+  "version": "cargo-openvm v1.7.0 (425913bd)",
+  "sanitized_cargo_install_receipts": [
+    {
+      "package": "cargo-openvm 1.7.0 (git+https://github.com/openvm-org/openvm.git?tag=v1.7.0#425913bdc743ef44236daf472ec53c2c05b75fa1)",
+      "receipt": {
+        "bins": [
+          "cargo-openvm"
+        ],
+        "features": [],
+        "all_features": false,
+        "no_default_features": false,
+        "profile": "release",
+        "target": "aarch64-apple-darwin",
+        "rustc": "rustc 1.91.0-nightly (425a9c0a0 2025-08-17)\nbinary: rustc\ncommit-hash: 425a9c0a0e365c0b8c6cfd00c2ded83a73bed9a0\ncommit-date: 2025-08-17\nhost: aarch64-apple-darwin\nrelease: 1.91.0-nightly\nLLVM version: 21.1.0\n"
+      }
+    }
+  ],
+  "pinned_default_features_when_defaults_enabled": [
+    "parallel",
+    "jemalloc",
+    "evm-verify",
+    "metrics"
+  ]
+}

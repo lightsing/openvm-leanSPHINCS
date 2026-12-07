@@ -1,0 +1,67 @@
+$ cargo tree --locked -p leansphincs-guest --target riscv32im-risc0-zkvm-elf --edges normal,build --format {p} features=[{f}] --no-default-features
+leansphincs-guest v0.1.0 (/Users/hhq/workspace/openvm-leanSPHINCS/guest) features=[]
+├── alloy-primitives v1.7.3 (https://github.com/alloy-rs/core?rev=70a63bd609da78dcf03e593ae772fec883ce7768#70a63bd6) features=[]
+│   ├── bytes v1.12.2 features=[]
+│   ├── cfg-if v1.0.5 features=[]
+│   ├── const-hex v1.20.0 features=[alloc,core-error]
+│   │   └── cfg-if v1.0.5 features=[]
+│   ├── derive_more v2.1.1 features=[add,add_assign,as_ref,deref,deref_mut,display,from,from_str,index,index_mut,into,into_iterator,not]
+│   │   └── derive_more-impl v2.1.1 (proc-macro) features=[add,add_assign,as_ref,default,deref,deref_mut,display,from,from_str,index,index_mut,into,into_iterator,not]
+│   │       ├── convert_case v0.10.0 features=[]
+│   │       │   └── unicode-segmentation v1.13.3 features=[]
+│   │       ├── proc-macro2 v1.0.107 features=[default,proc-macro]
+│   │       │   └── unicode-ident v1.0.27 features=[]
+│   │       ├── quote v1.0.47 features=[default,proc-macro]
+│   │       │   └── proc-macro2 v1.0.107 features=[default,proc-macro] (*)
+│   │       ├── syn v2.0.119 features=[clone-impls,default,derive,extra-traits,full,parsing,printing,proc-macro,visit,visit-mut]
+│   │       │   ├── proc-macro2 v1.0.107 features=[default,proc-macro] (*)
+│   │       │   ├── quote v1.0.47 features=[default,proc-macro] (*)
+│   │       │   └── unicode-ident v1.0.27 features=[]
+│   │       └── unicode-xid v0.2.6 features=[default]
+│   │       [build-dependencies]
+│   │       └── rustc_version v0.4.1 features=[]
+│   │           └── semver v1.0.28 features=[default,std]
+│   ├── itoa v1.0.19 features=[]
+│   ├── paste v1.0.15 (proc-macro) features=[]
+│   ├── ruint v1.21.1 features=[alloc]
+│   │   └── ruint-macro v1.2.1 (proc-macro) features=[]
+│   └── sha3 v0.11.0 features=[]
+│       ├── digest v0.11.3 features=[block-api,default]
+│       │   ├── block-buffer v0.12.1 features=[]
+│       │   │   └── hybrid-array v0.4.15 features=[]
+│       │   │       └── typenum v1.20.1 features=[const-generics]
+│       │   └── crypto-common v0.2.2 features=[]
+│       │       └── hybrid-array v0.4.15 features=[] (*)
+│       └── keccak v0.2.2 features=[]
+│           └── cfg-if v1.0.5 features=[]
+├── bench-core v0.1.0 (/Users/hhq/workspace/openvm-leanSPHINCS/crates/bench-core) features=[default]
+│   ├── alloy-primitives v1.7.3 (https://github.com/alloy-rs/core?rev=70a63bd609da78dcf03e593ae772fec883ce7768#70a63bd6) features=[] (*)
+│   └── lean-sphincs v0.1.0 (/Users/hhq/workspace/openvm-leanSPHINCS/vendor/lean-sphincs) features=[]
+│       └── alloy-primitives v1.7.3 (https://github.com/alloy-rs/core?rev=70a63bd609da78dcf03e593ae772fec883ce7768#70a63bd6) features=[] (*)
+└── openvm v1.7.0 (https://github.com/openvm-org/openvm.git?tag=v1.7.0#425913bd) features=[std]
+    ├── bytemuck v1.25.2 features=[extern_crate_alloc]
+    ├── openvm-custom-insn v0.1.0 (proc-macro) (https://github.com/openvm-org/openvm.git?tag=v1.7.0#425913bd) features=[]
+    │   ├── proc-macro2 v1.0.107 features=[default,proc-macro] (*)
+    │   ├── quote v1.0.47 features=[default,proc-macro] (*)
+    │   └── syn v2.0.119 features=[clone-impls,default,derive,extra-traits,full,parsing,printing,proc-macro,visit,visit-mut] (*)
+    ├── openvm-platform v1.7.0 (https://github.com/openvm-org/openvm.git?tag=v1.7.0#425913bd) features=[export-libm,rust-runtime,std]
+    │   ├── libm v0.2.16 features=[arch,default]
+    │   ├── openvm-custom-insn v0.1.0 (proc-macro) (https://github.com/openvm-org/openvm.git?tag=v1.7.0#425913bd) features=[] (*)
+    │   └── openvm-rv32im-guest v1.7.0 (https://github.com/openvm-org/openvm.git?tag=v1.7.0#425913bd) features=[]
+    │       ├── openvm-custom-insn v0.1.0 (proc-macro) (https://github.com/openvm-org/openvm.git?tag=v1.7.0#425913bd) features=[] (*)
+    │       └── strum_macros v0.26.4 (proc-macro) features=[]
+    │           ├── heck v0.5.0 features=[]
+    │           ├── proc-macro2 v1.0.107 features=[default,proc-macro] (*)
+    │           ├── quote v1.0.47 features=[default,proc-macro] (*)
+    │           ├── rustversion v1.0.23 (proc-macro) features=[]
+    │           └── syn v2.0.119 features=[clone-impls,default,derive,extra-traits,full,parsing,printing,proc-macro,visit,visit-mut] (*)
+    ├── openvm-rv32im-guest v1.7.0 (https://github.com/openvm-org/openvm.git?tag=v1.7.0#425913bd) features=[] (*)
+    └── serde v1.0.229 features=[alloc,derive,serde_derive,std]
+        ├── serde_core v1.0.229 features=[alloc,result,std]
+        └── serde_derive v1.0.229 (proc-macro) features=[default]
+            ├── proc-macro2 v1.0.107 features=[default,proc-macro] (*)
+            ├── quote v1.0.47 features=[default,proc-macro] (*)
+            └── syn v3.0.10 features=[clone-impls,derive,parsing,printing,proc-macro]
+                ├── proc-macro2 v1.0.107 features=[default,proc-macro] (*)
+                ├── quote v1.0.47 features=[default,proc-macro] (*)
+                └── unicode-ident v1.0.27 features=[]

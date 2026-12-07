@@ -1,0 +1,44 @@
+   Compiling lean-sphincs v0.1.0 (/Users/hhq/workspace/openvm-leanSPHINCS/vendor/lean-sphincs)
+   Compiling bench-core v0.1.0 (/Users/hhq/workspace/openvm-leanSPHINCS/crates/bench-core)
+    Finished `release` profile [optimized] target(s) in 2.61s
+     Running unittests src/lib.rs (target/release/deps/bench_core-dfa0c5b4b4125832)
+
+running 2 tests
+test tests::rejects_malformed_envelopes_without_panicking ... ok
+test tests::reference_vectors_and_binding ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/release/deps/lean_sphincs-65be0a7d22e517a3)
+
+running 4 tests
+test hash::buffered::tests::overflow_never_truncates - should panic ... ok
+test hash::buffered::tests::every_two_part_split_matches ... ok
+test hash::buffered::tests::all_lengths_and_chunk_boundaries_match_streaming ... ok
+test signing::tests::exhausted_counter_budget_returns_an_error ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.05s
+
+     Running tests/conformance.rs (target/release/deps/conformance-00e12ce17a30ece8)
+
+running 5 tests
+test rejects_every_truncation_and_trailing_bytes ... ok
+test pinned_ethlib_vectors ... ok
+test every_key_and_message_byte_is_authenticated ... ok
+test rejects_arbitrary_full_length_encodings_without_panicking ... ok
+test every_signature_byte_is_authenticated ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.39s
+
+   Doc-tests bench_core
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests lean_sphincs
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

@@ -1,0 +1,416 @@
+{
+  "schema": 1,
+  "records": [
+    {
+      "step": "fixture-build",
+      "command": [
+        "cargo",
+        "build",
+        "--release",
+        "--locked",
+        "-p",
+        "bench-core",
+        "--features",
+        "fixtures",
+        "--bin",
+        "fixture"
+      ],
+      "cli_wall_seconds": 0.11401466699317098,
+      "returncode": 0,
+      "log": "fixture-build.log",
+      "timing_log_lines": []
+    },
+    {
+      "step": "software-features",
+      "mode": "software",
+      "command": [
+        "cargo",
+        "tree",
+        "--locked",
+        "-p",
+        "leansphincs-guest",
+        "--target",
+        "riscv32im-risc0-zkvm-elf",
+        "--edges",
+        "normal,build",
+        "--format",
+        "{p} features=[{f}]",
+        "--no-default-features"
+      ],
+      "cli_wall_seconds": 0.08606045902706683,
+      "returncode": 0,
+      "log": "software-features.log",
+      "timing_log_lines": []
+    },
+    {
+      "step": "software-elf-audit",
+      "mode": "software",
+      "command": [
+        "/Library/Frameworks/Python.framework/Versions/3.11/bin/python3",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/scripts/audit_elf.py",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/target/guests/software/riscv32im-risc0-zkvm-elf/release/leansphincs-guest",
+        "--mode",
+        "software"
+      ],
+      "cli_wall_seconds": 0.03205995901953429,
+      "returncode": 0,
+      "log": "software-elf-audit.log",
+      "timing_log_lines": []
+    },
+    {
+      "step": "native-hook-features",
+      "mode": "native-hook",
+      "command": [
+        "cargo",
+        "tree",
+        "--locked",
+        "-p",
+        "leansphincs-guest",
+        "--target",
+        "riscv32im-risc0-zkvm-elf",
+        "--edges",
+        "normal,build",
+        "--format",
+        "{p} features=[{f}]",
+        "--no-default-features",
+        "--features",
+        "native-hook"
+      ],
+      "cli_wall_seconds": 0.0749088330194354,
+      "returncode": 0,
+      "log": "native-hook-features.log",
+      "timing_log_lines": []
+    },
+    {
+      "step": "native-hook-elf-audit",
+      "mode": "native-hook",
+      "command": [
+        "/Library/Frameworks/Python.framework/Versions/3.11/bin/python3",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/scripts/audit_elf.py",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/target/guests/native-hook/riscv32im-risc0-zkvm-elf/release/leansphincs-guest",
+        "--mode",
+        "native-hook"
+      ],
+      "cli_wall_seconds": 0.02907725004479289,
+      "returncode": 0,
+      "log": "native-hook-elf-audit.log",
+      "timing_log_lines": []
+    },
+    {
+      "step": "full-native-features",
+      "mode": "full-native",
+      "command": [
+        "cargo",
+        "tree",
+        "--locked",
+        "-p",
+        "leansphincs-guest",
+        "--target",
+        "riscv32im-risc0-zkvm-elf",
+        "--edges",
+        "normal,build",
+        "--format",
+        "{p} features=[{f}]",
+        "--no-default-features",
+        "--features",
+        "full-native"
+      ],
+      "cli_wall_seconds": 0.07189920905511826,
+      "returncode": 0,
+      "log": "full-native-features.log",
+      "timing_log_lines": []
+    },
+    {
+      "step": "full-native-elf-audit",
+      "mode": "full-native",
+      "command": [
+        "/Library/Frameworks/Python.framework/Versions/3.11/bin/python3",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/scripts/audit_elf.py",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/target/guests/full-native/riscv32im-risc0-zkvm-elf/release/leansphincs-guest",
+        "--mode",
+        "full-native"
+      ],
+      "cli_wall_seconds": 0.028969082981348038,
+      "returncode": 0,
+      "log": "full-native-elf-audit.log",
+      "timing_log_lines": []
+    },
+    {
+      "step": "keygen",
+      "command": [
+        "cargo",
+        "openvm",
+        "keygen",
+        "--config",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/openvm.toml",
+        "--target-dir",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/target/bench-keys/b1fe14283bd9d6e3"
+      ],
+      "cli_wall_seconds": 0.5348721669288352,
+      "returncode": 0,
+      "log": "keygen.log",
+      "timing_log_lines": []
+    },
+    {
+      "step": "software-commit",
+      "mode": "software",
+      "command": [
+        "cargo",
+        "openvm",
+        "commit",
+        "--exe",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/target/guests/software/openvm/release/leansphincs-guest.vmexe",
+        "--config",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/openvm.toml",
+        "--target-dir",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/target/bench-keys/b1fe14283bd9d6e3",
+        "--app-pk",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/target/bench-keys/b1fe14283bd9d6e3/openvm/app.pk"
+      ],
+      "cli_wall_seconds": 0.28703308303374797,
+      "returncode": 0,
+      "log": "software-commit.log",
+      "timing_log_lines": []
+    },
+    {
+      "step": "software-b8-pure",
+      "mode": "software",
+      "batch": 8,
+      "phase": "pure",
+      "command": [
+        "cargo",
+        "openvm",
+        "run",
+        "--exe",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/target/guests/software/openvm/release/leansphincs-guest.vmexe",
+        "--config",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/openvm.toml",
+        "--target-dir",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/target/bench-keys/b1fe14283bd9d6e3",
+        "--input",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/results/batch8-meter/input-valid-b8.json",
+        "--mode",
+        "pure"
+      ],
+      "cli_wall_seconds": 0.37993104197084904,
+      "returncode": 0,
+      "log": "software-b8-pure.log",
+      "timing_log_lines": [
+        "INFO     execute_e1 [ 343ms | 100.00% ]"
+      ],
+      "public_output_matches_host": true,
+      "input_sha256": "9fdf8d1a8ffa99217f29970168c2d497e5c71fd28250104aab6ef9c1cfe44ac7"
+    },
+    {
+      "step": "software-b8-meter",
+      "mode": "software",
+      "batch": 8,
+      "phase": "meter",
+      "command": [
+        "cargo",
+        "openvm",
+        "run",
+        "--exe",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/target/guests/software/openvm/release/leansphincs-guest.vmexe",
+        "--config",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/openvm.toml",
+        "--target-dir",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/target/bench-keys/b1fe14283bd9d6e3",
+        "--input",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/results/batch8-meter/input-valid-b8.json",
+        "--mode",
+        "meter"
+      ],
+      "cli_wall_seconds": 0.6478952500037849,
+      "returncode": 0,
+      "log": "software-b8-meter.log",
+      "timing_log_lines": [
+        "INFO     execute_metered_cost [ 500ms | 100.00% ]"
+      ],
+      "public_output_matches_host": true,
+      "input_sha256": "9fdf8d1a8ffa99217f29970168c2d497e5c71fd28250104aab6ef9c1cfe44ac7",
+      "instructions": 137083074,
+      "estimated_trace_cells": 12390744031,
+      "cycles": null,
+      "dynamic_keccak_instructions": null,
+      "analytic_verifier_hash_calls": 3928,
+      "analytic_native_verifier_calls": 0,
+      "analytic_native_verifier_permutations": 0,
+      "analytic_statement_hash_calls": 9
+    },
+    {
+      "step": "native-hook-commit",
+      "mode": "native-hook",
+      "command": [
+        "cargo",
+        "openvm",
+        "commit",
+        "--exe",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/target/guests/native-hook/openvm/release/leansphincs-guest.vmexe",
+        "--config",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/openvm.toml",
+        "--target-dir",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/target/bench-keys/b1fe14283bd9d6e3",
+        "--app-pk",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/target/bench-keys/b1fe14283bd9d6e3/openvm/app.pk"
+      ],
+      "cli_wall_seconds": 0.2903958329698071,
+      "returncode": 0,
+      "log": "native-hook-commit.log",
+      "timing_log_lines": []
+    },
+    {
+      "step": "native-hook-b8-pure",
+      "mode": "native-hook",
+      "batch": 8,
+      "phase": "pure",
+      "command": [
+        "cargo",
+        "openvm",
+        "run",
+        "--exe",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/target/guests/native-hook/openvm/release/leansphincs-guest.vmexe",
+        "--config",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/openvm.toml",
+        "--target-dir",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/target/bench-keys/b1fe14283bd9d6e3",
+        "--input",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/results/batch8-meter/input-valid-b8.json",
+        "--mode",
+        "pure"
+      ],
+      "cli_wall_seconds": 0.05887887498829514,
+      "returncode": 0,
+      "log": "native-hook-b8-pure.log",
+      "timing_log_lines": [
+        "INFO     execute_e1 [ 21.6ms | 100.00% ]"
+      ],
+      "public_output_matches_host": true,
+      "input_sha256": "9fdf8d1a8ffa99217f29970168c2d497e5c71fd28250104aab6ef9c1cfe44ac7"
+    },
+    {
+      "step": "native-hook-b8-meter",
+      "mode": "native-hook",
+      "batch": 8,
+      "phase": "meter",
+      "command": [
+        "cargo",
+        "openvm",
+        "run",
+        "--exe",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/target/guests/native-hook/openvm/release/leansphincs-guest.vmexe",
+        "--config",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/openvm.toml",
+        "--target-dir",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/target/bench-keys/b1fe14283bd9d6e3",
+        "--input",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/results/batch8-meter/input-valid-b8.json",
+        "--mode",
+        "meter"
+      ],
+      "cli_wall_seconds": 0.17435829096939415,
+      "returncode": 0,
+      "log": "native-hook-b8-meter.log",
+      "timing_log_lines": [
+        "INFO     execute_metered_cost [ 30.6ms | 100.00% ]"
+      ],
+      "public_output_matches_host": true,
+      "input_sha256": "9fdf8d1a8ffa99217f29970168c2d497e5c71fd28250104aab6ef9c1cfe44ac7",
+      "instructions": 8150988,
+      "estimated_trace_cells": 1132380539,
+      "cycles": null,
+      "dynamic_keccak_instructions": null,
+      "analytic_verifier_hash_calls": 3928,
+      "analytic_native_verifier_calls": 3896,
+      "analytic_native_verifier_permutations": 3896,
+      "analytic_statement_hash_calls": 9
+    },
+    {
+      "step": "full-native-commit",
+      "mode": "full-native",
+      "command": [
+        "cargo",
+        "openvm",
+        "commit",
+        "--exe",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/target/guests/full-native/openvm/release/leansphincs-guest.vmexe",
+        "--config",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/openvm.toml",
+        "--target-dir",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/target/bench-keys/b1fe14283bd9d6e3",
+        "--app-pk",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/target/bench-keys/b1fe14283bd9d6e3/openvm/app.pk"
+      ],
+      "cli_wall_seconds": 0.2931144159520045,
+      "returncode": 0,
+      "log": "full-native-commit.log",
+      "timing_log_lines": []
+    },
+    {
+      "step": "full-native-b8-pure",
+      "mode": "full-native",
+      "batch": 8,
+      "phase": "pure",
+      "command": [
+        "cargo",
+        "openvm",
+        "run",
+        "--exe",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/target/guests/full-native/openvm/release/leansphincs-guest.vmexe",
+        "--config",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/openvm.toml",
+        "--target-dir",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/target/bench-keys/b1fe14283bd9d6e3",
+        "--input",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/results/batch8-meter/input-valid-b8.json",
+        "--mode",
+        "pure"
+      ],
+      "cli_wall_seconds": 0.03972879098728299,
+      "returncode": 0,
+      "log": "full-native-b8-pure.log",
+      "timing_log_lines": [
+        "INFO     execute_e1 [ 3.18ms | 100.00% ]"
+      ],
+      "public_output_matches_host": true,
+      "input_sha256": "9fdf8d1a8ffa99217f29970168c2d497e5c71fd28250104aab6ef9c1cfe44ac7"
+    },
+    {
+      "step": "full-native-b8-meter",
+      "mode": "full-native",
+      "batch": 8,
+      "phase": "meter",
+      "command": [
+        "cargo",
+        "openvm",
+        "run",
+        "--exe",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/target/guests/full-native/openvm/release/leansphincs-guest.vmexe",
+        "--config",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/openvm.toml",
+        "--target-dir",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/target/bench-keys/b1fe14283bd9d6e3",
+        "--input",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/results/batch8-meter/input-valid-b8.json",
+        "--mode",
+        "meter"
+      ],
+      "cli_wall_seconds": 0.14643824996892363,
+      "returncode": 0,
+      "log": "full-native-b8-meter.log",
+      "timing_log_lines": [
+        "INFO     execute_metered_cost [ 4.27ms | 100.00% ]"
+      ],
+      "public_output_matches_host": true,
+      "input_sha256": "9fdf8d1a8ffa99217f29970168c2d497e5c71fd28250104aab6ef9c1cfe44ac7",
+      "instructions": 866580,
+      "estimated_trace_cells": 496329995,
+      "cycles": null,
+      "dynamic_keccak_instructions": null,
+      "analytic_verifier_hash_calls": 3928,
+      "analytic_native_verifier_calls": 3928,
+      "analytic_native_verifier_permutations": 4120,
+      "analytic_statement_hash_calls": 9
+    }
+  ]
+}

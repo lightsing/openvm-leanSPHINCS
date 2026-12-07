@@ -1,0 +1,68 @@
+$ cargo openvm build --locked --config /Users/hhq/workspace/openvm-leanSPHINCS/openvm.toml --init-file-name target/openvm_init.rs -p leansphincs-guest --bin leansphincs-guest --target-dir /Users/hhq/workspace/openvm-leanSPHINCS/target/guests/full-native --no-default-features --features full-native
+[openvm] Building the package...
+cargo:rerun-if-env-changed=OPENVM_SKIP_BUILD
+Using rustc: /Users/hhq/.rustup/toolchains/nightly-2026-03-17-aarch64-apple-darwin/bin/rustc
+Building guest package: cargo +nightly-2026-03-17 build --target riscv32im-risc0-zkvm-elf -Z build-std=alloc,core,proc_macro,panic_abort,std -Z build-std-features=compiler-builtins-mem
+cargo command: cargo +nightly-2026-03-17 build --target riscv32im-risc0-zkvm-elf -Z build-std=alloc,core,proc_macro,panic_abort,std -Z build-std-features=compiler-builtins-mem --features full-native --target-dir /Users/hhq/workspace/openvm-leanSPHINCS/target/guests/full-native --profile release --color=always --manifest-path /Users/hhq/workspace/openvm-leanSPHINCS/Cargo.toml --package leansphincs-guest --bin leansphincs-guest --no-default-features --locked
+openvm build: Starting build for riscv32im-risc0-zkvm-elf
+openvm build: [1m[92m   Compiling[0m compiler_builtins v0.1.160 (/Users/hhq/.rustup/toolchains/nightly-2026-03-17-aarch64-apple-darwin/lib/rustlib/src/rust/library/compiler-builtins/compiler-builtins)
+openvm build: [1m[92m   Compiling[0m core v0.0.0 (/Users/hhq/.rustup/toolchains/nightly-2026-03-17-aarch64-apple-darwin/lib/rustlib/src/rust/library/core)
+openvm build: [1m[92m   Compiling[0m libc v0.2.178
+openvm build: [1m[92m   Compiling[0m std v0.0.0 (/Users/hhq/.rustup/toolchains/nightly-2026-03-17-aarch64-apple-darwin/lib/rustlib/src/rust/library/std)
+openvm build: [1m[92m   Compiling[0m proc-macro2 v1.0.107
+openvm build: [1m[92m   Compiling[0m unicode-ident v1.0.27
+openvm build: [1m[92m   Compiling[0m quote v1.0.47
+openvm build: [1m[92m   Compiling[0m rustversion v1.0.23
+openvm build: [1m[92m   Compiling[0m unicode-segmentation v1.13.3
+openvm build: [1m[92m   Compiling[0m paste v1.0.15
+openvm build: [1m[92m   Compiling[0m unicode-xid v0.2.6
+openvm build: [1m[92m   Compiling[0m heck v0.5.0
+openvm build: [1m[92m   Compiling[0m libm v0.2.16
+openvm build: [1m[92m   Compiling[0m ruint v1.21.1
+openvm build: [1m[92m   Compiling[0m serde_core v1.0.229
+openvm build: [1m[92m   Compiling[0m ruint-macro v1.2.1
+openvm build: [1m[92m   Compiling[0m serde v1.0.229
+openvm build: [1m[92m   Compiling[0m convert_case v0.10.0
+openvm build: [1m[92m   Compiling[0m syn v2.0.119
+openvm build: [1m[92m   Compiling[0m syn v3.0.10
+openvm build: [1m[92m   Compiling[0m serde_derive v1.0.229
+openvm build: [1m[92m   Compiling[0m derive_more-impl v2.1.1
+openvm build: [1m[92m   Compiling[0m strum_macros v0.26.4
+openvm build: [1m[92m   Compiling[0m openvm-custom-insn v0.1.0 (https://github.com/openvm-org/openvm.git?tag=v1.7.0#425913bd)
+openvm build: [1m[92m   Compiling[0m rustc-std-workspace-core v1.99.0 (/Users/hhq/.rustup/toolchains/nightly-2026-03-17-aarch64-apple-darwin/lib/rustlib/src/rust/library/rustc-std-workspace-core)
+openvm build: [1m[92m   Compiling[0m alloc v0.0.0 (/Users/hhq/.rustup/toolchains/nightly-2026-03-17-aarch64-apple-darwin/lib/rustlib/src/rust/library/alloc)
+openvm build: [1m[92m   Compiling[0m cfg-if v1.0.4
+openvm build: [1m[92m   Compiling[0m rustc-demangle v0.1.27
+openvm build: [1m[92m   Compiling[0m rustc-literal-escaper v0.0.7
+openvm build: [1m[92m   Compiling[0m unwind v0.0.0 (/Users/hhq/.rustup/toolchains/nightly-2026-03-17-aarch64-apple-darwin/lib/rustlib/src/rust/library/unwind)
+openvm build: [1m[92m   Compiling[0m rustc-std-workspace-alloc v1.99.0 (/Users/hhq/.rustup/toolchains/nightly-2026-03-17-aarch64-apple-darwin/lib/rustlib/src/rust/library/rustc-std-workspace-alloc)
+openvm build: [1m[92m   Compiling[0m panic_abort v0.0.0 (/Users/hhq/.rustup/toolchains/nightly-2026-03-17-aarch64-apple-darwin/lib/rustlib/src/rust/library/panic_abort)
+openvm build: [1m[92m   Compiling[0m panic_unwind v0.0.0 (/Users/hhq/.rustup/toolchains/nightly-2026-03-17-aarch64-apple-darwin/lib/rustlib/src/rust/library/panic_unwind)
+openvm build: [1m[92m   Compiling[0m std_detect v0.1.5 (/Users/hhq/.rustup/toolchains/nightly-2026-03-17-aarch64-apple-darwin/lib/rustlib/src/rust/library/std_detect)
+openvm build: [1m[92m   Compiling[0m hashbrown v0.16.1
+openvm build: [1m[92m   Compiling[0m proc_macro v0.0.0 (/Users/hhq/.rustup/toolchains/nightly-2026-03-17-aarch64-apple-darwin/lib/rustlib/src/rust/library/proc_macro)
+openvm build: [1m[92m   Compiling[0m typenum v1.20.1
+openvm build: [1m[92m   Compiling[0m cfg-if v1.0.5
+openvm build: [1m[92m   Compiling[0m bytes v1.12.2
+openvm build: [1m[92m   Compiling[0m derive_more v2.1.1
+openvm build: [1m[92m   Compiling[0m itoa v1.0.19
+openvm build: [1m[92m   Compiling[0m openvm-rv32im-guest v1.7.0 (https://github.com/openvm-org/openvm.git?tag=v1.7.0#425913bd)
+openvm build: [1m[92m   Compiling[0m bytemuck v1.25.2
+openvm build: [1m[92m   Compiling[0m keccak v0.2.2
+openvm build: [1m[92m   Compiling[0m const-hex v1.20.0
+openvm build: [1m[92m   Compiling[0m hybrid-array v0.4.15
+openvm build: [1m[92m   Compiling[0m block-buffer v0.12.1
+openvm build: [1m[92m   Compiling[0m crypto-common v0.2.2
+openvm build: [1m[92m   Compiling[0m openvm-platform v1.7.0 (https://github.com/openvm-org/openvm.git?tag=v1.7.0#425913bd)
+openvm build: [1m[92m   Compiling[0m openvm-keccak256-guest v1.7.0 (https://github.com/openvm-org/openvm.git?tag=v1.7.0#425913bd)
+openvm build: [1m[92m   Compiling[0m digest v0.11.3
+openvm build: [1m[92m   Compiling[0m sha3 v0.11.0
+openvm build: [1m[92m   Compiling[0m alloy-primitives v1.7.3 (https://github.com/alloy-rs/core?rev=70a63bd609da78dcf03e593ae772fec883ce7768#70a63bd6)
+openvm build: [1m[92m   Compiling[0m openvm v1.7.0 (https://github.com/openvm-org/openvm.git?tag=v1.7.0#425913bd)
+openvm build: [1m[92m   Compiling[0m lean-sphincs v0.1.0 (/Users/hhq/workspace/openvm-leanSPHINCS/vendor/lean-sphincs)
+openvm build: [1m[92m   Compiling[0m bench-core v0.1.0 (/Users/hhq/workspace/openvm-leanSPHINCS/crates/bench-core)
+openvm build: [1m[92m   Compiling[0m leansphincs-guest v0.1.0 (/Users/hhq/workspace/openvm-leanSPHINCS/guest)
+openvm build: [1m[92m    Finished[0m `release` profile [optimized] target(s) in 10.32s
+[openvm] Successfully built the packages
+[openvm] Transpiling the package...
+[openvm] Successfully transpiled to /Users/hhq/workspace/openvm-leanSPHINCS/target/guests/full-native/openvm/release

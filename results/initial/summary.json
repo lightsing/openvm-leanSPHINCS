@@ -1,0 +1,204 @@
+{
+  "schema": 1,
+  "note": "Measured single samples. Internal spans are printed/rounded and inclusive; CLI wall includes IO and loading. No cycle measurements.",
+  "rows": [
+    {
+      "mode": "software",
+      "batch": 1,
+      "pure": {
+        "cli_wall_seconds": 0.0828821670729667,
+        "returncode": 0,
+        "log": "software-b1-pure.log",
+        "public_output_matches_host": true,
+        "input_sha256": "bd8da6b63ec1db3c2625ab1c7d582390f2c073f2b5a0472072d2b1949c001a3e",
+        "internal_spans": [
+          {
+            "span": "execute_e1",
+            "printed_duration": "44.3ms",
+            "seconds": 0.0443
+          }
+        ]
+      },
+      "meter": {
+        "cli_wall_seconds": 0.20466037502046674,
+        "returncode": 0,
+        "log": "software-b1-meter.log",
+        "public_output_matches_host": true,
+        "input_sha256": "bd8da6b63ec1db3c2625ab1c7d582390f2c073f2b5a0472072d2b1949c001a3e",
+        "instructions": 17164660,
+        "estimated_trace_cells": 1551486952,
+        "cycles": null,
+        "dynamic_keccak_instructions": null,
+        "analytic_verifier_hash_calls": 491,
+        "analytic_native_verifier_calls": 0,
+        "analytic_native_verifier_permutations": 0,
+        "analytic_statement_hash_calls": 2,
+        "internal_spans": [
+          {
+            "span": "execute_metered_cost",
+            "printed_duration": "62.5ms",
+            "seconds": 0.0625
+          }
+        ]
+      },
+      "prove": {
+        "cli_wall_seconds": 104.05417749995831,
+        "returncode": 0,
+        "log": "software-b1-prove.log",
+        "internal_spans": [
+          {
+            "span": "app_prove",
+            "printed_duration": "71.7s",
+            "seconds": 71.7
+          },
+          {
+            "span": "execute_metered",
+            "printed_duration": "74.7ms",
+            "seconds": 0.0747
+          }
+        ],
+        "segments": 25
+      },
+      "verify": {
+        "cli_wall_seconds": 9.916149249998853,
+        "returncode": 0,
+        "log": "software-b1-verify.log",
+        "proof_bytes": 81369589,
+        "proof_sha256": "f0d14c398cd9d23da836cdda130ae0a624be78b32885aec3d37997315f568a98",
+        "internal_spans": []
+      }
+    },
+    {
+      "mode": "native-hook",
+      "batch": 1,
+      "pure": {
+        "cli_wall_seconds": 0.041966167045757174,
+        "returncode": 0,
+        "log": "native-hook-b1-pure.log",
+        "public_output_matches_host": true,
+        "input_sha256": "bd8da6b63ec1db3c2625ab1c7d582390f2c073f2b5a0472072d2b1949c001a3e",
+        "internal_spans": [
+          {
+            "span": "execute_e1",
+            "printed_duration": "2.69ms",
+            "seconds": 0.00269
+          }
+        ]
+      },
+      "meter": {
+        "cli_wall_seconds": 0.15117524995002896,
+        "returncode": 0,
+        "log": "native-hook-b1-meter.log",
+        "public_output_matches_host": true,
+        "input_sha256": "bd8da6b63ec1db3c2625ab1c7d582390f2c073f2b5a0472072d2b1949c001a3e",
+        "instructions": 1019297,
+        "estimated_trace_cells": 141672205,
+        "cycles": null,
+        "dynamic_keccak_instructions": null,
+        "analytic_verifier_hash_calls": 491,
+        "analytic_native_verifier_calls": 487,
+        "analytic_native_verifier_permutations": 487,
+        "analytic_statement_hash_calls": 2,
+        "internal_spans": [
+          {
+            "span": "execute_metered_cost",
+            "printed_duration": "3.74ms",
+            "seconds": 0.0037400000000000003
+          }
+        ]
+      },
+      "prove": {
+        "cli_wall_seconds": 11.269762000069022,
+        "returncode": 0,
+        "log": "native-hook-b1-prove.log",
+        "internal_spans": [
+          {
+            "span": "app_prove",
+            "printed_duration": "5.94s",
+            "seconds": 5.94
+          },
+          {
+            "span": "execute_metered",
+            "printed_duration": "4.74ms",
+            "seconds": 0.00474
+          }
+        ],
+        "segments": 2
+      },
+      "verify": {
+        "cli_wall_seconds": 1.6487170830368996,
+        "returncode": 0,
+        "log": "native-hook-b1-verify.log",
+        "proof_bytes": 13516494,
+        "proof_sha256": "b8a5904729c2c43f656fcc1fc8309c6bd8f34ca3106d5995eeedac4244915334",
+        "internal_spans": []
+      }
+    },
+    {
+      "mode": "full-native",
+      "batch": 1,
+      "pure": {
+        "cli_wall_seconds": 0.039295499911531806,
+        "returncode": 0,
+        "log": "full-native-b1-pure.log",
+        "public_output_matches_host": true,
+        "input_sha256": "bd8da6b63ec1db3c2625ab1c7d582390f2c073f2b5a0472072d2b1949c001a3e",
+        "internal_spans": [
+          {
+            "span": "execute_e1",
+            "printed_duration": "440\u00b5s",
+            "seconds": 0.00043999999999999996
+          }
+        ]
+      },
+      "meter": {
+        "cli_wall_seconds": 0.1539823750499636,
+        "returncode": 0,
+        "log": "full-native-b1-meter.log",
+        "public_output_matches_host": true,
+        "input_sha256": "bd8da6b63ec1db3c2625ab1c7d582390f2c073f2b5a0472072d2b1949c001a3e",
+        "instructions": 108746,
+        "estimated_trace_cells": 62165887,
+        "cycles": null,
+        "dynamic_keccak_instructions": null,
+        "analytic_verifier_hash_calls": 491,
+        "analytic_native_verifier_calls": 491,
+        "analytic_native_verifier_permutations": 515,
+        "analytic_statement_hash_calls": 2,
+        "internal_spans": [
+          {
+            "span": "execute_metered_cost",
+            "printed_duration": "601\u00b5s",
+            "seconds": 0.000601
+          }
+        ]
+      },
+      "prove": {
+        "cli_wall_seconds": 6.62670937506482,
+        "returncode": 0,
+        "log": "full-native-b1-prove.log",
+        "internal_spans": [
+          {
+            "span": "app_prove",
+            "printed_duration": "3.60s",
+            "seconds": 3.6
+          },
+          {
+            "span": "execute_metered",
+            "printed_duration": "654\u00b5s",
+            "seconds": 0.000654
+          }
+        ],
+        "segments": 1
+      },
+      "verify": {
+        "cli_wall_seconds": 0.8856098339892924,
+        "returncode": 0,
+        "log": "full-native-b1-verify.log",
+        "proof_bytes": 6806009,
+        "proof_sha256": "1d000e72a99d3a4a3cc6d02695e08294ff6bb1e3b9fe044fdb2c58c4fdd89603",
+        "internal_spans": []
+      }
+    }
+  ]
+}

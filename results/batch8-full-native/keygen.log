@@ -1,0 +1,41 @@
+$ cargo openvm keygen --config /Users/hhq/workspace/openvm-leanSPHINCS/openvm.toml --target-dir /Users/hhq/workspace/openvm-leanSPHINCS/target/bench-keys/b1fe14283bd9d6e3
+[1;32mINFO    [0m coset_lde_batch [ 153µs | 100.00% ] dims: 1x2 | added_bits: 1
+[1;32mINFO    [0m coset_lde_batch [ 13.6ms | 100.00% ] dims: 2x524288 | added_bits: 1
+[1;32mINFO    [0m coset_lde_batch [ 1.97ms | 100.00% ] dims: 3x65536 | added_bits: 1
+[1;32mINFO    [0m coset_lde_batch [ 6.94ms | 100.00% ] dims: 2x262144 | added_bits: 1
+[1;32mINFO    [0m ｉ [info]: Max constraint (excluding logup constraints) degree across all AIRs: 3
+[1;32mINFO    [0m ｉ [info]: ProgramAir           | Quotient Deg = 1  | Prep Cols = 0  | Main Cols = [9, 1]   | Perm Cols = [8]  |    4 Constraints |   1 Interactions
+[1;32mINFO    [0m ｉ [info]: VmConnectorAir       | Quotient Deg = 2  | Prep Cols = 1  | Main Cols = [5]      | Perm Cols = [16] |   12 Constraints |   5 Interactions
+[1;32mINFO    [0m ｉ [info]: PersistentBoundaryAir<8> | Quotient Deg = 2  | Prep Cols = 0  | Main Cols = [20]     | Perm Cols = [12] |    7 Constraints |   3 Interactions
+[1;32mINFO    [0m ｉ [info]: MemoryMerkleAir<8>   | Quotient Deg = 2  | Prep Cols = 0  | Main Cols = [33]     | Perm Cols = [16] |   42 Constraints |   4 Interactions
+[1;32mINFO    [0m ｉ [info]: AccessAdapterAir<2>  | Quotient Deg = 2  | Prep Cols = 0  | Main Cols = [11]     | Perm Cols = [16] |   12 Constraints |   5 Interactions
+[1;32mINFO    [0m ｉ [info]: AccessAdapterAir<4>  | Quotient Deg = 2  | Prep Cols = 0  | Main Cols = [13]     | Perm Cols = [16] |   12 Constraints |   5 Interactions
+[1;32mINFO    [0m ｉ [info]: AccessAdapterAir<8>  | Quotient Deg = 2  | Prep Cols = 0  | Main Cols = [17]     | Perm Cols = [16] |   12 Constraints |   5 Interactions
+[1;32mINFO    [0m ｉ [info]: AccessAdapterAir<16> | Quotient Deg = 2  | Prep Cols = 0  | Main Cols = [25]     | Perm Cols = [16] |   12 Constraints |   5 Interactions
+[1;32mINFO    [0m ｉ [info]: AccessAdapterAir<32> | Quotient Deg = 2  | Prep Cols = 0  | Main Cols = [41]     | Perm Cols = [16] |   12 Constraints |   5 Interactions
+[1;32mINFO    [0m ｉ [info]: VmAirWrapper<Rv32MultAdapterAir, DivRemCoreAir<4, 8> | Quotient Deg = 2  | Prep Cols = 0  | Main Cols = [59]     | Perm Cols = [72] |   84 Constraints |  25 Interactions
+[1;32mINFO    [0m ｉ [info]: VmAirWrapper<Rv32MultAdapterAir, MulHCoreAir<4, 8> | Quotient Deg = 2  | Prep Cols = 0  | Main Cols = [39]     | Perm Cols = [72] |   31 Constraints |  24 Interactions
+[1;32mINFO    [0m ｉ [info]: VmAirWrapper<Rv32MultAdapterAir, MultiplicationCoreAir<4, 8> | Quotient Deg = 2  | Prep Cols = 0  | Main Cols = [31]     | Perm Cols = [52] |   19 Constraints |  19 Interactions
+[1;32mINFO    [0m ｉ [info]: RangeTupleCheckerAir<2> | Quotient Deg = 1  | Prep Cols = 2  | Main Cols = [1]      | Perm Cols = [8]  |    4 Constraints |   1 Interactions
+[1;32mINFO    [0m ｉ [info]: KeccakVmAir          | Quotient Deg = 2  | Prep Cols = 0  | Main Cols = [3163]   | Perm Cols = [1056] | 4515 Constraints | 321 Interactions
+[1;32mINFO    [0m ｉ [info]: Rv32HintStoreAir     | Quotient Deg = 2  | Prep Cols = 0  | Main Cols = [32]     | Perm Cols = [44] |   28 Constraints |  18 Interactions
+[1;32mINFO    [0m ｉ [info]: VmAirWrapper<Rv32RdWriteAdapterAir, Rv32AuipcCoreAir> | Quotient Deg = 2  | Prep Cols = 0  | Main Cols = [20]     | Perm Cols = [28] |   14 Constraints |  12 Interactions
+[1;32mINFO    [0m ｉ [info]: VmAirWrapper<Rv32JalrAdapterAir, Rv32JalrCoreAir> | Quotient Deg = 2  | Prep Cols = 0  | Main Cols = [28]     | Perm Cols = [36] |   20 Constraints |  16 Interactions
+[1;32mINFO    [0m ｉ [info]: VmAirWrapper<Rv32CondRdWriteAdapterAir, Rv32JalLuiCoreAir> | Quotient Deg = 2  | Prep Cols = 0  | Main Cols = [18]     | Perm Cols = [28] |   18 Constraints |  10 Interactions
+[1;32mINFO    [0m ｉ [info]: VmAirWrapper<Rv32BranchAdapterAir, BranchLessThanCoreAir<4, 8> | Quotient Deg = 2  | Prep Cols = 0  | Main Cols = [32]     | Perm Cols = [32] |   35 Constraints |  13 Interactions
+[1;32mINFO    [0m ｉ [info]: VmAirWrapper<Rv32BranchAdapterAir, BranchEqualCoreAir<4> | Quotient Deg = 2  | Prep Cols = 0  | Main Cols = [26]     | Perm Cols = [28] |   20 Constraints |  11 Interactions
+[1;32mINFO    [0m ｉ [info]: VmAirWrapper<Rv32LoadStoreAdapterAir, LoadSignExtendCoreAir<4, 8> | Quotient Deg = 2  | Prep Cols = 0  | Main Cols = [36]     | Perm Cols = [52] |   33 Constraints |  18 Interactions
+[1;32mINFO    [0m ｉ [info]: VmAirWrapper<Rv32LoadStoreAdapterAir, LoadStoreCoreAir<4> | Quotient Deg = 2  | Prep Cols = 0  | Main Cols = [41]     | Perm Cols = [52] |   40 Constraints |  17 Interactions
+[1;32mINFO    [0m ｉ [info]: VmAirWrapper<Rv32BaseAluAdapterAir, ShiftCoreAir<4, 8> | Quotient Deg = 2  | Prep Cols = 0  | Main Cols = [53]     | Perm Cols = [52] |   91 Constraints |  24 Interactions
+[1;32mINFO    [0m ｉ [info]: VmAirWrapper<Rv32BaseAluAdapterAir, LessThanCoreAir<4, 8> | Quotient Deg = 2  | Prep Cols = 0  | Main Cols = [37]     | Perm Cols = [40] |   40 Constraints |  18 Interactions
+[1;32mINFO    [0m ｉ [info]: VmAirWrapper<Rv32BaseAluAdapterAir, BaseAluCoreAir<4, 8> | Quotient Deg = 2  | Prep Cols = 0  | Main Cols = [36]     | Perm Cols = [52] |   37 Constraints |  20 Interactions
+[1;32mINFO    [0m ｉ [info]: BitwiseOperationLookupAir<8> | Quotient Deg = 2  | Prep Cols = 3  | Main Cols = [2]      | Perm Cols = [8]  |    4 Constraints |   2 Interactions
+[1;32mINFO    [0m ｉ [info]: PhantomAir           | Quotient Deg = 2  | Prep Cols = 0  | Main Cols = [6]      | Perm Cols = [12] |    6 Constraints |   3 Interactions
+[1;32mINFO    [0m ｉ [info]: Poseidon2PeripheryAir<BabyBearParameters>, 1> | Quotient Deg = 2  | Prep Cols = 0  | Main Cols = [300]    | Perm Cols = [8]  |  286 Constraints |   1 Interactions
+[1;32mINFO    [0m ｉ [info]: VariableRangeCheckerAir | Quotient Deg = 1  | Prep Cols = 2  | Main Cols = [1]      | Perm Cols = [8]  |    4 Constraints |   1 Interactions
+[1;32mINFO    [0m ｉ [info]:  | total_width: 6024
+[1;32mINFO    [0m ｉ [info]:  | total_constraint_count: 5454
+[1;32mINFO    [0m ｉ [info]: pre-vkey: 342565 bytes
+[1;32mINFO    [0m coset_lde_batch [ 133µs | 100.00% ] dims: 342565x1 | added_bits: 1
+[1;32mINFO    [0m coset_lde_batch [ 8.93ms | 100.00% ] dims: 9x262144 | added_bits: 1
+Successfully generated app pk and vk in /Users/hhq/workspace/openvm-leanSPHINCS/target/bench-keys/b1fe14283bd9d6e3/openvm

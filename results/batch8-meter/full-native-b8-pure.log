@@ -1,0 +1,4 @@
+$ cargo openvm run --exe /Users/hhq/workspace/openvm-leanSPHINCS/target/guests/full-native/openvm/release/leansphincs-guest.vmexe --config /Users/hhq/workspace/openvm-leanSPHINCS/openvm.toml --target-dir /Users/hhq/workspace/openvm-leanSPHINCS/target/bench-keys/b1fe14283bd9d6e3 --input /Users/hhq/workspace/openvm-leanSPHINCS/results/batch8-meter/input-valid-b8.json --mode pure
+[1;32mINFO    [0m execute_e1 [ 3.18ms | 100.00% ]
+[1;32mINFO    [0m ｉ [info]: instructions_executed=866580
+Execution output: [162, 132, 203, 42, 172, 26, 243, 194, 208, 64, 224, 142, 41, 92, 59, 216, 232, 189, 57, 0, 144, 44, 128, 130, 176, 204, 226, 227, 224, 100, 153, 86]

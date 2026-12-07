@@ -1,0 +1,24 @@
+{
+  "lean_sphincs": {
+    "repository": "https://github.com/Soubhik-10/lean-crypto",
+    "revision": "24d9ce71250eb65dc15090e7ccbbdda2942b68a9",
+    "path": "crates/lean-sphincs",
+    "license": "MIT OR Apache-2.0"
+  },
+  "alloy": {
+    "repository": "https://github.com/alloy-rs/core",
+    "revision": "70a63bd609da78dcf03e593ae772fec883ce7768",
+    "version": "1.7.3"
+  },
+  "openvm": {
+    "repository": "https://github.com/openvm-org/openvm.git",
+    "tag": "v1.7.0",
+    "revision": "425913bdc743ef44236daf472ec53c2c05b75fa1"
+  },
+  "vectors": {
+    "repository": "https://github.com/ethereum/EthLib",
+    "revision": "03547dd83f298a63e6dcceff0a0b75f6142490aa",
+    "path": "tests/cryptography/sphincs",
+    "license": "CC0-1.0"
+  }
+}

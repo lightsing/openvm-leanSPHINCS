@@ -1,0 +1,130 @@
+{
+  "schema": 1,
+  "started_utc": "2026-12-07T08:38:19.190011+00:00",
+  "pins": {
+    "lean_sphincs": {
+      "repository": "https://github.com/Soubhik-10/lean-crypto",
+      "revision": "24d9ce71250eb65dc15090e7ccbbdda2942b68a9",
+      "path": "crates/lean-sphincs",
+      "license": "MIT OR Apache-2.0"
+    },
+    "alloy": {
+      "repository": "https://github.com/alloy-rs/core",
+      "revision": "70a63bd609da78dcf03e593ae772fec883ce7768",
+      "version": "1.7.3"
+    },
+    "openvm": {
+      "repository": "https://github.com/openvm-org/openvm.git",
+      "tag": "v1.7.0",
+      "revision": "425913bdc743ef44236daf472ec53c2c05b75fa1"
+    },
+    "vectors": {
+      "repository": "https://github.com/ethereum/EthLib",
+      "revision": "03547dd83f298a63e6dcceff0a0b75f6142490aa",
+      "path": "tests/cryptography/sphincs",
+      "license": "CC0-1.0"
+    }
+  },
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "machine": "arm64",
+  "logical_cpus": 12,
+  "rayon_threads": 6,
+  "segment_max_cells": 120000000,
+  "segment_max_height_bits": 22,
+  "config_sha256": "b1fe14283bd9d6e36a2b79f761730bfc682fb3bb3b59ba044650456608056d1f",
+  "cargo_lock_sha256": "95e2cd706ab8483355dcbba0af6b6c5ad59d9a1ce920dcabf21af3f034c8638a",
+  "source_sha256": {
+    "crates/bench-core/src/lib.rs": "6b42ff0ea9fa5d654daa3f00afe312060cb47e620e992e1972278f37ffd8d47c",
+    "crates/bench-core/src/bin/fixture.rs": "083889555e258250c300fcb0e9a992d0e4b57328c40b0bba62e061c1e56bf411",
+    "guest/src/main.rs": "9f855e934a7f4219ed8b37f675420381e6a0cea462cd8da85cc43d066ea0e701",
+    "vendor/lean-sphincs/tests/conformance.rs": "d8b9932ae309ee9447f9fa7e49ae249823de58cafe10aa53879fc2f9beff22a5",
+    "vendor/lean-sphincs/tests/common/mod.rs": "45767811bd28f7efc556e3a493f6e9d39a906cfc7e8179d426b6a5cd87a6aadc",
+    "vendor/lean-sphincs/src/fors.rs": "56b87956999c83e5d029633d0aedf21ccbe40e28d22a6b1ae10d08bc41128846",
+    "vendor/lean-sphincs/src/lib.rs": "7712291fa9f35da2b58e11518d9a8994c267aad74a8a6d4ee9b846eabe4c07e2",
+    "vendor/lean-sphincs/src/signing.rs": "751f949811fe9c3ff5b28dabd79c9e00277405112f349951c4c42c057c638430",
+    "vendor/lean-sphincs/src/params.rs": "206d05f97ada39d7067f0004a01330f614dc0baef46104d9edf119fbeb8b2d3d",
+    "vendor/lean-sphincs/src/formal_tests.rs": "989fed75d4e5bc3e832c6958ceba5a31c7eacc12ca19708578633eb35303ffaf",
+    "vendor/lean-sphincs/src/tree.rs": "85a2ed88668506d130c588a122874df059080e117cd76f89ad7228bd4a4500aa",
+    "vendor/lean-sphincs/src/verifier.rs": "812685d966f3ed716f89b7da2b33ee332db895df59a1c34208b17561ce99005b",
+    "vendor/lean-sphincs/src/signature.rs": "f1485d7fb5a8a3ee6cf85efed77acf09a57fabce33eb72f0f990389146b15ff5",
+    "vendor/lean-sphincs/src/wots.rs": "fdc4a04414887d90489bb61837b90a4dd482a62e4180d26132fe5b4a085688f1",
+    "vendor/lean-sphincs/src/hash.rs": "a6512e4229023548bb29988fedbba906355f2a82b1af30993d5fdc76c231ed1f",
+    "vendor/lean-sphincs/src/hash/batch.rs": "7e8a01e66d50cc223ddd8e2192baaea7a82ddc781ca25cb64b820bbf85e7e6c0",
+    "vendor/lean-sphincs/src/hash/buffered.rs": "12782869a10121a92d686bd9e7a6816f7d7b88c5724afdd5989af55727826fc6",
+    "Cargo.toml": "5861924011fc982490bce402c9e189c6c3ff81af8f8c427a26ec43e6bbb6237b",
+    "crates/bench-core/Cargo.toml": "1ae4564c40c7ac14b78bb2ef89c84daf72d1488bdfdd667c3c884068e601f156",
+    "guest/Cargo.toml": "a8cc9f23aaaf71002c41e44cf12679a44f176a785de2accc7f7f652ce74b6a93",
+    "vendor/lean-sphincs/Cargo.toml": "be86b5bc9db698af7de52adfdd835bd40383566d10bf3b38bf5f3e03532724d7",
+    "scripts/audit_elf.py": "b12d970865a07cf08c637e466b6bb02de2c96b5e89eae65a6a2f335e094c2736",
+    "scripts/bench.py": "66c5fc2caaa085a03ae8baf7544b3ba6d735c4b9a52e665426784ee0696f8aff"
+  },
+  "tools": [
+    {
+      "command": [
+        "cargo",
+        "openvm",
+        "--version"
+      ],
+      "returncode": 0,
+      "output": "cargo-openvm v1.7.0 (425913bd)"
+    },
+    {
+      "command": [
+        "rustc",
+        "-Vv"
+      ],
+      "returncode": 0,
+      "output": "rustc 1.96.0-nightly (3645249d7 2026-03-16)\nbinary: rustc\ncommit-hash: 3645249d79dfb136b5d8de3ce153d19d6698d92d\ncommit-date: 2026-03-16\nhost: aarch64-apple-darwin\nrelease: 1.96.0-nightly\nLLVM version: 22.1.0"
+    },
+    {
+      "command": [
+        "git",
+        "status",
+        "--short",
+        "--branch"
+      ],
+      "returncode": 0,
+      "output": "## No commits yet on main\n?? .gitignore\n?? Cargo.lock\n?? Cargo.toml\n?? LICENSE-APACHE\n?? LICENSE-MIT\n?? crates/\n?? guest/\n?? openvm.toml\n?? provenance.json\n?? rust-toolchain.toml\n?? scripts/\n?? vendor/"
+    }
+  ],
+  "hardware": [
+    {
+      "command": [
+        "sysctl",
+        "-n",
+        "machdep.cpu.brand_string"
+      ],
+      "returncode": 0,
+      "output": "Apple M3 Pro"
+    },
+    {
+      "command": [
+        "sysctl",
+        "-n",
+        "hw.memsize"
+      ],
+      "returncode": 0,
+      "output": "38654705664"
+    },
+    {
+      "command": [
+        "sysctl",
+        "-n",
+        "hw.physicalcpu"
+      ],
+      "returncode": 0,
+      "output": "12"
+    },
+    {
+      "command": [
+        "sysctl",
+        "-n",
+        "hw.logicalcpu"
+      ],
+      "returncode": 0,
+      "output": "12"
+    }
+  ],
+  "timing_note": "CLI wall seconds include process startup/loading. keygen/build separate; raw RUST_LOG=info spans retained.",
+  "proof_verification_note": "CLI verifies internal App proof consistency, not expected executable identity or public values. Run outputs checked separately."
+}

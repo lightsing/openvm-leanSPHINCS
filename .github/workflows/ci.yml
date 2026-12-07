@@ -1,0 +1,40 @@
+name: checks
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  host:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@master
+        with:
+          toolchain: nightly-2026-03-17
+          components: rustfmt
+      - uses: Swatinem/rust-cache@v2
+      - run: cargo fmt --all -- --check
+      - run: python3 scripts/check_vendor.py
+      - run: cargo test --release --locked
+      - run: cargo test --release --locked --features lean-sphincs/full-native,bench-core/full-native
+      - run: cargo run --release --locked -p bench-core --features fixtures --bin fixture -- --batch 1
+      - run: python3 -m py_compile scripts/*.py
+  # The CLI dependency graph is much larger than these guests. Keep that install
+  # off ordinary PRs; an explicit dispatch exercises all guest modes and mutations.
+  guest-smoke:
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@master
+        with:
+          toolchain: nightly-2026-03-17
+          components: rust-src
+      - uses: Swatinem/rust-cache@v2
+      - run: cargo install --git https://github.com/openvm-org/openvm.git --tag v1.7.0 --locked --no-default-features --features parallel,metrics cargo-openvm
+      - run: python3 scripts/bench.py --skip-proof --smoke --threads 2 --out results/ci
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: guest-smoke-evidence
+          path: results/ci

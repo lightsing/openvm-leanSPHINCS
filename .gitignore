@@ -1,0 +1,12 @@
+/target/
+/results/*
+!/results/README.md
+!/results/cli-build-receipt.json
+!/results/final-source-audit.json
+!/results/initial/
+!/results/batch8-meter/
+!/results/batch8-full-native/
+/results/**/*.vmexe
+/results/**/*.app.proof
+__pycache__/
+.DS_Store

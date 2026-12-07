@@ -1,0 +1,32 @@
+{
+  "elf_sha256": "a773179580f82e6c834eb007a3966be0afb702a016655f8fe292e63e3fc09e80",
+  "static_keccak_opcode_sites": [
+    {
+      "section": ".text",
+      "address": "0x2009dc",
+      "word": "0x99440b"
+    },
+    {
+      "section": ".text",
+      "address": "0x200a08",
+      "word": "0x99458b"
+    },
+    {
+      "section": ".text",
+      "address": "0x200a18",
+      "word": "0x95c40b"
+    },
+    {
+      "section": ".text",
+      "address": "0x200a44",
+      "word": "0x95c68b"
+    }
+  ],
+  "keccak_symbols": [
+    "keccak.1989064c1ef1d168-cgu.0",
+    "openvm_keccak256_guest.1e43e571083597a0-cgu.0",
+    "_RNvNtCs6z0TFMzfO2m_16alloy_primitives5utils14keccak256_impl"
+  ],
+  "note": "Static sites only; not dynamic invocation counts.",
+  "software_permutation_symbols": []
+}

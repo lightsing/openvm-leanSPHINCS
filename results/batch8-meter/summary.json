@@ -1,0 +1,126 @@
+{
+  "schema": 1,
+  "note": "Measured single samples. Internal spans are printed/rounded and inclusive; CLI wall includes IO and loading. No cycle measurements.",
+  "rows": [
+    {
+      "mode": "software",
+      "batch": 8,
+      "pure": {
+        "cli_wall_seconds": 0.37993104197084904,
+        "returncode": 0,
+        "log": "software-b8-pure.log",
+        "public_output_matches_host": true,
+        "input_sha256": "9fdf8d1a8ffa99217f29970168c2d497e5c71fd28250104aab6ef9c1cfe44ac7",
+        "internal_spans": [
+          {
+            "span": "execute_e1",
+            "printed_duration": "343ms",
+            "seconds": 0.343
+          }
+        ]
+      },
+      "meter": {
+        "cli_wall_seconds": 0.6478952500037849,
+        "returncode": 0,
+        "log": "software-b8-meter.log",
+        "public_output_matches_host": true,
+        "input_sha256": "9fdf8d1a8ffa99217f29970168c2d497e5c71fd28250104aab6ef9c1cfe44ac7",
+        "instructions": 137083074,
+        "estimated_trace_cells": 12390744031,
+        "cycles": null,
+        "dynamic_keccak_instructions": null,
+        "analytic_verifier_hash_calls": 3928,
+        "analytic_native_verifier_calls": 0,
+        "analytic_native_verifier_permutations": 0,
+        "analytic_statement_hash_calls": 9,
+        "internal_spans": [
+          {
+            "span": "execute_metered_cost",
+            "printed_duration": "500ms",
+            "seconds": 0.5
+          }
+        ]
+      }
+    },
+    {
+      "mode": "native-hook",
+      "batch": 8,
+      "pure": {
+        "cli_wall_seconds": 0.05887887498829514,
+        "returncode": 0,
+        "log": "native-hook-b8-pure.log",
+        "public_output_matches_host": true,
+        "input_sha256": "9fdf8d1a8ffa99217f29970168c2d497e5c71fd28250104aab6ef9c1cfe44ac7",
+        "internal_spans": [
+          {
+            "span": "execute_e1",
+            "printed_duration": "21.6ms",
+            "seconds": 0.0216
+          }
+        ]
+      },
+      "meter": {
+        "cli_wall_seconds": 0.17435829096939415,
+        "returncode": 0,
+        "log": "native-hook-b8-meter.log",
+        "public_output_matches_host": true,
+        "input_sha256": "9fdf8d1a8ffa99217f29970168c2d497e5c71fd28250104aab6ef9c1cfe44ac7",
+        "instructions": 8150988,
+        "estimated_trace_cells": 1132380539,
+        "cycles": null,
+        "dynamic_keccak_instructions": null,
+        "analytic_verifier_hash_calls": 3928,
+        "analytic_native_verifier_calls": 3896,
+        "analytic_native_verifier_permutations": 3896,
+        "analytic_statement_hash_calls": 9,
+        "internal_spans": [
+          {
+            "span": "execute_metered_cost",
+            "printed_duration": "30.6ms",
+            "seconds": 0.030600000000000002
+          }
+        ]
+      }
+    },
+    {
+      "mode": "full-native",
+      "batch": 8,
+      "pure": {
+        "cli_wall_seconds": 0.03972879098728299,
+        "returncode": 0,
+        "log": "full-native-b8-pure.log",
+        "public_output_matches_host": true,
+        "input_sha256": "9fdf8d1a8ffa99217f29970168c2d497e5c71fd28250104aab6ef9c1cfe44ac7",
+        "internal_spans": [
+          {
+            "span": "execute_e1",
+            "printed_duration": "3.18ms",
+            "seconds": 0.00318
+          }
+        ]
+      },
+      "meter": {
+        "cli_wall_seconds": 0.14643824996892363,
+        "returncode": 0,
+        "log": "full-native-b8-meter.log",
+        "public_output_matches_host": true,
+        "input_sha256": "9fdf8d1a8ffa99217f29970168c2d497e5c71fd28250104aab6ef9c1cfe44ac7",
+        "instructions": 866580,
+        "estimated_trace_cells": 496329995,
+        "cycles": null,
+        "dynamic_keccak_instructions": null,
+        "analytic_verifier_hash_calls": 3928,
+        "analytic_native_verifier_calls": 3928,
+        "analytic_native_verifier_permutations": 4120,
+        "analytic_statement_hash_calls": 9,
+        "internal_spans": [
+          {
+            "span": "execute_metered_cost",
+            "printed_duration": "4.27ms",
+            "seconds": 0.0042699999999999995
+          }
+        ]
+      }
+    }
+  ]
+}

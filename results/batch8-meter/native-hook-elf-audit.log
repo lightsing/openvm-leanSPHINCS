@@ -1,0 +1,36 @@
+$ /Library/Frameworks/Python.framework/Versions/3.11/bin/python3 /Users/hhq/workspace/openvm-leanSPHINCS/scripts/audit_elf.py /Users/hhq/workspace/openvm-leanSPHINCS/target/guests/native-hook/riscv32im-risc0-zkvm-elf/release/leansphincs-guest --mode native-hook
+{
+  "elf_sha256": "95ebe11cf01da53a74f95fe91412b854e807ff7cf2cfd6a6efa2aa1b78ad535f",
+  "static_keccak_opcode_sites": [
+    {
+      "section": ".text",
+      "address": "0x2009dc",
+      "word": "0x99440b"
+    },
+    {
+      "section": ".text",
+      "address": "0x200a08",
+      "word": "0x99458b"
+    },
+    {
+      "section": ".text",
+      "address": "0x200a18",
+      "word": "0x95c40b"
+    },
+    {
+      "section": ".text",
+      "address": "0x200a44",
+      "word": "0x95c68b"
+    }
+  ],
+  "keccak_symbols": [
+    "keccak.1989064c1ef1d168-cgu.0",
+    "_RINvNtNtCs2bVg7ADwdiC_6keccak8backends4soft8keccak_pyKj18_ECs9HD1Ko1vt96_12lean_sphincs",
+    "openvm_keccak256_guest.1e43e571083597a0-cgu.0",
+    "_RNvNtCs6z0TFMzfO2m_16alloy_primitives5utils14keccak256_impl"
+  ],
+  "note": "Static sites only; not dynamic invocation counts.",
+  "software_permutation_symbols": [
+    "_RINvNtNtCs2bVg7ADwdiC_6keccak8backends4soft8keccak_pyKj18_ECs9HD1Ko1vt96_12lean_sphincs"
+  ]
+}

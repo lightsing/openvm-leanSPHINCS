@@ -1,0 +1,4 @@
+$ cargo openvm run --exe /Users/hhq/workspace/openvm-leanSPHINCS/target/guests/native-hook/openvm/release/leansphincs-guest.vmexe --config /Users/hhq/workspace/openvm-leanSPHINCS/openvm.toml --target-dir /Users/hhq/workspace/openvm-leanSPHINCS/target/bench-keys/b1fe14283bd9d6e3 --input /Users/hhq/workspace/openvm-leanSPHINCS/results/initial/input-trailing-signature-b1.json
+[1;32mINFO    [0m execute_e1 [ 30.2µs | 100.00% ]
+[1;32mINFO    [0m ｉ [info]: instructions_executed=1124
+Execution output: [159, 8, 103, 23, 21, 163, 76, 179, 149, 160, 82, 211, 5, 140, 70, 127, 0, 39, 191, 52, 2, 141, 222, 59, 177, 32, 75, 245, 163, 19, 30, 106]

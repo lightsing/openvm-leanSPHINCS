@@ -1,0 +1,24 @@
+$ cargo build --release --locked -p bench-core --features fixtures --bin fixture
+   Compiling typenum v1.20.1
+   Compiling cfg-if v1.0.5
+   Compiling itoa v1.0.19
+   Compiling libc v0.2.191
+   Compiling ruint v1.21.1
+   Compiling bytes v1.12.2
+   Compiling memchr v2.8.4
+   Compiling zmij v1.0.23
+   Compiling serde_core v1.0.229
+   Compiling derive_more v2.1.1
+   Compiling const-hex v1.20.0
+   Compiling cpufeatures v0.3.1
+   Compiling keccak v0.2.2
+   Compiling hybrid-array v0.4.15
+   Compiling crypto-common v0.2.2
+   Compiling block-buffer v0.12.1
+   Compiling digest v0.11.3
+   Compiling serde_json v1.0.157
+   Compiling sha3 v0.11.0
+   Compiling alloy-primitives v1.7.3 (https://github.com/alloy-rs/core?rev=70a63bd609da78dcf03e593ae772fec883ce7768#70a63bd6)
+   Compiling lean-sphincs v0.1.0 (/Users/hhq/workspace/openvm-leanSPHINCS/vendor/lean-sphincs)
+   Compiling bench-core v0.1.0 (/Users/hhq/workspace/openvm-leanSPHINCS/crates/bench-core)
+    Finished `release` profile [optimized] target(s) in 4.03s

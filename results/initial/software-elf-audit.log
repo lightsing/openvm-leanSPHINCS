@@ -1,0 +1,12 @@
+$ /Library/Frameworks/Python.framework/Versions/3.11/bin/python3 /Users/hhq/workspace/openvm-leanSPHINCS/scripts/audit_elf.py /Users/hhq/workspace/openvm-leanSPHINCS/target/guests/software/riscv32im-risc0-zkvm-elf/release/leansphincs-guest --mode software
+{
+  "elf_sha256": "2d7234044a1ddb66dc1bd414f24c455eb77d56c3d767b11b54de44addc7dd445",
+  "static_keccak_opcode_sites": [],
+  "keccak_symbols": [
+    "_RINvNtNtCs2bVg7ADwdiC_6keccak8backends4soft8keccak_pyKj18_ECsgngjPFrFeRd_16alloy_primitives.llvm.14802993950572584028",
+    "keccak.1989064c1ef1d168-cgu.0",
+    "_RINvNtNtCs2bVg7ADwdiC_6keccak8backends4soft8keccak_pyKj18_ECsd2Ucs6aFtVu_12lean_sphincs",
+    "_RNvNtCsgngjPFrFeRd_16alloy_primitives5utils14keccak256_impl"
+  ],
+  "note": "Static sites only; not dynamic invocation counts."
+}

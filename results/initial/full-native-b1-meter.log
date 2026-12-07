@@ -1,0 +1,7 @@
+$ cargo openvm run --exe /Users/hhq/workspace/openvm-leanSPHINCS/target/guests/full-native/openvm/release/leansphincs-guest.vmexe --config /Users/hhq/workspace/openvm-leanSPHINCS/openvm.toml --target-dir /Users/hhq/workspace/openvm-leanSPHINCS/target/bench-keys/b1fe14283bd9d6e3 --input /Users/hhq/workspace/openvm-leanSPHINCS/results/initial/input-valid-b1.json --mode meter
+[1;32mINFO    [0m coset_lde_batch [ 598µs | 100.00% ] dims: 9x8192 | added_bits: 1
+[1;32mINFO    [0m execute_metered_cost [ 601µs | 100.00% ]
+[1;32mINFO    [0m ｉ [info]: instructions_executed=108746
+Execution output: [222, 179, 28, 242, 60, 53, 125, 32, 190, 92, 77, 38, 252, 219, 18, 155, 45, 88, 171, 116, 77, 213, 178, 165, 90, 135, 152, 181, 243, 228, 8, 99]
+Number of instructions executed: 108746
+Total cost: 62165887

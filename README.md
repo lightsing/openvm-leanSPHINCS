@@ -2,8 +2,12 @@
 
 The new [authentication comparison](docs/auth-comparison.md) measures actual Alloy
 ecrecover and full-native leanSPHINCS with a shared guest/config, diverse paired
-fixtures, and repeated measurements. See the [new measured table](results/auth-repeated/REPORT.md)
-for five-repeat medians/ranges and the explicit unmeasured large-proof sizes.
+fixtures, and repeated measurements. The [base measured table](results/auth-repeated/REPORT.md)
+retains the original five-repeat N=1/8 proof results. The completed and audited
+[batch-128 proof report](results/auth-proof128/REPORT.md) adds five measured proofs
+per scheme under the same frozen App conditions, cycling eight paired corpus
+entries sixteen times. Only N=32 remains without proof measurements. See the
+[extension audit and reproduction guide](docs/auth-proof-extension.md).
 The tables below retain the original lean-only
 experiment; do not compare them directly with the new config.
 

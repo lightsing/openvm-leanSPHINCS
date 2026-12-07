@@ -112,12 +112,18 @@ new workspace code with old measurements or overwrites historical audit files.
 
 ## Results and deferred work
 
+The separate [batch-128 proof extension](auth-proof-extension.md) is complete
+and audited under the same frozen App conditions. Its [report](../results/auth-proof128/REPORT.md)
+adds one warmup plus five measured proofs per scheme, with all 12 proofs verified.
+Batch 128 cycles eight paired corpus entries sixteen times; **only batch 32
+remains without proof measurements**. The base report below is preserved unchanged
+as the historical earlier experiment.
+
 The measured [report](../results/auth-repeated/REPORT.md) reports five repetitions
 at batches 1/8/32/128 for execution and metering, and five proofs per scheme at
-batches 1/8. **Batch 32 and 128 proofs are not measured.** Their instruction/cell
-scaling must not be presented as measured proving-time scaling. Larger proofs
-were deferred after the batch-eight cost estimate. There is no proof-completion
-claim for those larger sizes.
+batches 1/8. **The base run did not measure batch 32 or 128 proofs.** Its instruction/cell
+scaling alone must not be presented as measured proving-time scaling. The later
+extension supplies actual N=128 proving measurements; N=32 proving remains unmeasured.
 
 For a future proof-only extension without repeating the existing meter samples:
 
@@ -126,7 +132,8 @@ python3 scripts/auth_extend_proofs.py --base results/auth-repeated \
   --out results/auth-proof32 --batches 32 --discard-proofs
 ```
 
-That optional extension helper is provided but has not been used in these results.
+The extension helper produced the completed batch-128 run; it did not produce
+the historical base measurements.
 It validates the exact compiled snapshot/executable/config/key/CLI and reuses the
 base inputs. It should be run only after budgeting the larger proof workload.
 

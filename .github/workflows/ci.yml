@@ -22,6 +22,7 @@ jobs:
       - run: cargo test --release --locked --features lean-sphincs/full-native,bench-core/full-native
       - run: cargo run --release --locked -p bench-core --features fixtures --bin fixture -- --batch 1
       - run: python3 -m py_compile scripts/*.py
+      - run: python3 -m unittest discover -s scripts/tests -v
   # The CLI dependency graph is much larger than these guests. Keep that install
   # off ordinary PRs; an explicit dispatch exercises all guest modes and mutations.
   guest-smoke:

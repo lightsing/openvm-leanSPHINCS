@@ -2,6 +2,14 @@
 
 ## Shared-config authentication comparison
 
+`auth-proof128/` is the completed, audited proof-only extension under the same
+frozen App conditions: eight paired corpus entries cycled sixteen times, one
+warmup and five measured proofs per scheme. All 12 proofs passed verification.
+The [128-proof report](auth-proof128/REPORT.md) gives measured statistics and the
+[read-only audit](auth-proof128/audit-final.json) records the checks. Only batch 32
+remains without proof measurements. The earlier `auth-repeated/REPORT.md` remains
+unchanged as the historical base report. See [extension audit instructions](../docs/auth-proof-extension.md).
+
 `auth-preflight/` retains successful host tests, shared guest build, dependency and
 ELF audits, 19 eight-entry malformed/mutation cases and the actual-provider
 unchecked recovery smoke. `auth-repeated/` is the new same-executable experiment:

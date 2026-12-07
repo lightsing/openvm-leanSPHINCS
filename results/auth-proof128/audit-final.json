@@ -1,0 +1,52 @@
+{
+  "status": "complete",
+  "base": "../auth-repeated",
+  "base_metadata_sha256": "2413626dc0500964430f9dae7d540b0c6917da0c01dd526b9eb7faad6faddc58",
+  "metadata_sha256": "7a8f2ba689a8b65ab2be6e09dc28aeba627515f91af2fd8af6ce2ad2e66a1705",
+  "base_measurements_sha256": "c345387cd390867ef9051629d3d5910ee6144acd63b0d365131737bde412a9bc",
+  "measurements_sha256": "8d7f781042e085a78730944ad6bddbed91f7e1bd5b851a4952df42c0d7f5c6d8",
+  "summary_sha256": "dd9141218566e101356cc30952cf6788a7f35f371a9f88e5f8be6bf92e2d3d4c",
+  "frozen_source_base_and_extension_harness_cli_exe_config_vk_corpus_input_hashes_match": true,
+  "base_audit": {
+    "compiled_source_harness_cli_executable_config_corpus_key_hashes_match": true,
+    "all_commands_succeeded": true,
+    "proofs_generated_and_verified": 24,
+    "measured_proofs": 20,
+    "measured_meter_samples": 40,
+    "vm_smoke_commands": 20,
+    "deterministic_instruction_and_cell_counts_across_repeats": true,
+    "unmeasured_proof_batches": [
+      32,
+      128
+    ],
+    "added_post_freeze_helpers": [
+      "audit_auth_extension.py",
+      "audit_auth_results.py",
+      "auth_extend_proofs.py",
+      "render_auth_extension.py",
+      "render_auth_results.py"
+    ]
+  },
+  "proof_commands": 12,
+  "verify_commands": 12,
+  "measured_proof_pairs": 10,
+  "warmup_proof_pairs": 2,
+  "exact_sample_coverage_and_alternating_order": true,
+  "raw_segment_ids_rss_and_internal_spans_match": true,
+  "rss_raw_units": [
+    "macOS bytes"
+  ],
+  "cli_wall_note": "Python perf_counter durations are runner records; rounded external timer text is not substituted.",
+  "retained_proofs_rehashed": 0,
+  "proofs_deleted_after_recorded_verification": 12,
+  "deleted_proof_evidence_limit": "Deleted proof bytes/hashes cannot be independently recomputed; paired runner receipts and successful raw verification logs are checked.",
+  "base_plus_extension_summary_recomputed": true,
+  "unmeasured_proof_batches": [
+    32
+  ],
+  "corpus_unique_entries": 8,
+  "corpus_cycles_by_batch": {
+    "128": 16.0
+  },
+  "audit_helper_sha256": "ee725144f726a2d6ccaa2cf31ac966067d8a30dbcbdd126ca9e1b4fb3d59bf22"
+}

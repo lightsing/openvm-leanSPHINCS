@@ -1,0 +1,31 @@
+
+thread 'main' (1) panicked at guest/src/main.rs:11:58:
+canonical comparison witness: Trailing
+canonical comparison witness: Trailing[1;32mINFO    [0m execute_e1 [ 1.47ms | 100.00% ]
+[1;32mINFO    [0m ｉ [info]: instructions_executed=299659
+Error: VM error: execution error: program exit code 1
+
+Caused by:
+   0: execution error: program exit code 1
+   1: program exit code 1
+
+Location:
+    crates/cli/src/commands/run.rs:308:30
+        0.48 real         0.44 user         0.03 sys
+           322093056  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               27854  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+                 153  involuntary context switches
+          7901849226  instructions retired
+          1796863606  cycles elapsed
+           313541352  peak memory footprint

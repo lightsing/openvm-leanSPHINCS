@@ -1,0 +1,21 @@
+$ cargo openvm verify app --app-vk /Users/hhq/workspace/openvm-leanSPHINCS/leanvm-bench/target/openvm-build/openvm/app.vk --proof /Users/hhq/workspace/openvm-leanSPHINCS/leanvm-bench/results/outer128/direct.app.proof
+Verifying application proof at /Users/hhq/workspace/openvm-leanSPHINCS/leanvm-bench/results/outer128/direct.app.proof
+Proof verified successfully!
+       79.48 real        32.24 user        47.18 sys
+           812515328  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               52712  page reclaims
+                 547  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+                1967  involuntary context switches
+       1016797815970  instructions retired
+        294981306415  cycles elapsed
+           805258272  peak memory footprint

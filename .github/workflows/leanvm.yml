@@ -1,0 +1,38 @@
+name: leanVM host correctness
+on:
+  push:
+    paths:
+      - 'leanvm-bench/**'
+      - 'crates/auth-core/**'
+      - 'vendor/lean-sphincs/**'
+      - '.github/workflows/leanvm.yml'
+  pull_request:
+    paths:
+      - 'leanvm-bench/**'
+      - 'crates/auth-core/**'
+      - 'vendor/lean-sphincs/**'
+      - '.github/workflows/leanvm.yml'
+  workflow_dispatch:
+jobs:
+  host:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      RUSTFLAGS: '-C target-cpu=native'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Install pinned host toolchain
+        run: rustup toolchain install nightly-2026-12-07 --profile minimal --component rustfmt
+      - name: Check new workspace formatting
+        run: cargo +nightly-2026-12-07 fmt --manifest-path leanvm-bench/Cargo.toml -- --check
+      - name: Host verifier and binding tests
+        run: cargo +nightly-2026-12-07 test --release --locked --manifest-path leanvm-bench/Cargo.toml -p leanvm-portable-verifier -p leanvm-cost-host
+      - name: Python evidence parser tests
+        run: python3 -m unittest discover -s leanvm-bench/scripts/tests -v
+      - name: Reproduce trusted program export
+        run: |
+          cargo +nightly-2026-12-07 build --release --locked --manifest-path leanvm-bench/Cargo.toml -p leanvm-cost-host --bin leanvm-cost-host
+          leanvm-bench/target/release/leanvm-cost-host prepare leanvm-bench/target/ci-unified.prepared
+          cmp leanvm-bench/program/unified.prepared leanvm-bench/target/ci-unified.prepared

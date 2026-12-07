@@ -1,0 +1,11 @@
+error: failed to load manifest for workspace member `/Users/hhq/workspace/openvm-leanSPHINCS/leanvm-bench/host`
+referenced by workspace at `/Users/hhq/workspace/openvm-leanSPHINCS/leanvm-bench/Cargo.toml`
+
+Caused by:
+  failed to load manifest for dependency `lean-sphincs`
+
+Caused by:
+  failed to read `/Users/hhq/workspace/vendor/lean-sphincs/Cargo.toml`
+
+Caused by:
+  No such file or directory (os error 2)

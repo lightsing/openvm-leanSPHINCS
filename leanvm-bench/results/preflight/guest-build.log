@@ -1,0 +1,159 @@
+[openvm] Building the package...
+cargo:rerun-if-env-changed=OPENVM_SKIP_BUILD
+Using rustc: /Users/hhq/.rustup/toolchains/nightly-2026-03-17-aarch64-apple-darwin/bin/rustc
+Building guest package: cargo +nightly-2026-03-17 build --target riscv32im-risc0-zkvm-elf -Z build-std=alloc,core,proc_macro,panic_abort,std -Z build-std-features=compiler-builtins-mem
+cargo command: cargo +nightly-2026-03-17 build --target riscv32im-risc0-zkvm-elf -Z build-std=alloc,core,proc_macro,panic_abort,std -Z build-std-features=compiler-builtins-mem --target-dir leanvm-bench/target/openvm-build --profile release --color=always --manifest-path /Users/hhq/workspace/openvm-leanSPHINCS/leanvm-bench/guest/Cargo.toml --bin leanvm-comparison-guest --locked
+openvm build: Starting build for riscv32im-risc0-zkvm-elf
+openvm build: [1m[92m   Compiling[0m compiler_builtins v0.1.160 (/Users/hhq/.rustup/toolchains/nightly-2026-03-17-aarch64-apple-darwin/lib/rustlib/src/rust/library/compiler-builtins/compiler-builtins)
+openvm build: [1m[92m   Compiling[0m core v0.0.0 (/Users/hhq/.rustup/toolchains/nightly-2026-03-17-aarch64-apple-darwin/lib/rustlib/src/rust/library/core)
+openvm build: [1m[92m   Compiling[0m libc v0.2.178
+openvm build: [1m[92m   Compiling[0m std v0.0.0 (/Users/hhq/.rustup/toolchains/nightly-2026-03-17-aarch64-apple-darwin/lib/rustlib/src/rust/library/std)
+openvm build: [1m[92m   Compiling[0m proc-macro2 v1.0.107
+openvm build: [1m[92m   Compiling[0m quote v1.0.47
+openvm build: [1m[92m   Compiling[0m unicode-ident v1.0.27
+openvm build: [1m[92m   Compiling[0m version_check v0.9.5
+openvm build: [1m[92m   Compiling[0m libc v0.2.191
+openvm build: [1m[92m   Compiling[0m ruint v1.21.1
+openvm build: [1m[92m   Compiling[0m unicode-segmentation v1.13.3
+openvm build: [1m[92m   Compiling[0m unicode-xid v0.2.6
+openvm build: [1m[92m   Compiling[0m ruint-macro v1.2.1
+openvm build: [1m[92m   Compiling[0m zerocopy v0.8.66
+openvm build: [1m[92m   Compiling[0m paste v1.0.15
+openvm build: [1m[92m   Compiling[0m generic-array v0.14.7
+openvm build: [1m[92m   Compiling[0m convert_case v0.10.0
+openvm build: [1m[92m   Compiling[0m cfg-if v1.0.5
+openvm build: [1m[92m   Compiling[0m autocfg v1.5.1
+openvm build: [1m[92m   Compiling[0m rustversion v1.0.23
+openvm build: [1m[92m   Compiling[0m serde_core v1.0.229
+openvm build: [1m[92m   Compiling[0m heck v0.5.0
+openvm build: [1m[92m   Compiling[0m radium v0.7.0
+openvm build: [1m[92m   Compiling[0m num-traits v0.2.19
+openvm build: [1m[92m   Compiling[0m thiserror v2.0.21
+openvm build: [1m[92m   Compiling[0m libm v0.2.16
+openvm build: [1m[92m   Compiling[0m syn v2.0.119
+openvm build: [1m[92m   Compiling[0m syn v3.0.10
+openvm build: [1m[92m   Compiling[0m serde v1.0.229
+openvm build: [1m[92m   Compiling[0m tap v1.0.1
+openvm build: [1m[92m   Compiling[0m equivalent v1.0.3
+openvm build: [1m[92m   Compiling[0m foldhash v0.1.5
+openvm build: [1m[92m   Compiling[0m allocator-api2 v0.2.22
+openvm build: [1m[92m   Compiling[0m wyz v0.5.1
+openvm build: [1m[92m   Compiling[0m getrandom v0.2.17
+openvm build: [1m[92m   Compiling[0m funty v2.0.0
+openvm build: [1m[92m   Compiling[0m strsim v0.11.1
+openvm build: [1m[92m   Compiling[0m rand_core v0.6.4
+openvm build: [1m[92m   Compiling[0m hashbrown v0.15.5
+openvm build: [1m[92m   Compiling[0m getrandom v0.3.4
+openvm build: [1m[92m   Compiling[0m either v1.19.0
+openvm build: [1m[92m   Compiling[0m ident_case v1.0.1
+openvm build: [1m[92m   Compiling[0m num-integer v0.1.47
+openvm build: [1m[92m   Compiling[0m bitvec v1.1.1
+openvm build: [1m[92m   Compiling[0m lru v0.12.5
+openvm build: [1m[92m   Compiling[0m thiserror-impl v2.0.21
+openvm build: [1m[92m   Compiling[0m serde_derive v1.0.229
+openvm build: [1m[92m   Compiling[0m auto_impl v1.4.0
+openvm build: [1m[92m   Compiling[0m ppv-lite86 v0.2.21
+openvm build: [1m[92m   Compiling[0m openvm-macros-common v1.7.0 (https://github.com/openvm-org/openvm.git?tag=v1.7.0#425913bd)
+openvm build: [1m[92m   Compiling[0m darling_core v0.23.0
+openvm build: [1m[92m   Compiling[0m rand_chacha v0.3.1
+openvm build: [1m[92m   Compiling[0m rand v0.8.8
+openvm build: [1m[92m   Compiling[0m alloy-rlp-derive v0.3.17
+openvm build: [1m[92m   Compiling[0m derive_more-impl v2.1.1
+openvm build: [1m[92m   Compiling[0m openvm-custom-insn v0.1.0 (https://github.com/openvm-org/openvm.git?tag=v1.7.0#425913bd)
+openvm build: [1m[92m   Compiling[0m strum_macros v0.26.4
+openvm build: [1m[92m   Compiling[0m openvm-algebra-complex-macros v1.7.0 (https://github.com/openvm-org/openvm.git?tag=v1.7.0#425913bd)
+openvm build: [1m[92m   Compiling[0m openvm-ecc-sw-macros v1.7.0 (https://github.com/openvm-org/openvm.git?tag=v1.7.0#425913bd)
+openvm build: [1m[92m   Compiling[0m num-bigint v0.4.8
+openvm build: [1m[92m   Compiling[0m darling_macro v0.23.0
+openvm build: [1m[92m   Compiling[0m num-modular v0.5.1
+openvm build: [1m[92m   Compiling[0m darling v0.23.0
+openvm build: [1m[92m   Compiling[0m num-prime v0.4.4
+openvm build: [1m[92m   Compiling[0m alloy-tx-macros v1.8.3
+openvm build: [1m[92m   Compiling[0m openvm-algebra-moduli-macros v1.7.0 (https://github.com/openvm-org/openvm.git?tag=v1.7.0#425913bd)
+openvm build: [1m[92m   Compiling[0m rustc-std-workspace-core v1.99.0 (/Users/hhq/.rustup/toolchains/nightly-2026-03-17-aarch64-apple-darwin/lib/rustlib/src/rust/library/rustc-std-workspace-core)
+openvm build: [1m[92m   Compiling[0m alloc v0.0.0 (/Users/hhq/.rustup/toolchains/nightly-2026-03-17-aarch64-apple-darwin/lib/rustlib/src/rust/library/alloc)
+openvm build: [1m[92m   Compiling[0m cfg-if v1.0.4
+openvm build: [1m[92m   Compiling[0m rustc-demangle v0.1.27
+openvm build: [1m[92m   Compiling[0m rustc-literal-escaper v0.0.7
+openvm build: [1m[92m   Compiling[0m unwind v0.0.0 (/Users/hhq/.rustup/toolchains/nightly-2026-03-17-aarch64-apple-darwin/lib/rustlib/src/rust/library/unwind)
+openvm build: [1m[92m   Compiling[0m rustc-std-workspace-alloc v1.99.0 (/Users/hhq/.rustup/toolchains/nightly-2026-03-17-aarch64-apple-darwin/lib/rustlib/src/rust/library/rustc-std-workspace-alloc)
+openvm build: [1m[92m   Compiling[0m panic_abort v0.0.0 (/Users/hhq/.rustup/toolchains/nightly-2026-03-17-aarch64-apple-darwin/lib/rustlib/src/rust/library/panic_abort)
+openvm build: [1m[92m   Compiling[0m panic_unwind v0.0.0 (/Users/hhq/.rustup/toolchains/nightly-2026-03-17-aarch64-apple-darwin/lib/rustlib/src/rust/library/panic_unwind)
+openvm build: [1m[92m   Compiling[0m std_detect v0.1.5 (/Users/hhq/.rustup/toolchains/nightly-2026-03-17-aarch64-apple-darwin/lib/rustlib/src/rust/library/std_detect)
+openvm build: [1m[92m   Compiling[0m hashbrown v0.16.1
+openvm build: [1m[92m   Compiling[0m proc_macro v0.0.0 (/Users/hhq/.rustup/toolchains/nightly-2026-03-17-aarch64-apple-darwin/lib/rustlib/src/rust/library/proc_macro)
+openvm build: [1m[92m   Compiling[0m typenum v1.20.1
+openvm build: [1m[92m   Compiling[0m zeroize v1.9.2
+openvm build: [1m[92m   Compiling[0m subtle v2.6.1
+openvm build: [1m[92m   Compiling[0m const-oid v0.9.6
+openvm build: [1m[92m   Compiling[0m base16ct v0.2.0
+openvm build: [1m[92m   Compiling[0m bytes v1.12.2
+openvm build: [1m[92m   Compiling[0m arrayvec v0.7.9
+openvm build: [1m[92m   Compiling[0m foldhash v0.2.0
+openvm build: [1m[92m   Compiling[0m itoa v1.0.19
+openvm build: [1m[92m   Compiling[0m keccak v0.2.2
+openvm build: [1m[92m   Compiling[0m hashbrown v0.17.2
+openvm build: [1m[92m   Compiling[0m der v0.7.10
+openvm build: [1m[92m   Compiling[0m const-hex v1.20.0
+openvm build: [1m[92m   Compiling[0m derive_more v2.1.1
+openvm build: [1m[92m   Compiling[0m once_cell v1.21.4
+openvm build: [1m[92m   Compiling[0m openvm-rv32im-guest v1.7.0 (https://github.com/openvm-org/openvm.git?tag=v1.7.0#425913bd)
+openvm build: [1m[92m   Compiling[0m ff v0.13.1
+openvm build: [1m[92m   Compiling[0m group v0.13.0
+openvm build: [1m[92m   Compiling[0m crc-catalog v2.5.0
+openvm build: [1m[92m   Compiling[0m crc v3.4.0
+openvm build: [1m[92m   Compiling[0m alloy-rlp v0.3.17
+openvm build: [1m[92m   Compiling[0m tracing-core v0.1.36
+openvm build: [1m[92m   Compiling[0m hybrid-array v0.4.15
+openvm build: [1m[92m   Compiling[0m bytemuck v1.25.2
+openvm build: [1m[92m   Compiling[0m pin-project-lite v0.2.19
+openvm build: [1m[92m   Compiling[0m smallvec v1.16.6
+openvm build: [1m[92m   Compiling[0m hex-literal v0.4.1
+openvm build: [1m[92m   Compiling[0m tracing v0.1.44
+openvm build: [1m[92m   Compiling[0m spki v0.7.3
+openvm build: [1m[92m   Compiling[0m openvm-platform v1.7.0 (https://github.com/openvm-org/openvm.git?tag=v1.7.0#425913bd)
+openvm build: [1m[92m   Compiling[0m block-buffer v0.12.1
+openvm build: [1m[92m   Compiling[0m crypto-common v0.2.2
+openvm build: [1m[92m   Compiling[0m block-buffer v0.10.4
+openvm build: [1m[92m   Compiling[0m crypto-common v0.1.7
+openvm build: [1m[92m   Compiling[0m sec1 v0.7.3
+openvm build: [1m[92m   Compiling[0m crypto-bigint v0.5.5
+openvm build: [1m[92m   Compiling[0m digest v0.10.7
+openvm build: [1m[92m   Compiling[0m openvm-keccak256-guest v1.7.0 (https://github.com/openvm-org/openvm.git?tag=v1.7.0#425913bd)
+openvm build: [1m[92m   Compiling[0m hmac v0.12.1
+openvm build: [1m[92m   Compiling[0m signature v2.2.0
+openvm build: [1m[92m   Compiling[0m sha2 v0.10.9
+openvm build: [1m[92m   Compiling[0m rfc6979 v0.4.0
+openvm build: [1m[92m   Compiling[0m digest v0.11.3
+openvm build: [1m[92m   Compiling[0m sha3 v0.11.0
+openvm build: [1m[92m   Compiling[0m nybbles v0.4.9
+openvm build: [1m[92m   Compiling[0m elliptic-curve v0.13.8
+openvm build: [1m[92m   Compiling[0m ecdsa v0.16.9
+openvm build: [1m[92m   Compiling[0m k256 v0.13.4
+openvm build: [1m[92m   Compiling[0m serde-big-array v0.5.1
+openvm build: [1m[92m   Compiling[0m openvm v1.7.0 (https://github.com/openvm-org/openvm.git?tag=v1.7.0#425913bd)
+openvm build: [1m[92m   Compiling[0m alloy-primitives v1.7.3 (https://github.com/alloy-rs/core?rev=70a63bd609da78dcf03e593ae772fec883ce7768#70a63bd6)
+openvm build: [1m[92m   Compiling[0m openvm-algebra-guest v1.7.0 (https://github.com/openvm-org/openvm.git?tag=v1.7.0#425913bd)
+openvm build: [1m[92m   Compiling[0m alloy-eip7702 v0.6.4
+openvm build: [1m[92m   Compiling[0m alloy-eip7928 v0.3.7
+openvm build: [1m[92m   Compiling[0m alloy-eip2930 v0.2.4
+openvm build: [1m[92m   Compiling[0m alloy-eip2124 v0.2.0
+openvm build: [1m[92m   Compiling[0m alloy-trie v0.9.9
+openvm build: [1m[92m   Compiling[0m lean-sphincs v0.1.0 (/Users/hhq/workspace/openvm-leanSPHINCS/vendor/lean-sphincs)
+openvm build: [1m[92m   Compiling[0m leanvm-portable-verifier v0.1.0 (/Users/hhq/workspace/openvm-leanSPHINCS/leanvm-bench/vendor/verifier)
+openvm build: [1m[92m   Compiling[0m openvm-ecc-guest v1.7.0 (https://github.com/openvm-org/openvm.git?tag=v1.7.0#425913bd)
+openvm build: [1m[92m   Compiling[0m alloy-eips v1.8.3
+openvm build: [1m[91merror[0m[1m: this arithmetic operation will overflow[0m
+openvm build:   [1m[94m--> [0mvendor/verifier/src/prepared.rs:50:44
+openvm build:    [1m[94m|[0m
+openvm build: [1m[94m50[0m [1m[94m|[0m         if !len.is_power_of_two() || len > 1 << (crate::MAX_LOG_BYTECODE + crate::layout::BUS_BITS)
+openvm build:    [1m[94m|[0m                                            [1m[91m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m [1m[91mattempt to shift left by `34_usize`, which would overflow[0m
+openvm build:    [1m[94m|[0m
+openvm build:    [1m[94m= [0m[1mnote[0m: `#[deny(arithmetic_overflow)]` on by default
+openvm build: 
+openvm build: [1m[91merror[0m: could not compile `leanvm-portable-verifier` (lib) due to 1 previous error
+openvm build: [1m[33mwarning[0m: build failed, waiting for other jobs to finish...
+Error: Failed to build guest: code = 101
+
+Location:
+    crates/cli/src/commands/build.rs:368:24

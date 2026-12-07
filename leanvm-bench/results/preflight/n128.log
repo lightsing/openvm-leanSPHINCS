@@ -1,0 +1,40 @@
+cold setup 0.538581s; stacked bytecode 8388608 words
+{
+  "aggregate_s": 0.555700917,
+  "bytecode_export_s": 0.190730833,
+  "cold_setup_s": 0.538581,
+  "corpus_sha256": "ca5915291b6c4d386e0b8717490a087593399ad10d02bc0e2c0aa8e5d3bf9a9b",
+  "fiat_shamir_iv": "bc9850ae0acf80652a049b2ca3bad5ad3ffb7960e4c6756b9ad506f6b95cd246",
+  "log_inv_rate": 1,
+  "n": 128,
+  "native_verified": true,
+  "native_verify_s": 0.007195208,
+  "phase": "preflight-single-not-steady-benchmark",
+  "proof_bytes": 289600,
+  "proof_sha256": "21b361f9c2fe5b3e50a5cd15b538eb560a531899bcae1c4aa71260debf3cb9e5",
+  "serialize_s": 6.542e-6,
+  "stacked_bytecode_encoding": "u64 little-endian, exact hypercube order",
+  "stacked_bytecode_sha256": "dbf16e748415f03ef7d8dcb838e231aa645e561d55912414f8b2c6b30080b754",
+  "stacked_bytecode_words": 8388608,
+  "threads": 6,
+  "unique_claims": 128,
+  "upstream_rev": "b813e6792f81be77b6b6bef8baae539a0426fe48"
+}
+        1.36 real         3.61 user         0.29 sys
+          2058289152  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              132702  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                  60  voluntary context switches
+                3058  involuntary context switches
+         62045820981  instructions retired
+         13888902455  cycles elapsed
+          2022754152  peak memory footprint

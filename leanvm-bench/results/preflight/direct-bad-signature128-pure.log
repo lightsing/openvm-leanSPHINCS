@@ -1,0 +1,21 @@
+[1;32mINFO    [0m execute_e1 [ 53.0ms | 100.00% ]
+[1;32mINFO    [0m ｉ [info]: instructions_executed=14084403
+Execution output: [181, 163, 35, 36, 72, 123, 51, 159, 110, 77, 247, 2, 193, 142, 177, 12, 11, 78, 175, 233, 191, 240, 4, 175, 231, 95, 212, 197, 115, 254, 86, 159]
+        0.54 real         0.50 user         0.03 sys
+           325910528  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               28220  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+                 159  involuntary context switches
+          8929605859  instructions retired
+          2022012879  cycles elapsed
+           317113088  peak memory footprint

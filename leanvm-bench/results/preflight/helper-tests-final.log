@@ -1,0 +1,9 @@
+test_empty_log_has_no_invented_values (test_helpers.EvidenceTests.test_empty_log_has_no_invented_values) ... ok
+test_microsecond_execution_span (test_helpers.EvidenceTests.test_microsecond_execution_span) ... ok
+test_process_counters_are_not_guest_instructions (test_helpers.EvidenceTests.test_process_counters_are_not_guest_instructions) ... ok
+test_spans_separate_proving_and_verifying (test_helpers.EvidenceTests.test_spans_separate_proving_and_verifying) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.003s
+
+OK

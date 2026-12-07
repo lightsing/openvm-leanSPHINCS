@@ -1,0 +1,164 @@
+{
+  "records": [
+    {
+      "mode": "direct",
+      "phase": "prove",
+      "command": [
+        "cargo",
+        "openvm",
+        "prove",
+        "app",
+        "--exe",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/leanvm-bench/target/openvm-build/openvm/release/leanvm-comparison-guest.vmexe",
+        "--config",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/leanvm-bench/openvm.toml",
+        "--target-dir",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/leanvm-bench/target/openvm-build",
+        "--input",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/leanvm-bench/results/repeated/n128/direct.json",
+        "--app-pk",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/leanvm-bench/target/openvm-build/openvm/app.pk",
+        "--proof",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/leanvm-bench/results/outer128/direct.app.proof",
+        "--segment-max-cells",
+        "120000000",
+        "--segment-max-height-bits",
+        "22"
+      ],
+      "returncode": 0,
+      "cli_wall_s": 591.8773504580604,
+      "log": "direct-prove.log",
+      "log_sha256": "a6e10c7fbee48a03941992d00e775ebf481b84c3b7d9f71ebcdfa42caed67854",
+      "internal_spans": [
+        {
+          "span": "app_prove",
+          "seconds": 331.0
+        },
+        {
+          "span": "execute_metered",
+          "seconds": 0.0787
+        }
+      ],
+      "peak_rss_bytes": 3919806464,
+      "process_instructions_retired": 27782649537386,
+      "process_cycles_elapsed": 7340794225526,
+      "process_wall_s": 591.87,
+      "process_user_s": 1771.28,
+      "process_sys_s": 307.14,
+      "segments": 100,
+      "internal_app_prove_s": 331.0,
+      "proof_bytes": 667090632,
+      "proof_sha256": "262ac42236d9b5240b74be8da3fda4e9a07056f580e6f4e44079a8b2a18827f6",
+      "verified": true,
+      "discarded_after_successful_verification": true
+    },
+    {
+      "mode": "direct",
+      "phase": "verify",
+      "command": [
+        "cargo",
+        "openvm",
+        "verify",
+        "app",
+        "--app-vk",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/leanvm-bench/target/openvm-build/openvm/app.vk",
+        "--proof",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/leanvm-bench/results/outer128/direct.app.proof"
+      ],
+      "returncode": 0,
+      "cli_wall_s": 79.4892045839224,
+      "log": "direct-verify.log",
+      "log_sha256": "9a6134f2a99b640ca5a93ba512e38774c62de3f6333f32d6aad171178b9a7658",
+      "internal_spans": [],
+      "peak_rss_bytes": 812515328,
+      "process_instructions_retired": 1016797815970,
+      "process_cycles_elapsed": 294981306415,
+      "process_wall_s": 79.48,
+      "process_user_s": 32.24,
+      "process_sys_s": 47.18,
+      "proof_bytes": 667090632,
+      "proof_sha256": "262ac42236d9b5240b74be8da3fda4e9a07056f580e6f4e44079a8b2a18827f6",
+      "verified": true
+    },
+    {
+      "mode": "aggregate",
+      "phase": "prove",
+      "command": [
+        "cargo",
+        "openvm",
+        "prove",
+        "app",
+        "--exe",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/leanvm-bench/target/openvm-build/openvm/release/leanvm-comparison-guest.vmexe",
+        "--config",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/leanvm-bench/openvm.toml",
+        "--target-dir",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/leanvm-bench/target/openvm-build",
+        "--input",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/leanvm-bench/results/repeated/n128/aggregate-1.json",
+        "--app-pk",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/leanvm-bench/target/openvm-build/openvm/app.pk",
+        "--proof",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/leanvm-bench/results/outer128/aggregate.app.proof",
+        "--segment-max-cells",
+        "120000000",
+        "--segment-max-height-bits",
+        "22"
+      ],
+      "returncode": 0,
+      "cli_wall_s": 6254.047259125044,
+      "log": "aggregate-prove.log",
+      "log_sha256": "fe3116d778c7b1aba018729aeef9b7be7933547b81af5bf0fb20842e0d6cb161",
+      "internal_spans": [
+        {
+          "span": "app_prove",
+          "seconds": 4581.0
+        },
+        {
+          "span": "execute_metered",
+          "seconds": 2.77
+        }
+      ],
+      "peak_rss_bytes": 4504469504,
+      "process_instructions_retired": 356985033718607,
+      "process_cycles_elapsed": 93808248106297,
+      "process_wall_s": 6254.05,
+      "process_user_s": 24188.61,
+      "process_sys_s": 2347.08,
+      "segments": 1283,
+      "internal_app_prove_s": 4581.0,
+      "proof_bytes": 4247351471,
+      "proof_sha256": "a75e7e7ef350738bd1870a99f32be8b0a8425ba9fefe0780258499919cae5874",
+      "verified": true,
+      "discarded_after_successful_verification": true
+    },
+    {
+      "mode": "aggregate",
+      "phase": "verify",
+      "command": [
+        "cargo",
+        "openvm",
+        "verify",
+        "app",
+        "--app-vk",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/leanvm-bench/target/openvm-build/openvm/app.vk",
+        "--proof",
+        "/Users/hhq/workspace/openvm-leanSPHINCS/leanvm-bench/results/outer128/aggregate.app.proof"
+      ],
+      "returncode": 0,
+      "cli_wall_s": 492.3290435830131,
+      "log": "aggregate-verify.log",
+      "log_sha256": "7e7a20bddfad73d2b14ca0bffe6ab1b78f59e6d9bd0f58aaac5b9b65a9bc7300",
+      "internal_spans": [],
+      "peak_rss_bytes": 5138087936,
+      "process_instructions_retired": 6380580474861,
+      "process_cycles_elapsed": 1849037267113,
+      "process_wall_s": 492.32,
+      "process_user_s": 194.8,
+      "process_sys_s": 297.25,
+      "proof_bytes": 4247351471,
+      "proof_sha256": "a75e7e7ef350738bd1870a99f32be8b0a8425ba9fefe0780258499919cae5874",
+      "verified": true
+    }
+  ]
+}

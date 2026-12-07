@@ -1,0 +1,17 @@
+direct pure: checked
+aggregate pure: checked
+proof-bitflip pure: checked
+proof-truncated pure: checked
+proof-trailing pure: checked
+wrong-deferred pure: checked
+wrong-deferred-value pure: checked
+wrong-pk pure: checked
+wrong-message pure: checked
+reordered pure: checked
+deleted-claim pure: checked
+duplicate pure: checked
+direct-bad-signature pure: checked
+envelope-trailing pure: checked
+envelope-truncated pure: checked
+direct meter: checked
+aggregate meter: checked

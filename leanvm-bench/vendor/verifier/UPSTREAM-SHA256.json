@@ -1,0 +1,18 @@
+{
+  "crates/verifier/Cargo.toml": "5f774a45d51ccba3d3279ebe5f188081b04f07c54b443087b1b85705de5de9c8",
+  "crates/verifier/src/bus.rs": "564854cd516b43ed1fbe8a2c8a5defaac00a207193cf5df4d4f76380ff846fd4",
+  "crates/verifier/src/bytecode.rs": "444e50a1979a24f2781f6fafc173a8a9132daf37d8965b48f11b3d3914d11a71",
+  "crates/verifier/src/da.rs": "b994410030229e05ffa540a011815171a561ee8e6cbd518693f6aa99bb7a3c40",
+  "crates/verifier/src/field.rs": "04599d3e4c5cf005029c6b3f3e7ce206a55e969771989b9279bd7dac2da10710",
+  "crates/verifier/src/hash.rs": "c277f6a003acd68235efae8425009051970c10a2ff71badfbd9cdae8d2848486",
+  "crates/verifier/src/keccak.rs": "22938f412939a1f0307a8a48af87d5a316a6cb857d3f5b662fe8bc11ff0419b0",
+  "crates/verifier/src/layout.rs": "866031ec03a24900e563784b2f408d89575cf0cdbf7328807d36a633f0d7faaf",
+  "crates/verifier/src/lib.rs": "3ce0841acf92388efe5d2703142ef792cb8f731a919fa681d47f68562d42736f",
+  "crates/verifier/src/merkle.rs": "4e18bf29586155d267eb47c821298a28c981bbab963eab41749b5876796e1a77",
+  "crates/verifier/src/multilinear.rs": "bc1d32ff57b5d90a64b12813012e7145cd942a63f932a3c715b798d5ac22a054",
+  "crates/verifier/src/ring_switch.rs": "a70e49084122a8f3fb410c76a062c937f5d2853343d122ede6eae276df3d6a93",
+  "crates/verifier/src/transcript.rs": "3fc7e4eaa88e22e6de64924f0a37d66699d06fcc4822a18103a793b9e3c77fe6",
+  "crates/verifier/src/whir.rs": "accd0511a819fb32db55d2bbe837a2574b60d1305fa8fec12488a03c7378305c",
+  "LICENSE-MIT": "a6c93f24f002f1f83604f5b728f6f7ef58dcfd9ab4d7201971b0dc8ceb36e09f",
+  "LICENSE-APACHE": "ef978bc43daeb1015261f2a57aaad1b76e564836209beca219f2f8d485950f37"
+}

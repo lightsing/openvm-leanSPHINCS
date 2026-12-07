@@ -1,0 +1,7 @@
+/target/
+/results/**/*.app.proof
+/results/preflight/**/*.proof
+/results/**/*.vmexe
+/results/**/app.pk
+/results/**/app.vk
+/results/**/stacked-bytecode.u64le

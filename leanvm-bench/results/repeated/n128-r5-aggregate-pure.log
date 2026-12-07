@@ -1,0 +1,22 @@
+$ cargo openvm run --exe /Users/hhq/workspace/openvm-leanSPHINCS/leanvm-bench/target/openvm-build/openvm/release/leanvm-comparison-guest.vmexe --config /Users/hhq/workspace/openvm-leanSPHINCS/leanvm-bench/openvm.toml --target-dir /Users/hhq/workspace/openvm-leanSPHINCS/leanvm-bench/target/openvm-build --input /Users/hhq/workspace/openvm-leanSPHINCS/leanvm-bench/results/repeated/n128/aggregate-5.json --mode pure
+[1;32mINFO    [0m execute_e1 [ 1.59s | 100.00% ]
+[1;32mINFO    [0m ｉ [info]: instructions_executed=584602903
+Execution output: [30, 47, 219, 233, 179, 208, 8, 106, 96, 249, 169, 49, 87, 174, 120, 114, 5, 119, 191, 193, 39, 205, 246, 92, 61, 84, 59, 188, 218, 235, 53, 38]
+        2.07 real         2.02 user         0.04 sys
+           330907648  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               28534  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+                 167  involuntary context switches
+         37595547175  instructions retired
+          7696826030  cycles elapsed
+           322093800  peak memory footprint

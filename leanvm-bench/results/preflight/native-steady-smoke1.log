@@ -1,0 +1,24 @@
+batch 1 index 0 warmup=true aggregate=0.040981750s verify=0.006773833s proof=236224 bytes
+batch 1 index 1 warmup=false aggregate=0.039093291s verify=0.006807583s proof=236224 bytes
+batch 1 index 2 warmup=false aggregate=0.039249959s verify=0.006793834s proof=236224 bytes
+batch 1 index 3 warmup=false aggregate=0.039401792s verify=0.006752083s proof=236224 bytes
+batch 1 index 4 warmup=false aggregate=0.038078208s verify=0.006296125s proof=236224 bytes
+batch 1 index 5 warmup=false aggregate=0.038932708s verify=0.006652292s proof=236224 bytes
+        1.39 real         1.69 user         0.05 sys
+           338837504  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               22662  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+                2972  involuntary context switches
+         26081704072  instructions retired
+          6301776791  cycles elapsed
+           297288352  peak memory footprint

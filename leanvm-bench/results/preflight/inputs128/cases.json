@@ -1,0 +1,107 @@
+[
+  {
+    "accepted": 128,
+    "expected_commitment": "1e2fdbe9b3d0086a60f9a93157ae78720577bfc127cdf65c3d543bbcdaeb3526",
+    "expected_failure": false,
+    "name": "direct",
+    "witness_bytes": 998928
+  },
+  {
+    "accepted": 128,
+    "expected_commitment": "1e2fdbe9b3d0086a60f9a93157ae78720577bfc127cdf65c3d543bbcdaeb3526",
+    "expected_failure": false,
+    "name": "aggregate",
+    "witness_bytes": 297808
+  },
+  {
+    "accepted": 0,
+    "expected_commitment": "7a446312e4dbea82426f655d7f5cff953e045062058252464100a2a833cd6f2f",
+    "expected_failure": false,
+    "name": "proof-bitflip",
+    "witness_bytes": 297808
+  },
+  {
+    "accepted": 0,
+    "expected_commitment": "7a446312e4dbea82426f655d7f5cff953e045062058252464100a2a833cd6f2f",
+    "expected_failure": false,
+    "name": "proof-truncated",
+    "witness_bytes": 297807
+  },
+  {
+    "accepted": 0,
+    "expected_commitment": "7a446312e4dbea82426f655d7f5cff953e045062058252464100a2a833cd6f2f",
+    "expected_failure": false,
+    "name": "proof-trailing",
+    "witness_bytes": 297809
+  },
+  {
+    "accepted": 0,
+    "expected_commitment": "7a446312e4dbea82426f655d7f5cff953e045062058252464100a2a833cd6f2f",
+    "expected_failure": false,
+    "name": "wrong-deferred",
+    "witness_bytes": 297808
+  },
+  {
+    "accepted": 0,
+    "expected_commitment": "7a446312e4dbea82426f655d7f5cff953e045062058252464100a2a833cd6f2f",
+    "expected_failure": false,
+    "name": "wrong-deferred-value",
+    "witness_bytes": 297808
+  },
+  {
+    "accepted": 0,
+    "expected_commitment": "9676d6fed74d027cea8502eeb3b3cda59616701ade89113da38014012cdc445f",
+    "expected_failure": false,
+    "name": "wrong-pk",
+    "witness_bytes": 297808
+  },
+  {
+    "accepted": 0,
+    "expected_commitment": "4d897acd44bd16aceaf2ca78b2304a789b3665bd573e46b775854703ca4bdfad",
+    "expected_failure": false,
+    "name": "wrong-message",
+    "witness_bytes": 297808
+  },
+  {
+    "accepted": 128,
+    "expected_commitment": "a924303e6fff6cc8b16fc2420f62158df6e7fda868a6de2faa46399df9b80336",
+    "expected_failure": false,
+    "name": "reordered",
+    "witness_bytes": 297808
+  },
+  {
+    "accepted": 0,
+    "expected_commitment": "0278fc57ab4624174cb3f86e57057d512b334daf1b72e721fb5f4750853d9d59",
+    "expected_failure": false,
+    "name": "deleted-claim",
+    "witness_bytes": 297744
+  },
+  {
+    "accepted": null,
+    "expected_commitment": null,
+    "expected_failure": true,
+    "name": "duplicate",
+    "witness_bytes": 297808
+  },
+  {
+    "accepted": 127,
+    "expected_commitment": "b5a32324487b339f6e4df702c18eb10c0b4eafe9bff004afe75fd4c573fe569f",
+    "expected_failure": false,
+    "name": "direct-bad-signature",
+    "witness_bytes": 998928
+  },
+  {
+    "accepted": null,
+    "expected_commitment": null,
+    "expected_failure": true,
+    "name": "envelope-trailing",
+    "witness_bytes": 297809
+  },
+  {
+    "accepted": null,
+    "expected_commitment": null,
+    "expected_failure": true,
+    "name": "envelope-truncated",
+    "witness_bytes": 297807
+  }
+]

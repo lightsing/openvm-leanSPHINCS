@@ -1,0 +1,72 @@
+   Compiling proc-macro2 v1.0.107
+   Compiling quote v1.0.47
+   Compiling unicode-ident v1.0.27
+   Compiling keccak256 v0.1.0 (https://github.com/leanEthereum/leanVM?rev=b813e6792f81be77b6b6bef8baae539a0426fe48#b813e679)
+   Compiling libc v0.2.191
+   Compiling verifier v0.1.0 (https://github.com/leanEthereum/leanVM?rev=b813e6792f81be77b6b6bef8baae539a0426fe48#b813e679)
+   Compiling once_cell v1.21.4
+   Compiling typenum v1.20.1
+   Compiling pin-project-lite v0.2.19
+   Compiling version_check v0.9.5
+   Compiling stable_parallel v0.1.0 (https://github.com/leanEthereum/leanVM?rev=b813e6792f81be77b6b6bef8baae539a0426fe48#b813e679)
+   Compiling cfg-if v1.0.5
+   Compiling unicode-segmentation v1.13.3
+   Compiling ruint v1.21.1
+   Compiling paste v1.0.15
+   Compiling tracing-core v0.1.36
+   Compiling generic-array v0.14.7
+   Compiling unicode-xid v0.2.6
+   Compiling serde_core v1.0.229
+   Compiling convert_case v0.10.0
+   Compiling lean_xmss v0.1.0 (https://github.com/leanEthereum/leanVM?rev=b813e6792f81be77b6b6bef8baae539a0426fe48#b813e679)
+   Compiling lean_sphincs v0.1.0 (https://github.com/leanEthereum/leanVM?rev=b813e6792f81be77b6b6bef8baae539a0426fe48#b813e679)
+   Compiling ruint-macro v1.2.1
+   Compiling itoa v1.0.19
+   Compiling zmij v1.0.23
+   Compiling claims v0.1.0 (https://github.com/leanEthereum/leanVM?rev=b813e6792f81be77b6b6bef8baae539a0426fe48#b813e679)
+   Compiling fiat_shamir_prover v0.1.0 (https://github.com/leanEthereum/leanVM?rev=b813e6792f81be77b6b6bef8baae539a0426fe48#b813e679)
+   Compiling hybrid-array v0.4.15
+   Compiling isa v0.1.0 (https://github.com/leanEthereum/leanVM?rev=b813e6792f81be77b6b6bef8baae539a0426fe48#b813e679)
+   Compiling stable_primitives v0.1.0 (https://github.com/leanEthereum/leanVM?rev=b813e6792f81be77b6b6bef8baae539a0426fe48#b813e679)
+   Compiling zkdsl_compiler v0.1.0 (https://github.com/leanEthereum/leanVM?rev=b813e6792f81be77b6b6bef8baae539a0426fe48#b813e679)
+   Compiling const-hex v1.20.0
+   Compiling serde_json v1.0.157
+   Compiling syn v2.0.119
+   Compiling experimental_parallel v0.1.0 (https://github.com/leanEthereum/leanVM?rev=b813e6792f81be77b6b6bef8baae539a0426fe48#b813e679)
+   Compiling cpufeatures v0.3.1
+   Compiling crypto-common v0.2.2
+   Compiling block-buffer v0.12.1
+   Compiling keccak v0.2.2
+   Compiling block-buffer v0.10.4
+   Compiling crypto-common v0.1.7
+   Compiling experimental_primitives v0.1.0 (https://github.com/leanEthereum/leanVM?rev=b813e6792f81be77b6b6bef8baae539a0426fe48#b813e679)
+   Compiling syn v3.0.10
+   Compiling bytes v1.12.2
+   Compiling serde v1.0.229
+   Compiling digest v0.10.7
+   Compiling cpufeatures v0.2.17
+   Compiling lean_vrf v0.1.0 (https://github.com/leanEthereum/leanVM?rev=b813e6792f81be77b6b6bef8baae539a0426fe48#b813e679)
+   Compiling digest v0.11.3
+   Compiling memchr v2.8.4
+   Compiling sha2 v0.10.9
+   Compiling hex v0.4.3
+   Compiling sha3 v0.11.0
+   Compiling serde_derive v1.0.229
+   Compiling tracing-attributes v0.1.31
+   Compiling derive_more-impl v2.1.1
+   Compiling tracing v0.1.44
+   Compiling stable_pcs v0.1.0 (https://github.com/leanEthereum/leanVM?rev=b813e6792f81be77b6b6bef8baae539a0426fe48#b813e679)
+   Compiling experimental_pcs v0.1.0 (https://github.com/leanEthereum/leanVM?rev=b813e6792f81be77b6b6bef8baae539a0426fe48#b813e679)
+   Compiling derive_more v2.1.1
+   Compiling stable_keccak_gkr v0.1.0 (https://github.com/leanEthereum/leanVM?rev=b813e6792f81be77b6b6bef8baae539a0426fe48#b813e679)
+   Compiling lean_da v0.1.0 (https://github.com/leanEthereum/leanVM?rev=b813e6792f81be77b6b6bef8baae539a0426fe48#b813e679)
+   Compiling stable_lean_vm_core v0.1.0 (https://github.com/leanEthereum/leanVM?rev=b813e6792f81be77b6b6bef8baae539a0426fe48#b813e679)
+   Compiling alloy-primitives v1.7.3 (https://github.com/alloy-rs/core?rev=70a63bd609da78dcf03e593ae772fec883ce7768#70a63bd6)
+   Compiling experimental_keccak_gkr v0.1.0 (https://github.com/leanEthereum/leanVM?rev=b813e6792f81be77b6b6bef8baae539a0426fe48#b813e679)
+   Compiling experimental_lean_vm_core v0.1.0 (https://github.com/leanEthereum/leanVM?rev=b813e6792f81be77b6b6bef8baae539a0426fe48#b813e679)
+   Compiling lean-sphincs v0.1.0 (/Users/hhq/workspace/openvm-leanSPHINCS/vendor/lean-sphincs)
+   Compiling aggregation v0.1.0 (https://github.com/leanEthereum/leanVM?rev=b813e6792f81be77b6b6bef8baae539a0426fe48#b813e679)
+   Compiling experimental_dispatch v0.1.0 (https://github.com/leanEthereum/leanVM?rev=b813e6792f81be77b6b6bef8baae539a0426fe48#b813e679)
+   Compiling lean_vm v0.1.0 (https://github.com/leanEthereum/leanVM?rev=b813e6792f81be77b6b6bef8baae539a0426fe48#b813e679)
+   Compiling leanvm-cost-host v0.1.0 (/Users/hhq/workspace/openvm-leanSPHINCS/leanvm-bench/host)
+    Finished `release` profile [optimized] target(s) in 16.81s

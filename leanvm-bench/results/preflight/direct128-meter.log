@@ -1,0 +1,24 @@
+[1;32mINFO    [0m coset_lde_batch [ 8.55ms | 100.00% ] dims: 9x262144 | added_bits: 1
+[1;32mINFO    [0m execute_metered_cost [ 71.0ms | 100.00% ]
+[1;32mINFO    [0m ｉ [info]: instructions_executed=14142816
+Execution output: [30, 47, 219, 233, 179, 208, 8, 106, 96, 249, 169, 49, 87, 174, 120, 114, 5, 119, 191, 193, 39, 205, 246, 92, 61, 84, 59, 188, 218, 235, 53, 38]
+Number of instructions executed: 14142816
+Total cost: 7962335229
+        0.80 real         0.94 user         0.10 sys
+           764084224  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               77620  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+                 832  involuntary context switches
+         15846388521  instructions retired
+          3849895240  cycles elapsed
+           753894552  peak memory footprint

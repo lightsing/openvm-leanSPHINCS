@@ -1,0 +1,25 @@
+$ /Users/hhq/workspace/openvm-leanSPHINCS/leanvm-bench/target/host-native/release/leanvm-cost-host steady /Users/hhq/workspace/openvm-leanSPHINCS/leanvm-bench/fixtures/distinct128.json 32 /Users/hhq/workspace/openvm-leanSPHINCS/leanvm-bench/results/repeated/n32
+batch 32 index 0 warmup=true aggregate=0.174906541s verify=0.007264125s proof=259552 bytes
+batch 32 index 1 warmup=false aggregate=0.174554709s verify=0.007377667s proof=259552 bytes
+batch 32 index 2 warmup=false aggregate=0.163625833s verify=0.007362667s proof=259552 bytes
+batch 32 index 3 warmup=false aggregate=0.164739083s verify=0.006980291s proof=259552 bytes
+batch 32 index 4 warmup=false aggregate=0.163134708s verify=0.007204042s proof=259552 bytes
+batch 32 index 5 warmup=false aggregate=0.160180333s verify=0.006989042s proof=259552 bytes
+        1.71 real         5.88 user         0.14 sys
+           714342400  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               45371  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   1  voluntary context switches
+                8981  involuntary context switches
+         93675935834  instructions retired
+         21214870693  cycles elapsed
+           673743784  peak memory footprint

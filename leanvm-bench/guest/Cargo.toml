@@ -1,0 +1,18 @@
+[package]
+name = "leanvm-comparison-guest"
+version = "0.1.0"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+publish = false
+
+[dependencies]
+auth-core = { path = "../../crates/auth-core" }
+alloy-primitives = { workspace = true, features = ["native-keccak"] }
+openvm = { git = "https://github.com/openvm-org/openvm.git", tag = "v1.7.0", default-features = false, features = ["std", "getrandom-unsupported"] }
+openvm-keccak256-guest = { git = "https://github.com/openvm-org/openvm.git", tag = "v1.7.0" }
+openvm-algebra-guest = { git = "https://github.com/openvm-org/openvm.git", tag = "v1.7.0" }
+openvm-ecc-guest = { git = "https://github.com/openvm-org/openvm.git", tag = "v1.7.0" }
+openvm-k256 = { git = "https://github.com/openvm-org/openvm.git", tag = "v1.7.0", package = "k256", features = ["std"] }
+
+
+leanvm-leaf-adapter = { path = "../adapter" }

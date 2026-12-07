@@ -1,0 +1,51 @@
+{
+  "elf_sha256": "7f406646330d3b7f67bd2558209e92ec01846ad2d574607700e9839f2aefa333",
+  "static_keccak_opcode_sites": [
+    {
+      "section": ".text",
+      "address": "0x2049ec",
+      "word": "0x99440b"
+    },
+    {
+      "section": ".text",
+      "address": "0x204a18",
+      "word": "0x99458b"
+    },
+    {
+      "section": ".text",
+      "address": "0x204a28",
+      "word": "0x95c40b"
+    },
+    {
+      "section": ".text",
+      "address": "0x204a54",
+      "word": "0x95c68b"
+    },
+    {
+      "section": ".text",
+      "address": "0x24c0d8",
+      "word": "0xa6458b"
+    }
+  ],
+  "keccak_symbols": [
+    "keccak.4d96bf813722598-cgu.0",
+    "_RINvNtCs5Kd4Htsl8tG_24leanvm_portable_verifier6keccak16linear_transposeNtNtB4_5field1EEB4_",
+    "_RINvNtCs8WAJm53ZO2Z_4core5array11try_from_fnINtNtNtB4_3ops9try_trait17NeverShortCircuitNtNtCs5Kd4Htsl8tG_24leanvm_portable_verifier5field1EEKj19_INtBJ_7WrappedB1n_jNCNvNtB1r_6keccak12verify_layers2_0EEB1r_",
+    "_RINvXs2_NtNtNtCs8WAJm53ZO2Z_4core4iter8adapters3zipINtB6_3ZipINtNtNtBc_5slice4iter6ChunksNtNtCs5Kd4Htsl8tG_24leanvm_portable_verifier5field1EEINtB10_4IterB1p_EEINtB6_7ZipImplBX_B2g_E4foldB1p_NCINvNtB8_3map8map_foldTRSB1p_RB1p_EB1p_B1p_NCNvNtB1t_6keccak12verify_layers1_0NvYB1p_NtNtNtBc_3ops5arith3Add3addE0EB1t_",
+    "_RNvNtCs5Kd4Htsl8tG_24leanvm_portable_verifier4hash8keccak_f",
+    "_RNvNtCs5Kd4Htsl8tG_24leanvm_portable_verifier6keccak13verify_keccak",
+    "_RNvNtCs5Kd4Htsl8tG_24leanvm_portable_verifier6keccak12verify_layer",
+    "_RNvXs_NtNtCshbQP5tCg4cA_5alloc3vec21spec_from_iter_nestedINtB6_3VecNtNtCs5Kd4Htsl8tG_24leanvm_portable_verifier5field1EEINtB4_18SpecFromIterNestedB13_INtNtNtNtCs8WAJm53ZO2Z_4core4iter8adapters3map3MapINtNtNtB2x_3ops5range5RangejENCNvNtB17_6keccak12verify_layers3_0EE9from_iterB17_",
+    "_RNvNtCs5Kd4Htsl8tG_24leanvm_portable_verifier6keccak4open",
+    "_RNvXs_NtNtNtCs8WAJm53ZO2Z_4core4iter8adapters5chainINtB4_5ChainIBO_IBO_IBO_INtNtB6_3map3MapINtNtNtBa_5slice4iter4IterReENCNvNtCs5Kd4Htsl8tG_24leanvm_portable_verifier6layout14keccak_columnss0_0EIB1c_INtNtNtBa_3ops5range5RangejENCNCB1W_00EEB36_EIB1c_B3b_NCB1W_s_0EEINtNtNtBa_5array4iter8IntoIterNtNtCshbQP5tCg4cA_5alloc6string6StringKj1_EENtNtNtB8_6traits8iterator8Iterator9size_hintB20_",
+    "_RNvXs_NtNtNtCs8WAJm53ZO2Z_4core4iter8adapters5chainINtB4_5ChainIBO_INtNtB6_3map3MapINtNtNtBa_5slice4iter4IterReENCNvNtCs5Kd4Htsl8tG_24leanvm_portable_verifier6layout14keccak_columnss0_0EIB14_INtNtNtBa_3ops5range5RangejENCNCB1O_00EEB2Y_ENtNtNtB8_6traits8iterator8Iterator9size_hintB1S_",
+    "openvm_keccak256_guest.e60d4f3ffa01b0bf-cgu.0",
+    "_RNvNtCs4waKh7g8cQ9_16alloy_primitives5utils14keccak256_impl"
+  ],
+  "note": "Ordinary Keccak-256 uses native hook. Raw Fiat-Shamir keccak_f and GF64/GF128 remain portable software. No compiler/prover linked. Static site counts are not runtime counts.",
+  "raw_software_permutation_symbols": [
+    "_RNvNtCs5Kd4Htsl8tG_24leanvm_portable_verifier4hash8keccak_f"
+  ],
+  "guest_feature_tree_sha256": "d7d13674471ee1e5107f4cb25264316f24ad1203c30e89e9fb34e91807d8ce12",
+  "config_identical_to_original": true
+}

@@ -1,0 +1,112 @@
+   Compiling zeroize v1.9.2
+   Compiling subtle v2.6.1
+   Compiling const-oid v0.9.6
+   Compiling autocfg v1.5.1
+   Compiling generic-array v0.14.7
+   Compiling base16ct v0.2.0
+   Compiling syn v3.0.10
+   Compiling getrandom v0.2.17
+   Compiling arrayvec v0.7.9
+   Compiling ruint v1.21.1
+   Compiling alloy-rlp-derive v0.3.17
+   Compiling serde_core v1.0.229
+   Compiling rand_core v0.6.4
+   Compiling der v0.7.10
+   Compiling libc v0.2.191
+   Compiling bytes v1.12.2
+   Compiling zerocopy v0.8.66
+   Compiling serde v1.0.229
+   Compiling ff v0.13.1
+   Compiling num-traits v0.2.19
+   Compiling group v0.13.0
+   Compiling foldhash v0.2.0
+   Compiling cfg-if v1.0.5
+   Compiling hashbrown v0.17.2
+   Compiling alloy-rlp v0.3.17
+   Compiling derive_more v2.1.1
+   Compiling const-hex v1.20.0
+   Compiling either v1.19.0
+   Compiling spki v0.7.3
+   Compiling block-buffer v0.10.4
+   Compiling crypto-common v0.1.7
+   Compiling sec1 v0.7.3
+   Compiling digest v0.10.7
+   Compiling crypto-bigint v0.5.5
+   Compiling strength_reduce v0.2.4
+   Compiling hmac v0.12.1
+   Compiling signature v2.2.0
+   Compiling sha2 v0.10.9
+   Compiling rfc6979 v0.4.0
+   Compiling rustversion v1.0.23
+   Compiling radium v0.7.0
+   Compiling num-integer v0.1.47
+   Compiling thiserror v2.0.21
+   Compiling rand_core v0.9.5
+   Compiling itertools v0.14.0
+   Compiling rand v0.9.5
+   Compiling tap v1.0.1
+   Compiling transpose v0.2.3
+   Compiling num-bigint v0.4.8
+   Compiling p3-maybe-rayon v0.4.3
+   Compiling heck v0.5.0
+   Compiling equivalent v1.0.3
+   Compiling elliptic-curve v0.13.8
+   Compiling foldhash v0.1.5
+   Compiling allocator-api2 v0.2.22
+   Compiling wyz v0.5.1
+   Compiling openvm-custom-insn v0.1.0 (https://github.com/openvm-org/openvm.git?tag=v1.7.0#425913bd)
+   Compiling openvm-macros-common v1.7.0 (https://github.com/openvm-org/openvm.git?tag=v1.7.0#425913bd)
+   Compiling ecdsa v0.16.9
+   Compiling strum_macros v0.26.4
+   Compiling hashbrown v0.15.5
+   Compiling funty v2.0.0
+   Compiling strsim v0.11.1
+   Compiling ident_case v1.0.1
+   Compiling crc-catalog v2.5.0
+   Compiling darling_core v0.23.0
+   Compiling openvm-algebra-complex-macros v1.7.0 (https://github.com/openvm-org/openvm.git?tag=v1.7.0#425913bd)
+   Compiling bitvec v1.1.1
+   Compiling k256 v0.13.4
+   Compiling crc v3.4.0
+   Compiling smallvec v1.16.6
+   Compiling lru v0.12.5
+   Compiling serde_derive v1.0.229
+   Compiling thiserror-impl v2.0.21
+   Compiling bytemuck v1.25.2
+   Compiling nybbles v0.4.9
+   Compiling alloy-primitives v1.7.3 (https://github.com/alloy-rs/core?rev=70a63bd609da78dcf03e593ae772fec883ce7768#70a63bd6)
+   Compiling auto_impl v1.4.0
+   Compiling openvm-ecc-sw-macros v1.7.0 (https://github.com/openvm-org/openvm.git?tag=v1.7.0#425913bd)
+   Compiling hex-literal v0.4.1
+   Compiling serde_json v1.0.157
+   Compiling ppv-lite86 v0.2.21
+   Compiling alloy-eip2930 v0.2.4
+   Compiling lean-sphincs v0.1.0 (/Users/hhq/workspace/openvm-leanSPHINCS/vendor/lean-sphincs)
+   Compiling rand_chacha v0.3.1
+   Compiling leanvm-portable-verifier v0.1.0 (/Users/hhq/workspace/openvm-leanSPHINCS/leanvm-bench/vendor/verifier)
+   Compiling rand v0.8.8
+   Compiling alloy-eip7702 v0.6.4
+   Compiling alloy-eip2124 v0.2.0
+   Compiling alloy-eip7928 v0.3.7
+   Compiling darling_macro v0.23.0
+   Compiling alloy-trie v0.9.9
+   Compiling alloy-eips v1.8.3
+   Compiling darling v0.23.0
+   Compiling alloy-tx-macros v1.8.3
+   Compiling num-modular v0.5.1
+   Compiling num-prime v0.4.4
+   Compiling p3-util v0.4.3
+   Compiling serde-big-array v0.5.1
+   Compiling p3-field v0.4.3
+   Compiling alloy-consensus v1.8.2
+   Compiling openvm-algebra-moduli-macros v1.7.0 (https://github.com/openvm-org/openvm.git?tag=v1.7.0#425913bd)
+   Compiling openvm-rv32im-guest v1.7.0 (https://github.com/openvm-org/openvm.git?tag=v1.7.0#425913bd)
+   Compiling openvm-platform v1.7.0 (https://github.com/openvm-org/openvm.git?tag=v1.7.0#425913bd)
+   Compiling openvm-algebra-guest v1.7.0 (https://github.com/openvm-org/openvm.git?tag=v1.7.0#425913bd)
+   Compiling openvm v1.7.0 (https://github.com/openvm-org/openvm.git?tag=v1.7.0#425913bd)
+   Compiling openvm-ecc-guest v1.7.0 (https://github.com/openvm-org/openvm.git?tag=v1.7.0#425913bd)
+   Compiling k256 v0.13.4 (https://github.com/openvm-org/openvm.git?tag=v1.7.0#425913bd)
+   Compiling auth-core v0.1.0 (/Users/hhq/workspace/openvm-leanSPHINCS/crates/auth-core)
+   Compiling leanvm-leaf-adapter v0.1.0 (/Users/hhq/workspace/openvm-leanSPHINCS/leanvm-bench/adapter)
+   Compiling leanvm-cost-host v0.1.0 (/Users/hhq/workspace/openvm-leanSPHINCS/leanvm-bench/host)
+    Finished `release` profile [optimized] target(s) in 14.40s

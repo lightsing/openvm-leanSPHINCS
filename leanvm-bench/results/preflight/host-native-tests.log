@@ -1,0 +1,48 @@
+   Compiling leanvm-portable-verifier v0.1.0 (/Users/hhq/workspace/openvm-leanSPHINCS/leanvm-bench/vendor/verifier)
+   Compiling leanvm-leaf-adapter v0.1.0 (/Users/hhq/workspace/openvm-leanSPHINCS/leanvm-bench/adapter)
+   Compiling leanvm-cost-host v0.1.0 (/Users/hhq/workspace/openvm-leanSPHINCS/leanvm-bench/host)
+    Finished `release` profile [optimized] target(s) in 12.78s
+     Running unittests src/bin/inputs.rs (leanvm-bench/target/host-native/release/build/leanvm-cost-host/1ce8fecff20bdf44/out/inputs-1ce8fecff20bdf44)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (leanvm-bench/target/host-native/release/build/leanvm-cost-host/1281a5ca36646a70/out/leanvm_cost_host-1281a5ca36646a70)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/binding.rs (leanvm-bench/target/host-native/release/build/leanvm-cost-host/fce8b9e45449d8e3/out/binding-fce8b9e45449d8e3)
+
+running 1 test
+test fixed_program_iv_and_transport_are_not_substitutable ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+
+     Running unittests src/lib.rs (leanvm-bench/target/host-native/release/build/leanvm-portable-verifier/31677f8edbe384c3/out/leanvm_portable_verifier-31677f8edbe384c3)
+
+running 13 tests
+test tests::verify_keccak_batch_rejects_overflowing_log_steps ... ok
+test keccak::tests::the_embedding_projects_products_to_and ... ok
+test field::tests::extension_field_matches_reference ... ok
+test hash::tests::matches_reference_vectors ... ok
+test transcript::tests::merkle_rejects_a_leaf_with_a_nonzero_left_out_word ... ok
+test whir::tests::novel_basis_matches_the_vanishing_products ... ok
+test whir::tests::times_x_is_multiplication_by_x ... ok
+test whir::tests::affine_row_fold_and_high_correction ... ok
+test ring_switch::tests::target_and_coefficients_expand_the_map ... ok
+test layout::tests::stack_offsets_fit_at_size_limits ... ok
+test field::tests::base_field_matches_reference ... ok
+test bytecode::tests::evaluate_matches_the_fold ... ok
+test transcript::tests::merkle_reads_the_opening_the_doc_gives ... ok
+
+test result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.20s
+
+   Doc-tests leanvm_portable_verifier
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

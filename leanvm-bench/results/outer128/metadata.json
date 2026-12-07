@@ -1,0 +1,22 @@
+{
+  "freeze_sha256": "a40053a93d3012325cabe1c9529a5cd736ee01eeaf60eebd8044b7db0ec83835",
+  "base_completed_sha256": "178bb5d616f80285dc71858c121c708008702193e698bb72915cb02a9bd38050",
+  "exe_sha256": "764dee1b7decf8faef5a2403399c7e307ad90045c8ad4965f8a35857a0cb93b4",
+  "config_sha256": "1849490d43b52f9cb0ccc2b0b51f1baa4d39c4a353f8137a888d6737e8392f81",
+  "app_pk_sha256": "aa592c0c0e3bc8005aa14d9d91065e6c8e6cbdb5e1432d23bb9e0af424f2a797",
+  "app_vk_sha256": "b31812bfe495c26a15c573d09ea92c1243311547759806836b821abcbcdf09c0",
+  "input_sha256": {
+    "direct": "85407c0d5e0135ce260bc0c42a82c0c85baf4c987419a12ba371b372d647cb9e",
+    "aggregate": "6f2dafccf146b13cee9f64f135d49dfb25684a65ef924eb5b63837995de0a140"
+  },
+  "batch": 128,
+  "modes": [
+    "direct",
+    "aggregate"
+  ],
+  "threads": 6,
+  "segment_max_cells": 120000000,
+  "segment_max_height_bits": 22,
+  "expected_commitment": "1e2fdbe9b3d0086a60f9a93157ae78720577bfc127cdf65c3d543bbcdaeb3526",
+  "limitation": "CLI verify app validates internal App proof, not expected program/public inputs. Expected execution output was checked separately. No production acceptance claim."
+}

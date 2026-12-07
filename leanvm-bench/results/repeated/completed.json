@@ -1,0 +1,16 @@
+{
+  "completed": true,
+  "freeze_sha256": "a40053a93d3012325cabe1c9529a5cd736ee01eeaf60eebd8044b7db0ec83835",
+  "measurements_sha256": "e669348eb69d7faa16c7fe03235b5e721f5d78bc24e62f12b5b5e067bc8b3064",
+  "host_receipts_sha256": {
+    "n1/host.json": "6b06b80ee5047aa2ab61867465561826d5b1a018cb61efd1c799ea07e8e9bbdb",
+    "n8/host.json": "f41101375c15bdbcaa2d78210d4a470161981f57018417e67eebf171b3d6d24d",
+    "n32/host.json": "52595033a857ecd96aeeecb4c707fad23208c3e833f72aee1eaa17babcd3b821",
+    "n128/host.json": "d4459e9028e4f02dc4394a1073f1d80dd4d7e37b7a57caceec16d13a22e31724"
+  },
+  "host_aggregates": 24,
+  "guest_runs": 96,
+  "warmups_per_batch": 1,
+  "measured_per_batch": 5,
+  "note": "Each host aggregate is independently produced and verified; equal proof hashes denote deterministic repeated outputs, not distinct random proofs. Host RSS is per batch process; guest RSS per CLI process."
+}

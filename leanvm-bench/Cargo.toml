@@ -1,0 +1,14 @@
+[workspace]
+members = ["host", "vendor/verifier", "adapter", "guest"]
+default-members = ["host", "adapter", "vendor/verifier"]
+resolver = "3"
+
+[workspace.dependencies]
+alloy-primitives = { git = "https://github.com/alloy-rs/core", rev = "70a63bd609da78dcf03e593ae772fec883ce7768", default-features = false }
+
+[patch.crates-io]
+alloy-primitives = { git = "https://github.com/alloy-rs/core", rev = "70a63bd609da78dcf03e593ae772fec883ce7768" }
+
+[profile.release]
+lto = "thin"
+codegen-units = 1

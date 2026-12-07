@@ -1,0 +1,28 @@
+{
+  "base_commit": "9ce49fa102bce4f41d7c3dbf5350ca076f9b4c6f",
+  "upstream_rev": "b813e6792f81be77b6b6bef8baae539a0426fe48",
+  "source_and_binary_sha256": {
+    "leanvm-bench/Cargo.toml": "e9155c651fb4fb307e709bde70d2a6c0fe75a4981347c4a415a593bf6ae09e7b",
+    "leanvm-bench/Cargo.lock": "c5e9fcd8393199cecb94eeda24c0ba47313a1f657ecfec65376680627e2c85b3",
+    "leanvm-bench/rust-toolchain.toml": "622752fa042bae5d27c34c4af91aefb06ded2c91c829f7614cba702623d59f4d",
+    "leanvm-bench/host/Cargo.toml": "b6c20aa2b69ef13420457ca687946a2f3fa299a05e688574518a7e8fa19f57dd",
+    "leanvm-bench/host/src/main.rs": "c159d843560fac2b9a4dfd7d84ddd5acdcde0a01ba344019e106b7b2c5beaa13",
+    "leanvm-bench/target/release/leanvm-cost-host": "91ce5e7ed71c84ede8c955517404cd532c22aab5a3070c74d7596e92e4239478"
+  },
+  "rustc": "rustc 1.102.0-nightly (d25cb0721 2026-12-06)\nbinary: rustc\ncommit-hash: d25cb07212941b71917f49611ea55e2472ac2f40\ncommit-date: 2026-12-06\nhost: aarch64-apple-darwin\nrelease: 1.102.0-nightly\nLLVM version: 23.1.7",
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "hardware": "Apple M3 Pro",
+  "memory_bytes": 38654705664,
+  "logical_cpus": 12,
+  "macos": "ProductName:\t\tmacOS\nProductVersion:\t\t27.2.1\nBuildVersion:\t\t26B131",
+  "prover": "experimental_prover, no cpu_tiers, default Rust target features",
+  "threads": 6,
+  "log_inv_rate": 1,
+  "security_bits": 125,
+  "timing": "single preflight only; macOS time RSS bytes; no hardware performance counters",
+  "commands": [
+    "cargo +nightly-2026-12-07 build --release --locked --manifest-path leanvm-bench/Cargo.toml",
+    "/usr/bin/time -l leanvm-bench/target/release/leanvm-cost-host fixtures leanvm-bench/fixtures/distinct128.json",
+    "/usr/bin/time -l leanvm-bench/target/release/leanvm-cost-host prove leanvm-bench/fixtures/distinct128.json 128 leanvm-bench/results/preflight/n128"
+  ]
+}

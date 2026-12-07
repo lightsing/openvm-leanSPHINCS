@@ -1,0 +1,25 @@
+$ cargo openvm run --exe /Users/hhq/workspace/openvm-leanSPHINCS/leanvm-bench/target/openvm-build/openvm/release/leanvm-comparison-guest.vmexe --config /Users/hhq/workspace/openvm-leanSPHINCS/leanvm-bench/openvm.toml --target-dir /Users/hhq/workspace/openvm-leanSPHINCS/leanvm-bench/target/openvm-build --input /Users/hhq/workspace/openvm-leanSPHINCS/leanvm-bench/results/repeated/n8/direct.json --mode meter
+[1;32mINFO    [0m coset_lde_batch [ 7.99ms | 100.00% ] dims: 9x262144 | added_bits: 1
+[1;32mINFO    [0m execute_metered_cost [ 4.44ms | 100.00% ]
+[1;32mINFO    [0m ｉ [info]: instructions_executed=868400
+Execution output: [134, 133, 209, 103, 81, 216, 134, 242, 193, 124, 44, 122, 218, 164, 97, 177, 133, 243, 238, 236, 122, 43, 101, 228, 94, 228, 60, 132, 31, 187, 110, 182]
+Number of instructions executed: 868400
+Total cost: 496479996
+        0.71 real         0.84 user         0.10 sys
+           759447552  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               75054  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+                 573  involuntary context switches
+         14398630859  instructions retired
+          3469829302  cycles elapsed
+           749323368  peak memory footprint

@@ -1,0 +1,8 @@
+{
+  "completed": true,
+  "verified_modes": [
+    "direct",
+    "aggregate"
+  ],
+  "freeze_sha256": "a40053a93d3012325cabe1c9529a5cd736ee01eeaf60eebd8044b7db0ec83835"
+}

@@ -1,0 +1,19 @@
+[workspace]
+resolver = "3"
+
+[package]
+name = "v2-sdk-inspector"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+openvm-sdk = { git = "https://github.com/openvm-org/openvm.git", rev = "15a7ab6baed03d75050dbef2bbad4b4e98fb8dba", default-features = false, features = ["parallel", "metrics"] }
+openvm-sdk-config = { git = "https://github.com/openvm-org/openvm.git", rev = "15a7ab6baed03d75050dbef2bbad4b4e98fb8dba", default-features = false }
+serde_json = "1"
+sha2 = "0.10"
+hex = "0.4"
+eyre = "0.6"
+
+# Match the exact upstream SDK backend source; Cargo.lock fixes its v2.0.0 commit.
+openvm-stark-backend = { git = "https://github.com/openvm-org/stark-backend.git", tag = "v2.0.0", version = "=2.0.0", default-features = false }

@@ -1,0 +1,31 @@
+{
+  "command": [
+    "/Users/hhq/workspace/openvm-leanSPHINCS/target/openvm-v2-inspector-build/release/v2-sdk-inspector",
+    "freeze",
+    "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/openvm/app.pk",
+    "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/openvm/app.vk",
+    "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/target/openvm/release/v2-comparison-guest.vmexe",
+    "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/results/freeze-v2/expected-exe.json"
+  ],
+  "cwd": "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench",
+  "log": "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/results/freeze-v2/expected-exe.log",
+  "exit_code": 0,
+  "process_wall_s": 4.732290665968321,
+  "process_user_cpu_s": 18.924977,
+  "process_system_cpu_s": 0.516651,
+  "process_max_rss_bytes": 3617390592,
+  "log_sha256": "8768199ac4446c8089af8f4d6d6ac18a33eb3f9f9d9141880ede848427a029de",
+  "resource_source": "wait4 for this independent child process; Darwin bytes, Linux KiB converted",
+  "environment": {
+    "RAYON_NUM_THREADS": "6",
+    "OPENVM_RUST_TOOLCHAIN": "nightly-2026-01-18",
+    "RUSTFLAGS": null,
+    "RUST_LOG": "info",
+    "NO_COLOR": "1",
+    "CARGO_TERM_COLOR": "never"
+  },
+  "reported_internal_spans": [],
+  "instructions": null,
+  "cells": null,
+  "segments_reported": null
+}

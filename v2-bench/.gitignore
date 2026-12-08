@@ -1,0 +1,5 @@
+/target/
+/results/
+/openvm/
+/sdk-inspector/target/
+__pycache__/

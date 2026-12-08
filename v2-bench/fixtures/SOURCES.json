@@ -1,0 +1,33 @@
+{
+  "distinct128.json": {
+    "source": "leanvm-bench/fixtures/distinct128.json",
+    "sha256": "ca5915291b6c4d386e0b8717490a087593399ad10d02bc0e2c0aa8e5d3bf9a9b"
+  },
+  "aggregate128.proof": {
+    "source": "leanvm-bench/fixtures/aggregate128.proof",
+    "sha256": "21b361f9c2fe5b3e50a5cd15b538eb560a531899bcae1c4aa71260debf3cb9e5"
+  },
+  "aggregate128.claims": {
+    "source": "leanvm-bench/fixtures/aggregate128.claims",
+    "sha256": "e6d7fd487a20c809c925dc48df06121e4a6085101991850976e1fa76c6b0ac7e"
+  },
+  "aggregate128.json": {
+    "source": "leanvm-bench/fixtures/aggregate128.json",
+    "sha256": "5a97c408d9ad49e8a0d5c767680596406029e5efc8d275e57e9e2637eab0b62d"
+  },
+  "aggregate1.proof": {
+    "source": "leanvm-bench/results/repeated/n1/proofs/8efd67f6ab80b09f9042e41b680901f7a3e242b8795aafe691b01d7156e2ceb1.proof",
+    "sha256": "8efd67f6ab80b09f9042e41b680901f7a3e242b8795aafe691b01d7156e2ceb1",
+    "role": "correctness fixture only, not v2 native timing"
+  },
+  "aggregate8.proof": {
+    "source": "leanvm-bench/results/repeated/n8/proofs/21e1985176a1d718c5299b7c2355ff20a09e8deaa64330bdb6383859ff8df444.proof",
+    "sha256": "21e1985176a1d718c5299b7c2355ff20a09e8deaa64330bdb6383859ff8df444",
+    "role": "correctness fixture only, not v2 native timing"
+  },
+  "aggregate32.proof": {
+    "source": "leanvm-bench/results/repeated/n32/proofs/043187cff804d25c718c9aaed88f442a00926e2ed32758d25b50de43fe90a746.proof",
+    "sha256": "043187cff804d25c718c9aaed88f442a00926e2ed32758d25b50de43fe90a746",
+    "role": "correctness fixture only, not v2 native timing"
+  }
+}

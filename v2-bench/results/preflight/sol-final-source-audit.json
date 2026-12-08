@@ -1,0 +1,14 @@
+{
+  "old_tracked_files_preserved": 731,
+  "verifier_changed_source_files": [
+    "diagnostics.rs",
+    "hash.rs",
+    "layout.rs",
+    "lib.rs",
+    "transcript.rs"
+  ],
+  "auth_core_statement_and_provider_tokens_unchanged": true,
+  "all_openvm_sources_pinned_v2": true,
+  "single_pinned_alloy_primitives_and_consensus": true,
+  "formatted": true
+}

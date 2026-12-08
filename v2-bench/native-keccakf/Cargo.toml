@@ -1,0 +1,12 @@
+[package]
+name = "v2-native-keccakf"
+version = "0.1.0"
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[target.'cfg(target_os = "zkvm")'.dependencies]
+openvm-keccak256-guest.workspace = true
+
+[target.'cfg(not(target_os = "zkvm"))'.dependencies]
+tiny-keccak = { version = "=2.0.2", features = ["keccak"] }

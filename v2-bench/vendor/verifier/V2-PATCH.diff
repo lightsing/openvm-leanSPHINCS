@@ -1,0 +1,329 @@
+--- v1/Cargo.toml
++++ v2/Cargo.toml
+@@ -1,8 +1,9 @@
+ [package]
+-name = "leanvm-portable-verifier"
++name = "leanvm-v2-verifier"
+ version = "0.1.0"
+ edition = "2024"
+ license = "MIT OR Apache-2.0"
+ publish = false
+ [dependencies]
+ alloy-primitives.workspace = true
++native-keccakf = { path = "../../native-keccakf", package = "v2-native-keccakf" }
+--- v1/src/diagnostics.rs
++++ v2/src/diagnostics.rs
+@@ -0,0 +1,71 @@
++//! The exact same checks run on host and inside the actual v2 guest (V2KF input).
++use crate::{Digest, E, RawKeccakf, transcript::Sponge};
++
++/// Known zero-state answer, 64 deterministic pseudorandom 200-byte states and
++/// multi-round overwrite transcript equivalence, including absorb/nonce/ground.
++/// Returns a deterministic digest suitable for comparison with actual guest output.
++pub fn permutation_and_transcript_checks() -> [u8; 32] {
++    let mut zero = [0; 25];
++    RawKeccakf::Native.apply(&mut zero);
++    assert_eq!(
++        &zero[..4],
++        &[
++            0xf1258f7940e1dde7,
++            0x84d5ccf933c0478a,
++            0xd598261ea65aa9ee,
++            0xbd1547306f80494d
++        ]
++    );
++    let mut seed = 0x9e3779b97f4a7c15u64;
++    let mut log = Vec::new();
++    for case in 0..66 {
++        let mut software = std::array::from_fn(|_| {
++            seed ^= seed << 13;
++            seed ^= seed >> 7;
++            seed ^= seed << 17;
++            seed
++        });
++        if case == 0 {
++            software.fill(0);
++        }
++        if case == 1 {
++            software = std::array::from_fn(|i| u64::from_le_bytes(std::array::from_fn(|j| (8 * i + j) as u8)));
++        }
++        let mut native = software;
++        RawKeccakf::Software.apply(&mut software);
++        RawKeccakf::Native.apply(&mut native);
++        assert_eq!(software, native, "raw permutation case {case}");
++        for lane in native {
++            log.extend(lane.to_le_bytes());
++        }
++    }
++    let mut software = Sponge::new(Digest([0xa5; 32]), Digest([0x3c; 32]));
++    let mut native = Sponge::new_with_permutation(Digest([0xa5; 32]), Digest([0x3c; 32]), RawKeccakf::Native);
++    for round in 0..64u64 {
++        for j in 0..(round % 11) {
++            let value = E::new(round ^ j, round.wrapping_mul(j + 7));
++            software.observe(value);
++            native.observe(value);
++        }
++        if round % 3 == 0 {
++            let nonce = E::new(round, !round);
++            assert_eq!(software.absorb_nonce(nonce), native.absorb_nonce(nonce));
++        }
++        for _ in 0..3 {
++            let want = software.sample();
++            let got = native.sample();
++            assert_eq!(want, got, "transcript round {round}");
++            log.extend(got.c0.to_le_bytes());
++            log.extend(got.c1.to_le_bytes());
++        }
++    }
++    alloy_primitives::keccak256(log).0
++}
++
++#[cfg(test)]
++mod tests {
++    #[test]
++    fn raw_f_and_transcript_differential() {
++        super::permutation_and_transcript_checks();
++    }
++}
+--- v1/src/hash.rs
++++ v2/src/hash.rs
+@@ -44,6 +44,21 @@
+     }
+     pi
+ };
++/// Raw permutation backend is explicit and local to each verification/transcript.
++#[derive(Clone, Copy, Debug, PartialEq, Eq)]
++pub enum RawKeccakf {
++    Software,
++    Native,
++}
++impl RawKeccakf {
++    pub fn apply(self, state: &mut [u64; STATE_LANES]) {
++        match self {
++            Self::Software => keccak_f(state),
++            Self::Native => native_keccakf::permute_lanes(state),
++        }
++    }
++}
++
+ pub fn keccak_f(a: &mut [u64; STATE_LANES]) {
+     for rc in KECCAK_RC {
+         // Row by row, so every index is a constant: an index computed per lane vectorizes to gathers.
+@@ -66,7 +81,7 @@
+ }
+ 
+ /// Keccak-256 only: accelerated by Alloy's native hook in the OpenVM guest.
+-/// The raw duplex `keccak_f` above is unchanged and remains software.
++/// Raw duplex permutation selection is independent of this ordinary hash.
+ pub fn keccak_hash(data: &[u8]) -> Digest {
+     Digest(alloy_primitives::keccak256(data).0)
+ }
+--- v1/src/layout.rs
++++ v2/src/layout.rs
+@@ -2,7 +2,7 @@
+ 
+ use crate::bytecode::Bytecode;
+ use crate::field::E;
+-use crate::hash::{STATE_LANES, keccak_f};
++use crate::hash::{RawKeccakf, STATE_LANES};
+ use crate::keccak::KeccakShape;
+ use crate::multilinear::{Placement, log2_ceil, log2_strict, stack_offsets};
+ use crate::whir::INITIAL_FOLDING_FACTOR;
+@@ -470,6 +470,10 @@
+ }
+ 
+ pub fn tables() -> Vec<Table> {
++    tables_with_permutation(RawKeccakf::Software)
++}
++
++fn tables_with_permutation(permutation: RawKeccakf) -> Vec<Table> {
+     let table = |opcode, columns: Vec<String>, flushes, constraints| Table {
+         opcode,
+         padding: vec![E::ZERO; columns.len()],
+@@ -481,7 +485,7 @@
+     let mut keccak = table(OP_KECCAK, keccak_columns(), flushes_keccak(), |_| vec![]);
+     // A padding row is zero, but for KECCAK's output lanes: a padding row permutes zeros.
+     let mut output = [0; STATE_LANES];
+-    keccak_f(&mut output);
++    permutation.apply(&mut output);
+     for (padding, lane) in keccak.padding[KECCAK_OUT..].iter_mut().zip(output) {
+         *padding = E::new(lane, 0);
+     }
+@@ -615,6 +619,15 @@
+     log_memory: u64,
+     table_rows: &[u64],
+ ) -> Result<Layout<'a>, VerifierError> {
++    build_layout_with_permutation(bytecode, log_memory, table_rows, RawKeccakf::Software)
++}
++
++pub fn build_layout_with_permutation<'a>(
++    bytecode: &'a Bytecode,
++    log_memory: u64,
++    table_rows: &[u64],
++    permutation: RawKeccakf,
++) -> Result<Layout<'a>, VerifierError> {
+     let log_bytecode = log2_strict(bytecode.len() as u64)?;
+     require(
+         (MIN_LOG_MEMORY as u64..=MAX_LOG_MEMORY as u64).contains(&log_memory)
+@@ -626,7 +639,7 @@
+     let log_memory = log_memory as usize;
+     let table_log_heights = table_log_heights(table_rows);
+ 
+-    let tables = tables();
++    let tables = tables_with_permutation(permutation);
+     let [push, pull, count] = table_bus_blocks(&tables, &table_log_heights, table_rows);
+ 
+     let keccak = keccak_shape(&table_log_heights);
+--- v1/src/lib.rs
++++ v2/src/lib.rs
+@@ -11,6 +11,7 @@
+ mod bus;
+ mod bytecode;
+ pub mod da;
++pub mod diagnostics;
+ mod field;
+ mod hash;
+ pub mod keccak;
+@@ -37,7 +38,7 @@
+ 
+ // What the provers and the aggregation's guest constants and witness read of the protocol.
+ pub use bus::{N_TREES as N_BUS_TREES, bus_grinding_bits};
+-pub use hash::Digest;
++pub use hash::{Digest, RawKeccakf};
+ pub use multilinear::stack_offsets;
+ pub use whir::{Subspace, WhirConfig, derive_config, subspace_roots};
+ 
+@@ -45,7 +46,9 @@
+ use field::powers;
+ use hash::{ROUNDS, STATE_LANES};
+ use keccak::{KeccakShape, verify_keccak};
+-use layout::{GLOBAL_COLUMN_BASES, KECCAK_OUT, MEMORY_0, MEMORY_1, N_TABLES, OP_KECCAK, QKECCAK, build_layout};
++use layout::{
++    GLOBAL_COLUMN_BASES, KECCAK_OUT, MEMORY_0, MEMORY_1, N_TABLES, OP_KECCAK, QKECCAK, build_layout_with_permutation,
++};
+ use multilinear::{dot, eq_eval, multilinear_eval};
+ use ring_switch::ring_switch;
+ use std::ops::Range;
+@@ -191,14 +194,24 @@
+ 
+ /// Verify that `proof` shows an execution of `bytecode` (the stacked bytecode multilinear) on the 256-bit `public_input`.
+ pub fn verify_execution(bytecode: &Bytecode, public_input: &[u8; 32], proof: &[u8]) -> Result<Summary, VerifierError> {
+-    walk(bytecode, public_input, proof, true)
++    walk(bytecode, public_input, proof, true, RawKeccakf::Software)
++}
++
++/// Same checked protocol and statement, with only the raw permutation backend selected.
++pub fn verify_execution_with_permutation(
++    bytecode: &Bytecode,
++    public_input: &[u8; 32],
++    proof: &[u8],
++    permutation: RawKeccakf,
++) -> Result<Summary, VerifierError> {
++    walk(bytecode, public_input, proof, true, permutation)
+ }
+ 
+ /// NOT a verification: the [`Summary`] of `proof`, read out without checking it. An invalid proof is accepted.
+ ///
+ /// For a prover that reads its guest's witness out of a proof the guest then verifies in full. It walks the same transcript as [`verify_execution`] and leaves out every check: the sumcheck, GKR, constraint, Keccak and WHIR terminal identities, the bus count's nonzero check, the proof of work, the bytecode evaluation and the Merkle roots. It still fails on a proof it cannot walk: announced sizes out of range, or a proof that ends early or has bytes left over.
+ pub fn replay_unchecked(bytecode: &Bytecode, public_input: &[u8; 32], proof: &[u8]) -> Result<Summary, VerifierError> {
+-    walk(bytecode, public_input, proof, false)
++    walk(bytecode, public_input, proof, false, RawKeccakf::Software)
+ }
+ 
+ /// Exposed for the Keccak reduction's benchmark and tests: a batch of `2^log_steps` permutations proved alone, a state
+@@ -258,9 +271,16 @@
+     transcript.finish().map(drop)
+ }
+ 
+-fn walk(bytecode: &Bytecode, public_input: &[u8; 32], proof: &[u8], checked: bool) -> Result<Summary, VerifierError> {
++fn walk(
++    bytecode: &Bytecode,
++    public_input: &[u8; 32],
++    proof: &[u8],
++    checked: bool,
++    permutation: RawKeccakf,
++) -> Result<Summary, VerifierError> {
+     let public_input = Digest(*public_input);
+-    let mut transcript = Transcript::new(proof, bytecode.fiat_shamir_iv, public_input, checked);
++    let mut transcript =
++        Transcript::new_with_permutation(proof, bytecode.fiat_shamir_iv, public_input, checked, permutation);
+ 
+     // 1] memory log-size, table row counts, and log-inv-rate in WHIR
+     let announced = transcript.next_scalars(2 + N_TABLES)?;
+@@ -275,7 +295,7 @@
+         (MIN_LOG_INV_RATE as u64..=MAX_LOG_INV_RATE as u64).contains(&log_inverse_rate),
+         VerifierError::PcsInverseRate,
+     )?;
+-    let layout = build_layout(bytecode, log_memory, &table_rows)?;
++    let layout = build_layout_with_permutation(bytecode, log_memory, &table_rows, permutation)?;
+     require(
+         (MIN_STACKED_LOG..=MAX_STACKED_LOG).contains(&layout.stack_log),
+         VerifierError::CommittedSize,
+--- v1/src/transcript.rs
++++ v2/src/transcript.rs
+@@ -8,7 +8,7 @@
+ //! positions, ascending, then each sibling no path gives, bottom level first, left to right.
+ 
+ use crate::field::{E, K};
+-use crate::hash::{Digest, STATE_LANES, keccak_f};
++use crate::hash::{Digest, RawKeccakf, STATE_LANES};
+ use crate::merkle::{MerklePath, hash_leaf, hash_pair};
+ use crate::multilinear::{log2_strict, poly_eval};
+ use crate::{VerifierError, require};
+@@ -23,6 +23,7 @@
+ /// capacity. A fifth scalar, or a challenge, permutes what waits, and every challenge takes a permutation of its own.
+ #[derive(Clone, Debug)]
+ pub struct Sponge {
++    permutation: RawKeccakf,
+     state: [u64; STATE_LANES],
+     pending: [(E, u64); RATE_SCALARS],
+     n_pending: usize,
+@@ -33,12 +34,17 @@
+ impl Sponge {
+     /// One permutation of the IV and the public input, from the zero state.
+     pub fn new(fiat_shamir_iv: Digest, public_input: Digest) -> Self {
++        Self::new_with_permutation(fiat_shamir_iv, public_input, RawKeccakf::Software)
++    }
++
++    pub fn new_with_permutation(fiat_shamir_iv: Digest, public_input: Digest, permutation: RawKeccakf) -> Self {
+         let mut state = [0u64; STATE_LANES];
+         state[..4].copy_from_slice(&fiat_shamir_iv.words());
+         state[4..8].copy_from_slice(&public_input.words());
+         Self {
++            permutation,
+             state: {
+-                keccak_f(&mut state);
++                permutation.apply(&mut state);
+                 state
+             },
+             pending: [(E::ZERO, 0); RATE_SCALARS],
+@@ -53,7 +59,7 @@
+         for (i, &(value, tag)) in self.pending[..self.n_pending].iter().enumerate() {
+             input[4 * i..4 * i + 4].copy_from_slice(&[value.c0, value.c1, 0, tag]);
+         }
+-        keccak_f(&mut input);
++        self.permutation.apply(&mut input);
+         self.state = input;
+         self.n_pending = 0;
+     }
+@@ -120,9 +126,19 @@
+ 
+ impl<'a> Transcript<'a> {
+     pub fn new(proof: &'a [u8], fiat_shamir_iv: Digest, public_input: Digest, checked: bool) -> Self {
++        Self::new_with_permutation(proof, fiat_shamir_iv, public_input, checked, RawKeccakf::Software)
++    }
++
++    pub fn new_with_permutation(
++        proof: &'a [u8],
++        fiat_shamir_iv: Digest,
++        public_input: Digest,
++        checked: bool,
++        permutation: RawKeccakf,
++    ) -> Self {
+         Self {
+             proof,
+-            sponge: Sponge::new(fiat_shamir_iv, public_input),
++            sponge: Sponge::new_with_permutation(fiat_shamir_iv, public_input, permutation),
+             read: Read::default(),
+             checked,
+         }

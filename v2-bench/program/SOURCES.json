@@ -1,0 +1,12 @@
+{
+  "unified.prepared": {
+    "source": "leanvm-bench/program/unified.prepared",
+    "leanvm_rev": "b813e6792f81be77b6b6bef8baae539a0426fe48",
+    "sha256": "e3fa5434f84613aa144f056fb392930796f2f25983146d7f57f81dac00890325"
+  },
+  "unified.json": {
+    "source": "leanvm-bench/program/unified.json",
+    "leanvm_rev": "b813e6792f81be77b6b6bef8baae539a0426fe48",
+    "sha256": "b3312d82fa2a5379778fad9f69ddc452e0c868e15fde9ce88e96ac8c2feb8c61"
+  }
+}

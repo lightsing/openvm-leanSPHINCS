@@ -1,0 +1,40 @@
+{
+  "command": [
+    "/Users/hhq/workspace/openvm-leanSPHINCS/target/openvm-v2-cli/bin/cargo-openvm",
+    "openvm",
+    "run",
+    "--manifest-path",
+    "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/guest/Cargo.toml",
+    "--target-dir",
+    "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/target",
+    "--config",
+    "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/openvm.toml",
+    "--exe",
+    "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/target/openvm/release/v2-comparison-guest.vmexe",
+    "--mode",
+    "pure",
+    "--input",
+    "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/results/preflight/inputs128/aggregate-native-duplicate.json"
+  ],
+  "cwd": "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench",
+  "log": "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/results/preflight/guest-cases128-final/aggregate-native-duplicate.log",
+  "exit_code": 1,
+  "process_wall_s": 0.46917012496851385,
+  "process_user_cpu_s": 0.42940799999999996,
+  "process_system_cpu_s": 0.036490999999999996,
+  "process_max_rss_bytes": 393789440,
+  "log_sha256": "acae43d2540e9d35fb46afe370f3eea7d27efacb454eead0affd1e5e61a0adc7",
+  "resource_source": "wait4 for this independent child process; Darwin bytes, Linux KiB converted",
+  "environment": {
+    "RAYON_NUM_THREADS": "6",
+    "OPENVM_RUST_TOOLCHAIN": "nightly-2026-01-18",
+    "RUSTFLAGS": null,
+    "RUST_LOG": "info",
+    "NO_COLOR": "1",
+    "CARGO_TERM_COLOR": "never"
+  },
+  "reported_internal_spans": [],
+  "instructions": null,
+  "cells": null,
+  "segments_reported": null
+}

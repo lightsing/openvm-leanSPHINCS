@@ -1,0 +1,40 @@
+{
+  "command": [
+    "/Users/hhq/workspace/openvm-leanSPHINCS/target/openvm-v2-cli/bin/cargo-openvm",
+    "openvm",
+    "run",
+    "--manifest-path",
+    "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/guest/Cargo.toml",
+    "--target-dir",
+    "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/target",
+    "--config",
+    "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/openvm.toml",
+    "--exe",
+    "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/target/openvm/release/v2-comparison-guest.vmexe",
+    "--mode",
+    "pure",
+    "--input",
+    "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/results/preflight/inputs128/aggregate-software-wrong-deferred-value.json"
+  ],
+  "cwd": "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench",
+  "log": "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/results/preflight/guest-cases128-final/aggregate-software-wrong-deferred-value.log",
+  "exit_code": 0,
+  "process_wall_s": 0.6700905000325292,
+  "process_user_cpu_s": 0.625162,
+  "process_system_cpu_s": 0.041541,
+  "process_max_rss_bytes": 400998400,
+  "log_sha256": "92db74408148f03974daebd9e0c32a54dcb7c8b4729c27dedc8d7e38a8a0067c",
+  "resource_source": "wait4 for this independent child process; Darwin bytes, Linux KiB converted",
+  "environment": {
+    "RAYON_NUM_THREADS": "6",
+    "OPENVM_RUST_TOOLCHAIN": "nightly-2026-01-18",
+    "RUSTFLAGS": null,
+    "RUST_LOG": "info",
+    "NO_COLOR": "1",
+    "CARGO_TERM_COLOR": "never"
+  },
+  "reported_internal_spans": [],
+  "instructions": null,
+  "cells": null,
+  "segments_reported": null
+}

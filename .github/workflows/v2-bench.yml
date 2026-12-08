@@ -1,0 +1,45 @@
+name: OpenVM v2 isolated correctness
+on:
+  push:
+    paths: ['v2-bench/**', '.github/workflows/v2-bench.yml']
+  pull_request:
+    paths: ['v2-bench/**', '.github/workflows/v2-bench.yml']
+  workflow_dispatch:
+jobs:
+  host:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install pinned host toolchain
+        run: rustup toolchain install nightly-2026-12-07 --profile minimal --component rustfmt
+      - name: Audit isolated sources and formatting
+        run: python3 v2-bench/scripts/audit.py --fmt
+      - name: Verifier, provider, full-summary and upstream binding checks
+        run: cargo +nightly-2026-12-07 test --release --locked --manifest-path v2-bench/Cargo.toml -p leanvm-v2-verifier -p v2-auth-core -p v2-bench-host --features prover
+      - name: Host negative cases and distinct ECDSA corpus
+        run: cargo +nightly-2026-12-07 run --release --locked --manifest-path v2-bench/Cargo.toml -p v2-bench-host --bin inputs -- 128 v2-bench/target/ci-inputs128
+      - name: Check evidence scripts
+        run: python3 -m py_compile v2-bench/scripts/harness.py v2-bench/scripts/audit.py
+  guest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      OPENVM_RUST_TOOLCHAIN: nightly-2026-01-18
+      RAYON_NUM_THREADS: '6'
+      RUST_LOG: info
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install pinned toolchains
+        run: |
+          rustup toolchain install nightly-2026-01-18 --profile minimal --component rust-src
+          rustup toolchain install nightly-2026-12-07 --profile minimal
+      - name: Install isolated pinned CLI
+        run: cargo +nightly-2026-01-18 install --locked --git https://github.com/openvm-org/openvm.git --rev 15a7ab6baed03d75050dbef2bbad4b4e98fb8dba cargo-openvm --root target/openvm-v2-cli --target-dir target/openvm-v2-build --no-default-features --features parallel,metrics --jobs 6
+      - name: Build single union guest
+        working-directory: v2-bench
+        run: ../target/openvm-v2-cli/bin/cargo-openvm openvm build --manifest-path guest/Cargo.toml --config openvm.toml --locked --target-dir target/guest-build
+      - name: Generate N1 correctness inputs
+        run: cargo +nightly-2026-12-07 run --release --locked --manifest-path v2-bench/Cargo.toml -p v2-bench-host --bin inputs -- 1 v2-bench/target/ci-inputs1
+      - name: Actual guest raw-f and four-mode negative checks
+        run: python3 v2-bench/scripts/harness.py preflight --inputs v2-bench/target/ci-inputs1 --out v2-bench/target/ci-guest-cases1

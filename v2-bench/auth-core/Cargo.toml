@@ -1,0 +1,17 @@
+[package]
+name = "v2-auth-core"
+version = "0.1.0"
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[dependencies]
+alloy-primitives.workspace = true
+alloy-consensus = { version = "=1.8.2", default-features = false, features = ["std", "k256", "crypto-backend"] }
+lean-sphincs = { workspace = true, features = ["full-native"] }
+openvm-k256 = { workspace = true, features = ["std", "ecdsa"] }
+openvm-ecc-guest.workspace = true
+
+[dev-dependencies]
+serde_json.workspace = true
+k256 = { version = "=0.13.4", features = ["ecdsa"] }

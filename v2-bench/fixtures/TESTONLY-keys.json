@@ -1,0 +1,54 @@
+{
+  "domain": "openvm-v2-TESTONLY-ecdsa-seed/v1/",
+  "keys": [
+    {
+      "TESTONLY_secret": "200b46fc22ca15f66eaba4427faa0964e717b943e4af2f2c61f6c811c7beaf82",
+      "address": "de1b2cffd31df2cffce771c36a1b0b0eb389b1f9",
+      "key_index": 0,
+      "public_key": "0412a5834dc8ffd00abfe2d81fd25c8f353102ec92f4582d9b3f207479cdecd910acd928cceebee8d7217d1e8816a05ae525d35b1f62d3fcd69572110a79e07485"
+    },
+    {
+      "TESTONLY_secret": "4a5a08bc0e9831d66cf0133992d9680fcac3d6c9639b5fc5a58b273d01c3b765",
+      "address": "fbef4bed403387a27b81c661c8127a7ef502eca1",
+      "key_index": 1,
+      "public_key": "04f9ab52584c7e389b7bc970fc2e53dd60521ca1d39adfadf19d3c15357a72a6fc30fb60538206ef8ae2a29287a40feb26e0015806479464e6c9bac8ff9cacd62d"
+    },
+    {
+      "TESTONLY_secret": "d9835293cf9107fa6e0d96aa06143b5e7795122c6638a125cfe7da0a11dd5cf6",
+      "address": "c6f06a654a7312399aed8c8d76b57a3353306e7f",
+      "key_index": 2,
+      "public_key": "0422cbda0e0cf1c918e5b3005c5adefb423253801e8117aed4411ae04e9e567f9e4f3f852597cabd2430b1ef083a744337dd3fe1f995b12ba5b9401f03696ab0d2"
+    },
+    {
+      "TESTONLY_secret": "46d078951219897a65003d4d636dd386ee43bcf3c0099650608e43b9c7c3b277",
+      "address": "bf09b64d10b97c1bb44e1ca7f8c6e8f7583a0021",
+      "key_index": 3,
+      "public_key": "04b13c195be0eb0d07a4c30a6f6070074ea4d812c5375078583d084fc99fb3c8b3bff7fc01bc6fef7da454a82baef0486356738ee31356f15bbe1c1fa79c948dac"
+    },
+    {
+      "TESTONLY_secret": "a1fc4cf62e15062cd42705208074745389d626c700608b4a12b4f0eb79de7836",
+      "address": "62da3504fd884c63459716eedb35eb366841a6d9",
+      "key_index": 4,
+      "public_key": "042c99bedfb12ea643d9df52d525dbf8bb231047b758c015383fe4376dad3a9cbf709e876239489f2ca5be1d63a69fb711fa886dd46626ffae3b24eb9aef95ece6"
+    },
+    {
+      "TESTONLY_secret": "ac8ccfc4cf3c81ed94c721bdfb1f29d72080c2584872227753ef44742f7fac44",
+      "address": "eb6a64606e1e019a0feb4adc36cc432bc837df96",
+      "key_index": 5,
+      "public_key": "043fd1356d4610adcdd0587cdb26989997ac51aa20cedd5440f573fcfeb8a50fcf3f3ee73cc52cb80e0d9f034e5bef2d14a72c15ec34407fd421bf762dae97fffe"
+    },
+    {
+      "TESTONLY_secret": "02b30143d94593e40bcd8dfe07afa3276c304abc961b3aef895ee91a93cb78c5",
+      "address": "c3183c4fb0420e56ff907f69d82102ea91795278",
+      "key_index": 6,
+      "public_key": "0451de1ad36f04ee461f800ef94040e4a78758c052546dc6209476cbfa11edff99229b693857b396502be48fd70da53d74e2cb7efcc04e5577611308e6198b9bea"
+    },
+    {
+      "TESTONLY_secret": "b1f1beedd83c9ecbebcbe077127c6e5203d78014392d56f56d157590ff0d4f8f",
+      "address": "97e6c7936044e7d09ff7c9868b5fe48c63b076c7",
+      "key_index": 7,
+      "public_key": "04048ee9f020d2ed320a2e63b30ca19c7aa71dade28c7f12c456a3b61e38ea4365cd56da5f35c9dd8f87cbeca9dab18b7e4717bd7004ffb510da591b4ab7d29647"
+    }
+  ],
+  "warning": "PUBLIC DETERMINISTIC TESTONLY KEYS; NEVER FUND"
+}

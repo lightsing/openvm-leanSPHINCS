@@ -1,0 +1,458 @@
+[
+  {
+    "accepted": 128,
+    "expected_commitment": "0298ac763ba3dbd2e0c741b081f4e02710b0682983caa8ab79ab224ca3905fa7",
+    "expected_failure": false,
+    "input": "ecdsa.json",
+    "name": "ecdsa",
+    "witness_bytes": 16528,
+    "witness_sha256": "f38ebb85ec332f92c3c530b82d5ff3d3a37f183902ab85371fe325b67f5063b3"
+  },
+  {
+    "accepted": 127,
+    "expected_commitment": "afe5faaf1354b5f65e18aa33dab202812e8a7a1c65b1204a9afbc5eb8d8627a6",
+    "expected_failure": false,
+    "input": "ecdsa-wrong-identity.json",
+    "name": "ecdsa-wrong-identity",
+    "witness_bytes": 16528,
+    "witness_sha256": "e728aefcd4aa9bbd034e0712497798ecacb51c7e1a094f5563c08b09e607d2ce"
+  },
+  {
+    "accepted": 127,
+    "expected_commitment": "ecd98f291713dd3d8430b8380662851b96d47059cc7cacdfadb621c51acb23a8",
+    "expected_failure": false,
+    "input": "ecdsa-wrong-message.json",
+    "name": "ecdsa-wrong-message",
+    "witness_bytes": 16528,
+    "witness_sha256": "1e8e169e8ce8738c40e182a97922c3dde3073c602e10fb5710bab7d4e0ff9833"
+  },
+  {
+    "accepted": 127,
+    "expected_commitment": "688d61cce7dff2c11fbac9a7de07c56f7115844c6bd7432d6eed0cc6aca0af4b",
+    "expected_failure": false,
+    "input": "ecdsa-invalid-payload.json",
+    "name": "ecdsa-invalid-payload",
+    "witness_bytes": 16528,
+    "witness_sha256": "0061b69a32b528a267ffc89fef1f4940fb6e35acb0cc13157e373f0908f08425"
+  },
+  {
+    "accepted": null,
+    "expected_commitment": null,
+    "expected_failure": true,
+    "input": "ecdsa-envelope-trailing.json",
+    "name": "ecdsa-envelope-trailing",
+    "witness_bytes": 16529,
+    "witness_sha256": "baaf0d4c567df7b4458a3729111f917a2b15a57908ad043a09e281ad08e2c5be"
+  },
+  {
+    "accepted": null,
+    "expected_commitment": null,
+    "expected_failure": true,
+    "input": "ecdsa-envelope-truncated.json",
+    "name": "ecdsa-envelope-truncated",
+    "witness_bytes": 16527,
+    "witness_sha256": "85159bfc526f34a7c36b31310b5faf823baf6698a0b2fbe02c83db27be20c6f4"
+  },
+  {
+    "accepted": null,
+    "expected_commitment": null,
+    "expected_failure": true,
+    "input": "ecdsa-duplicate.json",
+    "name": "ecdsa-duplicate",
+    "witness_bytes": 16528,
+    "witness_sha256": "8416f3e5a2a879cc5e8a4f90af070b9179c59413abbb4a78e75b3a3f35d4dfa6"
+  },
+  {
+    "accepted": 128,
+    "expected_commitment": "b9d556bd81d27a3816217ed42feddeea8949491850583d8962c8899590ef8ba7",
+    "expected_failure": false,
+    "input": "ecdsa-reordered.json",
+    "name": "ecdsa-reordered",
+    "witness_bytes": 16528,
+    "witness_sha256": "f8ec565bc1105e25184a86a17ae4ecf2e5b08258aefb9bed1a112f28e8872c31"
+  },
+  {
+    "accepted": 127,
+    "expected_commitment": "688d61cce7dff2c11fbac9a7de07c56f7115844c6bd7432d6eed0cc6aca0af4b",
+    "expected_failure": false,
+    "input": "ecdsa-parity-2.json",
+    "name": "ecdsa-parity-2",
+    "witness_bytes": 16528,
+    "witness_sha256": "b3e876c9aee08cf2599f79165b3626a0611e97274e702bc19af8c2b21ddf6ff5"
+  },
+  {
+    "accepted": 127,
+    "expected_commitment": "688d61cce7dff2c11fbac9a7de07c56f7115844c6bd7432d6eed0cc6aca0af4b",
+    "expected_failure": false,
+    "input": "ecdsa-parity-3.json",
+    "name": "ecdsa-parity-3",
+    "witness_bytes": 16528,
+    "witness_sha256": "b1d78d8dcea4e99e570ceb607bf0262dd077f058c96cd785236c5a1e48e2fc65"
+  },
+  {
+    "accepted": 127,
+    "expected_commitment": "688d61cce7dff2c11fbac9a7de07c56f7115844c6bd7432d6eed0cc6aca0af4b",
+    "expected_failure": false,
+    "input": "ecdsa-parity-27.json",
+    "name": "ecdsa-parity-27",
+    "witness_bytes": 16528,
+    "witness_sha256": "f6ef5c1d6f8c09887896614bbcf5ad2a81ff6f77ba67ea0dcf04b4fd2c475dd0"
+  },
+  {
+    "accepted": 127,
+    "expected_commitment": "688d61cce7dff2c11fbac9a7de07c56f7115844c6bd7432d6eed0cc6aca0af4b",
+    "expected_failure": false,
+    "input": "ecdsa-parity-28.json",
+    "name": "ecdsa-parity-28",
+    "witness_bytes": 16528,
+    "witness_sha256": "9a7a164cff2a1e4c9175876d66eba7d31f7c6e1d4e84de1421f460d656a97db1"
+  },
+  {
+    "accepted": 127,
+    "expected_commitment": "688d61cce7dff2c11fbac9a7de07c56f7115844c6bd7432d6eed0cc6aca0af4b",
+    "expected_failure": false,
+    "input": "ecdsa-parity-35.json",
+    "name": "ecdsa-parity-35",
+    "witness_bytes": 16528,
+    "witness_sha256": "0d664c8922289a3d29dcb8991ac563dcb941ae598b44c38dd17091179718cd24"
+  },
+  {
+    "accepted": 127,
+    "expected_commitment": "688d61cce7dff2c11fbac9a7de07c56f7115844c6bd7432d6eed0cc6aca0af4b",
+    "expected_failure": false,
+    "input": "ecdsa-parity-255.json",
+    "name": "ecdsa-parity-255",
+    "witness_bytes": 16528,
+    "witness_sha256": "2a5cf3c830a38c9aa5e3caeab46bd7aec440a870413932ef482685ff54fb25cc"
+  },
+  {
+    "accepted": 127,
+    "expected_commitment": "688d61cce7dff2c11fbac9a7de07c56f7115844c6bd7432d6eed0cc6aca0af4b",
+    "expected_failure": false,
+    "input": "ecdsa-zero-scalar-0.json",
+    "name": "ecdsa-zero-scalar-0",
+    "witness_bytes": 16528,
+    "witness_sha256": "6975237709ff6ecc0270af55d1d2967d4652d73964b647f1abeb383de6942803"
+  },
+  {
+    "accepted": 127,
+    "expected_commitment": "688d61cce7dff2c11fbac9a7de07c56f7115844c6bd7432d6eed0cc6aca0af4b",
+    "expected_failure": false,
+    "input": "ecdsa-zero-scalar-32.json",
+    "name": "ecdsa-zero-scalar-32",
+    "witness_bytes": 16528,
+    "witness_sha256": "cd416607e567684796a5c1e243d6a5d87d3a6e3adb23575bce07e111e9364276"
+  },
+  {
+    "accepted": 128,
+    "expected_commitment": "1e2fdbe9b3d0086a60f9a93157ae78720577bfc127cdf65c3d543bbcdaeb3526",
+    "expected_failure": false,
+    "input": "direct.json",
+    "name": "direct",
+    "witness_bytes": 998928,
+    "witness_sha256": "e4ac48358af100b10c4728165c7402e0140c397c1765ca889762f16ea06a7e5f"
+  },
+  {
+    "accepted": 127,
+    "expected_commitment": "330f2a07feb327fadcf6174c1aba9e719a9c0dfa7e5160dff1de10c41c02300b",
+    "expected_failure": false,
+    "input": "direct-wrong-identity.json",
+    "name": "direct-wrong-identity",
+    "witness_bytes": 998928,
+    "witness_sha256": "976ca95becd3c8a6d5dacc5175bbc7d256f4b365112ebcc20466d4d1f41d16c8"
+  },
+  {
+    "accepted": 127,
+    "expected_commitment": "a43472d45f05fc980d1517017e6c6add7d74ba93d7a7e19a21966a66d44a4301",
+    "expected_failure": false,
+    "input": "direct-wrong-message.json",
+    "name": "direct-wrong-message",
+    "witness_bytes": 998928,
+    "witness_sha256": "c6fb669e58b3c6f142c2c76dcf7f7d2b2564d2e29e0de80f90d1d993308d01a0"
+  },
+  {
+    "accepted": 127,
+    "expected_commitment": "b5a32324487b339f6e4df702c18eb10c0b4eafe9bff004afe75fd4c573fe569f",
+    "expected_failure": false,
+    "input": "direct-invalid-payload.json",
+    "name": "direct-invalid-payload",
+    "witness_bytes": 998928,
+    "witness_sha256": "7a7a98c33dc60fade5a9bd4ae0eb641e9f9a2800ca90642dad5447620a140f26"
+  },
+  {
+    "accepted": null,
+    "expected_commitment": null,
+    "expected_failure": true,
+    "input": "direct-envelope-trailing.json",
+    "name": "direct-envelope-trailing",
+    "witness_bytes": 998929,
+    "witness_sha256": "2e1bd0d279275548a4a59f0f6d22270ea4b7f7715d7ededdd60b9f48d0999052"
+  },
+  {
+    "accepted": null,
+    "expected_commitment": null,
+    "expected_failure": true,
+    "input": "direct-envelope-truncated.json",
+    "name": "direct-envelope-truncated",
+    "witness_bytes": 998927,
+    "witness_sha256": "d51b63c94cf8514d70ab105164fa9ef7dca445be23915c7c6d89c27104fd8c10"
+  },
+  {
+    "accepted": null,
+    "expected_commitment": null,
+    "expected_failure": true,
+    "input": "direct-duplicate.json",
+    "name": "direct-duplicate",
+    "witness_bytes": 998928,
+    "witness_sha256": "c0776592b2c73df84a903b9b171076293289348200613d2c85844e1088a71a6b"
+  },
+  {
+    "accepted": 128,
+    "expected_commitment": "a924303e6fff6cc8b16fc2420f62158df6e7fda868a6de2faa46399df9b80336",
+    "expected_failure": false,
+    "input": "direct-reordered.json",
+    "name": "direct-reordered",
+    "witness_bytes": 998928,
+    "witness_sha256": "581935ec6a7454553eed2fc4d111eebd56eb7a92937e4a3b28837871f1b70e3a"
+  },
+  {
+    "accepted": 128,
+    "expected_commitment": "1e2fdbe9b3d0086a60f9a93157ae78720577bfc127cdf65c3d543bbcdaeb3526",
+    "expected_failure": false,
+    "input": "aggregate-software.json",
+    "name": "aggregate-software",
+    "witness_bytes": 297808,
+    "witness_sha256": "f771fb29a45663da6d9976ededb004b2c71f8e699a0ec831dd5cd49da32fea22"
+  },
+  {
+    "accepted": 0,
+    "expected_commitment": "9676d6fed74d027cea8502eeb3b3cda59616701ade89113da38014012cdc445f",
+    "expected_failure": false,
+    "input": "aggregate-software-wrong-identity.json",
+    "name": "aggregate-software-wrong-identity",
+    "witness_bytes": 297808,
+    "witness_sha256": "a442ebe736f35411ec2a91af7ec5b18cd6340a0b730045b519d55fee3147c26e"
+  },
+  {
+    "accepted": 0,
+    "expected_commitment": "4d897acd44bd16aceaf2ca78b2304a789b3665bd573e46b775854703ca4bdfad",
+    "expected_failure": false,
+    "input": "aggregate-software-wrong-message.json",
+    "name": "aggregate-software-wrong-message",
+    "witness_bytes": 297808,
+    "witness_sha256": "226728e5a96294624696ae287332626fb57f6cdb65b769ab4bbd768b93f21f79"
+  },
+  {
+    "accepted": 0,
+    "expected_commitment": "7a446312e4dbea82426f655d7f5cff953e045062058252464100a2a833cd6f2f",
+    "expected_failure": false,
+    "input": "aggregate-software-invalid-payload.json",
+    "name": "aggregate-software-invalid-payload",
+    "witness_bytes": 297808,
+    "witness_sha256": "95aa5e32a1b5dfbbbc4c6515b4d448fa6c90dfb3ada29694ad24d606c4aa033f"
+  },
+  {
+    "accepted": null,
+    "expected_commitment": null,
+    "expected_failure": true,
+    "input": "aggregate-software-envelope-trailing.json",
+    "name": "aggregate-software-envelope-trailing",
+    "witness_bytes": 297809,
+    "witness_sha256": "f479412601fec6f8b76fbd300feaf9aede4ab2758ca93b495ee8ac7e872ca1e1"
+  },
+  {
+    "accepted": null,
+    "expected_commitment": null,
+    "expected_failure": true,
+    "input": "aggregate-software-envelope-truncated.json",
+    "name": "aggregate-software-envelope-truncated",
+    "witness_bytes": 297807,
+    "witness_sha256": "44df85b9a3d01b94e1e39568d1b8ebcd370f1e26b94d0fb5e05f90356ab78db4"
+  },
+  {
+    "accepted": null,
+    "expected_commitment": null,
+    "expected_failure": true,
+    "input": "aggregate-software-duplicate.json",
+    "name": "aggregate-software-duplicate",
+    "witness_bytes": 297808,
+    "witness_sha256": "e9255dac784629f6888abeab611f908f778eaf66f9c19b2d2ccdab9d2991e9e4"
+  },
+  {
+    "accepted": 128,
+    "expected_commitment": "a924303e6fff6cc8b16fc2420f62158df6e7fda868a6de2faa46399df9b80336",
+    "expected_failure": false,
+    "input": "aggregate-software-reordered.json",
+    "name": "aggregate-software-reordered",
+    "witness_bytes": 297808,
+    "witness_sha256": "407d0373585a89a3554cd7e55b2f6da76f450e256a969d9d18f71e7ffb4f3d69"
+  },
+  {
+    "accepted": 0,
+    "expected_commitment": "7a446312e4dbea82426f655d7f5cff953e045062058252464100a2a833cd6f2f",
+    "expected_failure": false,
+    "input": "aggregate-software-proof-truncated.json",
+    "name": "aggregate-software-proof-truncated",
+    "witness_bytes": 297807,
+    "witness_sha256": "dce2c2e8c264f88a82b7dcddfcaf666b81073e6176bf93151545b9a5c7bf6509"
+  },
+  {
+    "accepted": 0,
+    "expected_commitment": "7a446312e4dbea82426f655d7f5cff953e045062058252464100a2a833cd6f2f",
+    "expected_failure": false,
+    "input": "aggregate-software-proof-trailing.json",
+    "name": "aggregate-software-proof-trailing",
+    "witness_bytes": 297809,
+    "witness_sha256": "99c783714f5a98ac37c1dde544dce2dc2d4ca63ee6d7fdc47a336e8a82285fa0"
+  },
+  {
+    "accepted": 0,
+    "expected_commitment": "7a446312e4dbea82426f655d7f5cff953e045062058252464100a2a833cd6f2f",
+    "expected_failure": false,
+    "input": "aggregate-software-wrong-deferred.json",
+    "name": "aggregate-software-wrong-deferred",
+    "witness_bytes": 297808,
+    "witness_sha256": "fa548dee1a1c51811fd421c5a105f0e2245adfd4acef45fc271c8b97d716eebd"
+  },
+  {
+    "accepted": 0,
+    "expected_commitment": "7a446312e4dbea82426f655d7f5cff953e045062058252464100a2a833cd6f2f",
+    "expected_failure": false,
+    "input": "aggregate-software-wrong-deferred-value.json",
+    "name": "aggregate-software-wrong-deferred-value",
+    "witness_bytes": 297808,
+    "witness_sha256": "5952cc17ac476a93f22f85063c8da3e8200440af78f55eeffb3b44fecb7a61c5"
+  },
+  {
+    "accepted": 0,
+    "expected_commitment": "0278fc57ab4624174cb3f86e57057d512b334daf1b72e721fb5f4750853d9d59",
+    "expected_failure": false,
+    "input": "aggregate-software-deleted-claim.json",
+    "name": "aggregate-software-deleted-claim",
+    "witness_bytes": 297744,
+    "witness_sha256": "e8cb3480b012f161e05a2413ff27d00eb703a69aaf7cebe4c0682569e8c2e0e3"
+  },
+  {
+    "accepted": 128,
+    "expected_commitment": "1e2fdbe9b3d0086a60f9a93157ae78720577bfc127cdf65c3d543bbcdaeb3526",
+    "expected_failure": false,
+    "input": "aggregate-native.json",
+    "name": "aggregate-native",
+    "witness_bytes": 297808,
+    "witness_sha256": "eec2b3ab4f75cd97807ac89b35437a3f24fb3b3347ed3467ba5662ba5f206a59"
+  },
+  {
+    "accepted": 0,
+    "expected_commitment": "9676d6fed74d027cea8502eeb3b3cda59616701ade89113da38014012cdc445f",
+    "expected_failure": false,
+    "input": "aggregate-native-wrong-identity.json",
+    "name": "aggregate-native-wrong-identity",
+    "witness_bytes": 297808,
+    "witness_sha256": "32cc26fe7d7ba233ead99f54ec56ca3f7cefbaa3855eec2298900f4556dacb60"
+  },
+  {
+    "accepted": 0,
+    "expected_commitment": "4d897acd44bd16aceaf2ca78b2304a789b3665bd573e46b775854703ca4bdfad",
+    "expected_failure": false,
+    "input": "aggregate-native-wrong-message.json",
+    "name": "aggregate-native-wrong-message",
+    "witness_bytes": 297808,
+    "witness_sha256": "ff9b073699617d0be0b38020f1dd64e76089c92e38c757c7ae0a15a0aecfac36"
+  },
+  {
+    "accepted": 0,
+    "expected_commitment": "7a446312e4dbea82426f655d7f5cff953e045062058252464100a2a833cd6f2f",
+    "expected_failure": false,
+    "input": "aggregate-native-invalid-payload.json",
+    "name": "aggregate-native-invalid-payload",
+    "witness_bytes": 297808,
+    "witness_sha256": "faeb40e2e4b6fa35c8102939d7ce58bd3feab001de0ffb07db4da44cd82cd428"
+  },
+  {
+    "accepted": null,
+    "expected_commitment": null,
+    "expected_failure": true,
+    "input": "aggregate-native-envelope-trailing.json",
+    "name": "aggregate-native-envelope-trailing",
+    "witness_bytes": 297809,
+    "witness_sha256": "bb5e58f44a32dee70371130be027c683ac21f981882aa03cec57f5b7c0990c67"
+  },
+  {
+    "accepted": null,
+    "expected_commitment": null,
+    "expected_failure": true,
+    "input": "aggregate-native-envelope-truncated.json",
+    "name": "aggregate-native-envelope-truncated",
+    "witness_bytes": 297807,
+    "witness_sha256": "69448cd5e260769f7795fb1ef198a10793b6915912d8212082a57f098235c0c6"
+  },
+  {
+    "accepted": null,
+    "expected_commitment": null,
+    "expected_failure": true,
+    "input": "aggregate-native-duplicate.json",
+    "name": "aggregate-native-duplicate",
+    "witness_bytes": 297808,
+    "witness_sha256": "4f66ba811dd63a4a9d7eeed2a805271b87bed145a9b6f379b4138414bf5cf806"
+  },
+  {
+    "accepted": 128,
+    "expected_commitment": "a924303e6fff6cc8b16fc2420f62158df6e7fda868a6de2faa46399df9b80336",
+    "expected_failure": false,
+    "input": "aggregate-native-reordered.json",
+    "name": "aggregate-native-reordered",
+    "witness_bytes": 297808,
+    "witness_sha256": "891798240bec7e134b0cb0ef2df492ae6755318955a9fa208416ee8db445e025"
+  },
+  {
+    "accepted": 0,
+    "expected_commitment": "7a446312e4dbea82426f655d7f5cff953e045062058252464100a2a833cd6f2f",
+    "expected_failure": false,
+    "input": "aggregate-native-proof-truncated.json",
+    "name": "aggregate-native-proof-truncated",
+    "witness_bytes": 297807,
+    "witness_sha256": "11749bf50e77d88618c2438eb51c112cb3851de659b3cf803e3639a842b230ce"
+  },
+  {
+    "accepted": 0,
+    "expected_commitment": "7a446312e4dbea82426f655d7f5cff953e045062058252464100a2a833cd6f2f",
+    "expected_failure": false,
+    "input": "aggregate-native-proof-trailing.json",
+    "name": "aggregate-native-proof-trailing",
+    "witness_bytes": 297809,
+    "witness_sha256": "12f77a915a929034f5fb75e507685ead329eb8108e11f7f4b4fefefd59c30f2b"
+  },
+  {
+    "accepted": 0,
+    "expected_commitment": "7a446312e4dbea82426f655d7f5cff953e045062058252464100a2a833cd6f2f",
+    "expected_failure": false,
+    "input": "aggregate-native-wrong-deferred.json",
+    "name": "aggregate-native-wrong-deferred",
+    "witness_bytes": 297808,
+    "witness_sha256": "e8387e88c0a9e62b9485d0745e1fc5570ba7979ecb4733e813de96d550ce9206"
+  },
+  {
+    "accepted": 0,
+    "expected_commitment": "7a446312e4dbea82426f655d7f5cff953e045062058252464100a2a833cd6f2f",
+    "expected_failure": false,
+    "input": "aggregate-native-wrong-deferred-value.json",
+    "name": "aggregate-native-wrong-deferred-value",
+    "witness_bytes": 297808,
+    "witness_sha256": "1d55fafb5d4866b42c392816504da9850e2547bde8112c5f6f6ef753a8795197"
+  },
+  {
+    "accepted": 0,
+    "expected_commitment": "0278fc57ab4624174cb3f86e57057d512b334daf1b72e721fb5f4750853d9d59",
+    "expected_failure": false,
+    "input": "aggregate-native-deleted-claim.json",
+    "name": "aggregate-native-deleted-claim",
+    "witness_bytes": 297744,
+    "witness_sha256": "5b5bdb39721a757c63e8cab007bc6a88b2921ac154c854e804563028019ba685"
+  },
+  {
+    "expected_commitment": "93baa75133df8722f61f1a93feb0e39f61d73c33e0341a0bdd7f84dc73030c02",
+    "expected_failure": false,
+    "input": "keccakf-diagnostic.json",
+    "name": "keccakf-diagnostic"
+  }
+]

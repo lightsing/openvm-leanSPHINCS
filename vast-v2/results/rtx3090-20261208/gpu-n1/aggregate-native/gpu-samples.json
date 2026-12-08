@@ -1,0 +1,26 @@
+{
+  "command": [
+    "/usr/bin/nvidia-smi",
+    "--id",
+    "GPU-07dc20d6-c50e-dd75-7193-0d86dda98445",
+    "--query-gpu=timestamp,memory.used,utilization.gpu,utilization.memory",
+    "--format=csv,noheader,nounits"
+  ],
+  "interval_s": 1,
+  "samples": 198,
+  "phase": "prove",
+  "peak_sampled_card_memory_mib": 5196,
+  "peak_sampled_gpu_utilization_pct": 100,
+  "csv": {
+    "path": "/root/results/gpu-n1/aggregate-native/gpu-samples.csv",
+    "sha256": "746e36fd874f1c586770f294f15a904ce9d4bcbe3a63f6e784eaa50a3f752237",
+    "bytes": 7489
+  },
+  "fields": [
+    "timestamp",
+    "memory.used",
+    "utilization.gpu",
+    "utilization.memory"
+  ],
+  "errors": []
+}

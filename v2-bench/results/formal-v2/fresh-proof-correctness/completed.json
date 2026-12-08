@@ -1,0 +1,113 @@
+{
+  "all_twelve_guest_checks_passed": true,
+  "references": [
+    {
+      "index": 0,
+      "warmup": true,
+      "mode": "aggregate-software",
+      "proof": "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/results/formal-v2/native/proofs/21b361f9c2fe5b3e50a5cd15b538eb560a531899bcae1c4aa71260debf3cb9e5.proof",
+      "proof_sha256": "21b361f9c2fe5b3e50a5cd15b538eb560a531899bcae1c4aa71260debf3cb9e5",
+      "input": "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/results/formal-v2/native/aggregate-0.json",
+      "input_sha256": "be1d448f38d1534a8934653a3067df744079fe6556ff00e244b26e7c7368d8e5"
+    },
+    {
+      "index": 0,
+      "warmup": true,
+      "mode": "aggregate-native",
+      "proof": "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/results/formal-v2/native/proofs/21b361f9c2fe5b3e50a5cd15b538eb560a531899bcae1c4aa71260debf3cb9e5.proof",
+      "proof_sha256": "21b361f9c2fe5b3e50a5cd15b538eb560a531899bcae1c4aa71260debf3cb9e5",
+      "input": "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/results/formal-v2/native/aggregate-native-0.json",
+      "input_sha256": "8583a775bd86f4819653ee3d29e2e2383c19b9ebc29249f914d4a9c828abfaa4"
+    },
+    {
+      "index": 1,
+      "warmup": false,
+      "mode": "aggregate-software",
+      "proof": "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/results/formal-v2/native/proofs/21b361f9c2fe5b3e50a5cd15b538eb560a531899bcae1c4aa71260debf3cb9e5.proof",
+      "proof_sha256": "21b361f9c2fe5b3e50a5cd15b538eb560a531899bcae1c4aa71260debf3cb9e5",
+      "input": "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/results/formal-v2/native/aggregate-1.json",
+      "input_sha256": "be1d448f38d1534a8934653a3067df744079fe6556ff00e244b26e7c7368d8e5"
+    },
+    {
+      "index": 1,
+      "warmup": false,
+      "mode": "aggregate-native",
+      "proof": "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/results/formal-v2/native/proofs/21b361f9c2fe5b3e50a5cd15b538eb560a531899bcae1c4aa71260debf3cb9e5.proof",
+      "proof_sha256": "21b361f9c2fe5b3e50a5cd15b538eb560a531899bcae1c4aa71260debf3cb9e5",
+      "input": "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/results/formal-v2/native/aggregate-native-1.json",
+      "input_sha256": "8583a775bd86f4819653ee3d29e2e2383c19b9ebc29249f914d4a9c828abfaa4"
+    },
+    {
+      "index": 2,
+      "warmup": false,
+      "mode": "aggregate-software",
+      "proof": "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/results/formal-v2/native/proofs/21b361f9c2fe5b3e50a5cd15b538eb560a531899bcae1c4aa71260debf3cb9e5.proof",
+      "proof_sha256": "21b361f9c2fe5b3e50a5cd15b538eb560a531899bcae1c4aa71260debf3cb9e5",
+      "input": "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/results/formal-v2/native/aggregate-2.json",
+      "input_sha256": "be1d448f38d1534a8934653a3067df744079fe6556ff00e244b26e7c7368d8e5"
+    },
+    {
+      "index": 2,
+      "warmup": false,
+      "mode": "aggregate-native",
+      "proof": "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/results/formal-v2/native/proofs/21b361f9c2fe5b3e50a5cd15b538eb560a531899bcae1c4aa71260debf3cb9e5.proof",
+      "proof_sha256": "21b361f9c2fe5b3e50a5cd15b538eb560a531899bcae1c4aa71260debf3cb9e5",
+      "input": "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/results/formal-v2/native/aggregate-native-2.json",
+      "input_sha256": "8583a775bd86f4819653ee3d29e2e2383c19b9ebc29249f914d4a9c828abfaa4"
+    },
+    {
+      "index": 3,
+      "warmup": false,
+      "mode": "aggregate-software",
+      "proof": "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/results/formal-v2/native/proofs/21b361f9c2fe5b3e50a5cd15b538eb560a531899bcae1c4aa71260debf3cb9e5.proof",
+      "proof_sha256": "21b361f9c2fe5b3e50a5cd15b538eb560a531899bcae1c4aa71260debf3cb9e5",
+      "input": "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/results/formal-v2/native/aggregate-3.json",
+      "input_sha256": "be1d448f38d1534a8934653a3067df744079fe6556ff00e244b26e7c7368d8e5"
+    },
+    {
+      "index": 3,
+      "warmup": false,
+      "mode": "aggregate-native",
+      "proof": "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/results/formal-v2/native/proofs/21b361f9c2fe5b3e50a5cd15b538eb560a531899bcae1c4aa71260debf3cb9e5.proof",
+      "proof_sha256": "21b361f9c2fe5b3e50a5cd15b538eb560a531899bcae1c4aa71260debf3cb9e5",
+      "input": "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/results/formal-v2/native/aggregate-native-3.json",
+      "input_sha256": "8583a775bd86f4819653ee3d29e2e2383c19b9ebc29249f914d4a9c828abfaa4"
+    },
+    {
+      "index": 4,
+      "warmup": false,
+      "mode": "aggregate-software",
+      "proof": "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/results/formal-v2/native/proofs/21b361f9c2fe5b3e50a5cd15b538eb560a531899bcae1c4aa71260debf3cb9e5.proof",
+      "proof_sha256": "21b361f9c2fe5b3e50a5cd15b538eb560a531899bcae1c4aa71260debf3cb9e5",
+      "input": "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/results/formal-v2/native/aggregate-4.json",
+      "input_sha256": "be1d448f38d1534a8934653a3067df744079fe6556ff00e244b26e7c7368d8e5"
+    },
+    {
+      "index": 4,
+      "warmup": false,
+      "mode": "aggregate-native",
+      "proof": "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/results/formal-v2/native/proofs/21b361f9c2fe5b3e50a5cd15b538eb560a531899bcae1c4aa71260debf3cb9e5.proof",
+      "proof_sha256": "21b361f9c2fe5b3e50a5cd15b538eb560a531899bcae1c4aa71260debf3cb9e5",
+      "input": "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/results/formal-v2/native/aggregate-native-4.json",
+      "input_sha256": "8583a775bd86f4819653ee3d29e2e2383c19b9ebc29249f914d4a9c828abfaa4"
+    },
+    {
+      "index": 5,
+      "warmup": false,
+      "mode": "aggregate-software",
+      "proof": "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/results/formal-v2/native/proofs/21b361f9c2fe5b3e50a5cd15b538eb560a531899bcae1c4aa71260debf3cb9e5.proof",
+      "proof_sha256": "21b361f9c2fe5b3e50a5cd15b538eb560a531899bcae1c4aa71260debf3cb9e5",
+      "input": "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/results/formal-v2/native/aggregate-5.json",
+      "input_sha256": "be1d448f38d1534a8934653a3067df744079fe6556ff00e244b26e7c7368d8e5"
+    },
+    {
+      "index": 5,
+      "warmup": false,
+      "mode": "aggregate-native",
+      "proof": "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/results/formal-v2/native/proofs/21b361f9c2fe5b3e50a5cd15b538eb560a531899bcae1c4aa71260debf3cb9e5.proof",
+      "proof_sha256": "21b361f9c2fe5b3e50a5cd15b538eb560a531899bcae1c4aa71260debf3cb9e5",
+      "input": "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/results/formal-v2/native/aggregate-native-5.json",
+      "input_sha256": "8583a775bd86f4819653ee3d29e2e2383c19b9ebc29249f914d4a9c828abfaa4"
+    }
+  ]
+}

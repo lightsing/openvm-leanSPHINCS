@@ -1,0 +1,33 @@
+{
+  "command": [
+    "/Users/hhq/workspace/openvm-leanSPHINCS/target/openvm-v2-inspector-build/release/v2-sdk-inspector",
+    "verify",
+    "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/openvm/app.vk",
+    "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/target/openvm/release/v2-comparison-guest.vmexe",
+    "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/results/freeze-v2/expected-exe.json",
+    "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/results/formal-v2/ecdsa.app.proof",
+    "0298ac763ba3dbd2e0c741b081f4e02710b0682983caa8ab79ab224ca3905fa7",
+    "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/results/formal-v2/ecdsa-bound.json"
+  ],
+  "cwd": "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench",
+  "log": "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/results/formal-v2/ecdsa-bound-verify.log",
+  "exit_code": 0,
+  "process_wall_s": 0.3213603750336915,
+  "process_user_cpu_s": 0.296167,
+  "process_system_cpu_s": 0.010289,
+  "process_max_rss_bytes": 60293120,
+  "log_sha256": "5fdc98ac38d55e1a223270774c4556965e556017840b2c106cea0899c0d73d6b",
+  "resource_source": "wait4 for this independent child process; Darwin bytes, Linux KiB converted",
+  "environment": {
+    "RAYON_NUM_THREADS": "6",
+    "OPENVM_RUST_TOOLCHAIN": "nightly-2026-01-18",
+    "RUSTFLAGS": null,
+    "RUST_LOG": "info",
+    "NO_COLOR": "1",
+    "CARGO_TERM_COLOR": "never"
+  },
+  "reported_internal_spans": [],
+  "instructions": null,
+  "cells": null,
+  "segments_reported": null
+}

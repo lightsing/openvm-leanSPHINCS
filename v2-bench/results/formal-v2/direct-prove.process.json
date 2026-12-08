@@ -1,0 +1,266 @@
+{
+  "command": [
+    "/Users/hhq/workspace/openvm-leanSPHINCS/target/openvm-v2-cli/bin/cargo-openvm",
+    "openvm",
+    "prove",
+    "app",
+    "--manifest-path",
+    "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/guest/Cargo.toml",
+    "--target-dir",
+    "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/target",
+    "--app-pk",
+    "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/openvm/app.pk",
+    "--exe",
+    "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/target/openvm/release/v2-comparison-guest.vmexe",
+    "--config",
+    "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/openvm.toml",
+    "--input",
+    "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/results/formal-v2/inputs128/direct.json",
+    "--segment-max-memory",
+    "2147483648",
+    "--proof",
+    "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/results/formal-v2/direct.app.proof"
+  ],
+  "cwd": "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench",
+  "log": "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/results/formal-v2/direct-prove.log",
+  "exit_code": 0,
+  "process_wall_s": 669.2697106670821,
+  "process_user_cpu_s": 3451.564126,
+  "process_system_cpu_s": 57.905775,
+  "process_max_rss_bytes": 11172937728,
+  "log_sha256": "9369d6fe5acab6d3f937c4a49e0d2f9dc7b4784b9bf157687bdd213c8bdf9049",
+  "resource_source": "wait4 for this independent child process; Darwin bytes, Linux KiB converted",
+  "environment": {
+    "RAYON_NUM_THREADS": "6",
+    "OPENVM_RUST_TOOLCHAIN": "nightly-2026-01-18",
+    "RUSTFLAGS": null,
+    "RUST_LOG": "info",
+    "NO_COLOR": "1",
+    "CARGO_TERM_COLOR": "never"
+  },
+  "reported_internal_spans": [
+    {
+      "span": "app_prove",
+      "seconds": 665.0
+    },
+    {
+      "span": "execute_metered",
+      "seconds": 0.152
+    },
+    {
+      "span": "prove_segment",
+      "seconds": 9.68
+    },
+    {
+      "span": "prove_segment",
+      "seconds": 10.3
+    },
+    {
+      "span": "prove_segment",
+      "seconds": 11.3
+    },
+    {
+      "span": "prove_segment",
+      "seconds": 13.2
+    },
+    {
+      "span": "prove_segment",
+      "seconds": 13.9
+    },
+    {
+      "span": "prove_segment",
+      "seconds": 12.8
+    },
+    {
+      "span": "prove_segment",
+      "seconds": 12.8
+    },
+    {
+      "span": "prove_segment",
+      "seconds": 12.7
+    },
+    {
+      "span": "prove_segment",
+      "seconds": 13.1
+    },
+    {
+      "span": "prove_segment",
+      "seconds": 13.0
+    },
+    {
+      "span": "prove_segment",
+      "seconds": 13.0
+    },
+    {
+      "span": "prove_segment",
+      "seconds": 13.5
+    },
+    {
+      "span": "prove_segment",
+      "seconds": 13.7
+    },
+    {
+      "span": "prove_segment",
+      "seconds": 13.6
+    },
+    {
+      "span": "prove_segment",
+      "seconds": 13.4
+    },
+    {
+      "span": "prove_segment",
+      "seconds": 12.9
+    },
+    {
+      "span": "prove_segment",
+      "seconds": 12.7
+    },
+    {
+      "span": "prove_segment",
+      "seconds": 13.2
+    },
+    {
+      "span": "prove_segment",
+      "seconds": 12.4
+    },
+    {
+      "span": "prove_segment",
+      "seconds": 12.7
+    },
+    {
+      "span": "prove_segment",
+      "seconds": 13.0
+    },
+    {
+      "span": "prove_segment",
+      "seconds": 13.6
+    },
+    {
+      "span": "prove_segment",
+      "seconds": 12.5
+    },
+    {
+      "span": "prove_segment",
+      "seconds": 12.4
+    },
+    {
+      "span": "prove_segment",
+      "seconds": 12.4
+    },
+    {
+      "span": "prove_segment",
+      "seconds": 12.6
+    },
+    {
+      "span": "prove_segment",
+      "seconds": 12.6
+    },
+    {
+      "span": "prove_segment",
+      "seconds": 12.4
+    },
+    {
+      "span": "prove_segment",
+      "seconds": 12.9
+    },
+    {
+      "span": "prove_segment",
+      "seconds": 13.0
+    },
+    {
+      "span": "prove_segment",
+      "seconds": 12.8
+    },
+    {
+      "span": "prove_segment",
+      "seconds": 12.6
+    },
+    {
+      "span": "prove_segment",
+      "seconds": 12.7
+    },
+    {
+      "span": "prove_segment",
+      "seconds": 12.2
+    },
+    {
+      "span": "prove_segment",
+      "seconds": 12.6
+    },
+    {
+      "span": "prove_segment",
+      "seconds": 12.1
+    },
+    {
+      "span": "prove_segment",
+      "seconds": 12.8
+    },
+    {
+      "span": "prove_segment",
+      "seconds": 12.1
+    },
+    {
+      "span": "prove_segment",
+      "seconds": 12.3
+    },
+    {
+      "span": "prove_segment",
+      "seconds": 12.3
+    },
+    {
+      "span": "prove_segment",
+      "seconds": 12.3
+    },
+    {
+      "span": "prove_segment",
+      "seconds": 12.5
+    },
+    {
+      "span": "prove_segment",
+      "seconds": 12.2
+    },
+    {
+      "span": "prove_segment",
+      "seconds": 12.2
+    },
+    {
+      "span": "prove_segment",
+      "seconds": 12.1
+    },
+    {
+      "span": "prove_segment",
+      "seconds": 12.4
+    },
+    {
+      "span": "prove_segment",
+      "seconds": 12.4
+    },
+    {
+      "span": "prove_segment",
+      "seconds": 12.1
+    },
+    {
+      "span": "prove_segment",
+      "seconds": 12.2
+    },
+    {
+      "span": "prove_segment",
+      "seconds": 12.4
+    },
+    {
+      "span": "prove_segment",
+      "seconds": 12.3
+    },
+    {
+      "span": "prove_segment",
+      "seconds": 12.4
+    },
+    {
+      "span": "prove_segment",
+      "seconds": 11.7
+    }
+  ],
+  "instructions": null,
+  "cells": null,
+  "segments_reported": null
+}

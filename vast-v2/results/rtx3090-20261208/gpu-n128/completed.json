@@ -1,0 +1,9 @@
+{
+  "modes": [
+    "aggregate-native",
+    "ecdsa",
+    "direct"
+  ],
+  "all_bound": true,
+  "finished_utc": "2026-12-08T09:39:55.541501+00:00"
+}

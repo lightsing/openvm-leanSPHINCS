@@ -1,0 +1,17 @@
+{
+  "observed_unix": 1796723186.1379251,
+  "before": {
+    "id": 64738834,
+    "actual_status": "running",
+    "dph_total": 0.2827037037037037,
+    "duration": 1781.2001268863678,
+    "start_date": 1796721404.8852272,
+    "inet_down_billed": 797696.0,
+    "inet_down_cost": 0.0078125,
+    "inet_up_billed": 440320.0,
+    "inet_up_cost": 1.3020833333333333e-06,
+    "storage_total_cost": 0.04537037037037036
+  },
+  "destroy_response": "",
+  "returncode": 0
+}

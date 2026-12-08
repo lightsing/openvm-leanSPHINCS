@@ -1,0 +1,10 @@
+{
+  "checked_unix": 1796723220.6069891,
+  "task_instance_id": 64738834,
+  "task_instance_absent": true,
+  "remaining_instance_ids": [],
+  "credit_before_usd": 158.78949002141928,
+  "credit_after_usd": 158.66022378031926,
+  "observed_credit_decrease_usd": 0.1292662411000265,
+  "billing_note": "Observed credit change at cleanup; provider billing may settle later."
+}

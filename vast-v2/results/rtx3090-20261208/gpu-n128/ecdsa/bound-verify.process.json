@@ -1,0 +1,42 @@
+{
+  "command": [
+    "/root/build-inspector/release/v2-sdk-inspector",
+    "verify",
+    "/root/openvm-leanSPHINCS/v2-bench/openvm/app.vk",
+    "/root/openvm-leanSPHINCS/v2-bench/target/openvm/release/v2-comparison-guest.vmexe",
+    "/root/results/gpu-n128/expected-exe.json",
+    "/root/results/gpu-n128/ecdsa/app.proof",
+    "0298ac763ba3dbd2e0c741b081f4e02710b0682983caa8ab79ab224ca3905fa7",
+    "/root/results/gpu-n128/ecdsa/bound.json"
+  ],
+  "cwd": "/root/openvm-leanSPHINCS/v2-bench",
+  "started_utc": "2026-12-08T09:39:13.463153+00:00",
+  "ended_utc": "2026-12-08T09:39:14.002588+00:00",
+  "exit_code": 0,
+  "process_wall_s": 0.5394245400093496,
+  "environment": {
+    "RAYON_NUM_THREADS": "6",
+    "CUDA_VISIBLE_DEVICES": "GPU-07dc20d6-c50e-dd75-7193-0d86dda98445",
+    "CUDA_DEVICE_ORDER": "PCI_BUS_ID",
+    "CUDA_MODULE_LOADING": null,
+    "CUDA_LAUNCH_BLOCKING": null,
+    "OPENVM_RUST_TOOLCHAIN": "nightly-2026-01-18",
+    "RUST_LOG": "info",
+    "RUSTFLAGS": null,
+    "NO_COLOR": "1",
+    "CARGO_TERM_COLOR": "never"
+  },
+  "process_user_cpu_s": 0.511317,
+  "process_system_cpu_s": 0.029074,
+  "process_max_rss_bytes": 39866368,
+  "resource_source": "wait4 for this child; Linux KiB converted to bytes",
+  "error": null,
+  "log": {
+    "path": "/root/results/gpu-n128/ecdsa/bound-verify.log",
+    "sha256": "de9f142be18e450e3bd917a4de563f088119871ed8c244ca0b1826ccc93546bd",
+    "bytes": 56
+  },
+  "spans": [],
+  "app_prove_s": null,
+  "segments_reported": null
+}

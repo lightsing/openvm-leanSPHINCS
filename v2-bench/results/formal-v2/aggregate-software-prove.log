@@ -1,0 +1,10 @@
+[1;32mINFO    [0m trace_commit_cpu [ 2.92s | 0.02% / 100.00% ]
+[1;32mINFO    [0m ┝━ stacked_matrix [ 516µs | 0.02% ]
+[1;32mINFO    [0m ┕━ rs_encode_and_merkle_cpu [ 2.92s | 0.00% / 99.97% ]
+[1;32mINFO    [0m    ┝━ eval_to_coeff_phase [ 81.3ms | 2.79% ]
+[1;32mINFO    [0m    ┝━ transpose_to_rm [ 7.85ms | 0.27% ]
+[1;32mINFO    [0m    ┝━ dft_batch [ 640ms | 21.94% ]
+[1;32mINFO    [0m    ┝━ row_hash [ 1.14s | 39.15% ]
+[1;32mINFO    [0m    ┕━ digest_layers [ 1.05s | 35.82% ]
+[1;32mINFO    [0m memory_to_vec_partition [ 35.5ms | 100.00% ]
+exe commit: 0x007147e33eb317099492587641574f43c6bb5f44600aaa8e5a20ebb18710f24f

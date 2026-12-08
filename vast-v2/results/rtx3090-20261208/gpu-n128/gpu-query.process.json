@@ -1,0 +1,39 @@
+{
+  "command": [
+    "/usr/bin/nvidia-smi",
+    "--id",
+    "0",
+    "--query-gpu=index,uuid,name,pci.bus_id,driver_version,memory.total",
+    "--format=csv,noheader,nounits"
+  ],
+  "cwd": "/root/openvm-leanSPHINCS/v2-bench",
+  "started_utc": "2026-12-08T09:34:24.070776+00:00",
+  "ended_utc": "2026-12-08T09:34:24.102320+00:00",
+  "exit_code": 0,
+  "process_wall_s": 0.03152449429035187,
+  "environment": {
+    "RAYON_NUM_THREADS": "6",
+    "CUDA_VISIBLE_DEVICES": null,
+    "CUDA_DEVICE_ORDER": "PCI_BUS_ID",
+    "CUDA_MODULE_LOADING": null,
+    "CUDA_LAUNCH_BLOCKING": null,
+    "OPENVM_RUST_TOOLCHAIN": "nightly-2026-01-18",
+    "RUST_LOG": "info",
+    "RUSTFLAGS": null,
+    "NO_COLOR": "1",
+    "CARGO_TERM_COLOR": "never"
+  },
+  "process_user_cpu_s": 0.007188,
+  "process_system_cpu_s": 0.018484999999999998,
+  "process_max_rss_bytes": 25243648,
+  "resource_source": "wait4 for this child; Linux KiB converted to bytes",
+  "error": null,
+  "log": {
+    "path": "/root/results/gpu-n128/gpu-query.log",
+    "sha256": "35e7c84e3c3fd8e092f71f816e425e95c33a5d3a8616401dffb970deaefebb58",
+    "bytes": 105
+  },
+  "spans": [],
+  "app_prove_s": null,
+  "segments_reported": null
+}

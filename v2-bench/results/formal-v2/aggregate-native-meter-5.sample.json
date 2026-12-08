@@ -1,0 +1,58 @@
+{
+  "mode": "aggregate-native",
+  "execution": "meter",
+  "warmup": false,
+  "index": 5,
+  "round_order": [
+    "direct",
+    "aggregate-software",
+    "aggregate-native",
+    "ecdsa"
+  ],
+  "input_sha256": "61c16c248f5e5a74d8c8dd6dc456fc1e89a3a75f6957c862a0e93550df5e108c",
+  "process": {
+    "command": [
+      "/Users/hhq/workspace/openvm-leanSPHINCS/target/openvm-v2-cli/bin/cargo-openvm",
+      "openvm",
+      "run",
+      "--manifest-path",
+      "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/guest/Cargo.toml",
+      "--target-dir",
+      "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/target",
+      "--config",
+      "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/openvm.toml",
+      "--exe",
+      "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/target/openvm/release/v2-comparison-guest.vmexe",
+      "--mode",
+      "meter",
+      "--input",
+      "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/results/formal-v2/inputs128/aggregate-native.json"
+    ],
+    "cwd": "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench",
+    "log": "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/results/formal-v2/aggregate-native-meter-5.log",
+    "exit_code": 0,
+    "process_wall_s": 5.47992404201068,
+    "process_user_cpu_s": 18.594026,
+    "process_system_cpu_s": 0.377291,
+    "process_max_rss_bytes": 2881175552,
+    "log_sha256": "49a949a51271338a65cf1b3d2868284ac7ab3eea80f037b7d53257f989b6d915",
+    "resource_source": "wait4 for this independent child process; Darwin bytes, Linux KiB converted",
+    "environment": {
+      "RAYON_NUM_THREADS": "6",
+      "OPENVM_RUST_TOOLCHAIN": "nightly-2026-01-18",
+      "RUSTFLAGS": null,
+      "RUST_LOG": "info",
+      "NO_COLOR": "1",
+      "CARGO_TERM_COLOR": "never"
+    },
+    "reported_internal_spans": [
+      {
+        "span": "execute_metered_cost",
+        "seconds": 1.93
+      }
+    ],
+    "instructions": 550293849,
+    "cells": 21663454751,
+    "segments_reported": null
+  }
+}

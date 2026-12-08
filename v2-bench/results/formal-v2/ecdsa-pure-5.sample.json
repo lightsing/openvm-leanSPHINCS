@@ -1,0 +1,53 @@
+{
+  "mode": "ecdsa",
+  "execution": "pure",
+  "warmup": false,
+  "index": 5,
+  "round_order": [
+    "direct",
+    "aggregate-software",
+    "aggregate-native",
+    "ecdsa"
+  ],
+  "input_sha256": "a690af0eda6fed00c5753a4d682050180195cda7313d886c9694e8efffaaf480",
+  "process": {
+    "command": [
+      "/Users/hhq/workspace/openvm-leanSPHINCS/target/openvm-v2-cli/bin/cargo-openvm",
+      "openvm",
+      "run",
+      "--manifest-path",
+      "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/guest/Cargo.toml",
+      "--target-dir",
+      "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/target",
+      "--config",
+      "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/openvm.toml",
+      "--exe",
+      "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/target/openvm/release/v2-comparison-guest.vmexe",
+      "--mode",
+      "pure",
+      "--input",
+      "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/results/formal-v2/inputs128/ecdsa.json"
+    ],
+    "cwd": "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench",
+    "log": "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/results/formal-v2/ecdsa-pure-5.log",
+    "exit_code": 0,
+    "process_wall_s": 0.5663700420409441,
+    "process_user_cpu_s": 0.526519,
+    "process_system_cpu_s": 0.037028,
+    "process_max_rss_bytes": 392085504,
+    "log_sha256": "8a1153d028f349556303095540107bb364e222aea3a90e531d731e35476d23bc",
+    "resource_source": "wait4 for this independent child process; Darwin bytes, Linux KiB converted",
+    "environment": {
+      "RAYON_NUM_THREADS": "6",
+      "OPENVM_RUST_TOOLCHAIN": "nightly-2026-01-18",
+      "RUSTFLAGS": null,
+      "RUST_LOG": "info",
+      "NO_COLOR": "1",
+      "CARGO_TERM_COLOR": "never"
+    },
+    "reported_internal_spans": [],
+    "instructions": null,
+    "cells": null,
+    "segments_reported": null
+  }
+}

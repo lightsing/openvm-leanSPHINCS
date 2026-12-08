@@ -1,0 +1,30 @@
+{
+  "command": [
+    "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/target/release/native",
+    "steady",
+    "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/fixtures/distinct128.json",
+    "128",
+    "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/results/formal-v2/native"
+  ],
+  "cwd": "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench",
+  "log": "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/results/formal-v2/native-steady.log",
+  "exit_code": 0,
+  "process_wall_s": 4.437099959002808,
+  "process_user_cpu_s": 18.387856,
+  "process_system_cpu_s": 0.43783099999999997,
+  "process_max_rss_bytes": 2113748992,
+  "log_sha256": "836cd0f8e5a396ef029b78fb00f908c5d141c86f26944aaa9fffc5dfb2230919",
+  "resource_source": "wait4 for this independent child process; Darwin bytes, Linux KiB converted",
+  "environment": {
+    "RAYON_NUM_THREADS": "6",
+    "OPENVM_RUST_TOOLCHAIN": "nightly-2026-01-18",
+    "RUSTFLAGS": null,
+    "RUST_LOG": "info",
+    "NO_COLOR": "1",
+    "CARGO_TERM_COLOR": "never"
+  },
+  "reported_internal_spans": [],
+  "instructions": null,
+  "cells": null,
+  "segments_reported": null
+}

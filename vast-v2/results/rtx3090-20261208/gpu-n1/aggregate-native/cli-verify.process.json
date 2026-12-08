@@ -1,0 +1,42 @@
+{
+  "command": [
+    "/root/openvm-cli/bin/cargo-openvm",
+    "openvm",
+    "verify",
+    "app",
+    "--app-vk",
+    "/root/openvm-leanSPHINCS/v2-bench/openvm/app.vk",
+    "--proof",
+    "/root/results/gpu-n1/aggregate-native/app.proof"
+  ],
+  "cwd": "/root/openvm-leanSPHINCS/v2-bench",
+  "started_utc": "2026-12-08T09:33:07.009465+00:00",
+  "ended_utc": "2026-12-08T09:33:27.374469+00:00",
+  "exit_code": 0,
+  "process_wall_s": 20.3649843018502,
+  "environment": {
+    "RAYON_NUM_THREADS": "6",
+    "CUDA_VISIBLE_DEVICES": "GPU-07dc20d6-c50e-dd75-7193-0d86dda98445",
+    "CUDA_DEVICE_ORDER": "PCI_BUS_ID",
+    "CUDA_MODULE_LOADING": null,
+    "CUDA_LAUNCH_BLOCKING": null,
+    "OPENVM_RUST_TOOLCHAIN": "nightly-2026-01-18",
+    "RUST_LOG": "info",
+    "RUSTFLAGS": null,
+    "NO_COLOR": "1",
+    "CARGO_TERM_COLOR": "never"
+  },
+  "process_user_cpu_s": 19.746589,
+  "process_system_cpu_s": 0.640986,
+  "process_max_rss_bytes": 769871872,
+  "resource_source": "wait4 for this child; Linux KiB converted to bytes",
+  "error": null,
+  "log": {
+    "path": "/root/results/gpu-n1/aggregate-native/cli-verify.log",
+    "sha256": "635b96b29668c3a9a10152fc0fdfa5e25f4122ae4eec9308435faa7275bdd784",
+    "bytes": 108
+  },
+  "spans": [],
+  "app_prove_s": null,
+  "segments_reported": null
+}

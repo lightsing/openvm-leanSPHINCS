@@ -1,0 +1,20 @@
+{
+  "instance_id": 64738834,
+  "gpu": "RTX 3090",
+  "budget_usd": 20,
+  "quoted_hourly_usd": 0.2827037037037037,
+  "openvm_rev": "15a7ab6baed03d75050dbef2bbad4b4e98fb8dba",
+  "cuda_arch": "86",
+  "cuda_image": "nvidia/cuda:12.9.1-devel-ubuntu24.04",
+  "toolchain": "nightly-2026-01-18",
+  "cli_features": [
+    "parallel",
+    "metrics",
+    "cuda"
+  ],
+  "cli_no_default_features": true,
+  "cargo_locked": true,
+  "build_jobs": 12,
+  "artifact_transfer_manifest": "transfer-hashes.json",
+  "source_commit": "5343cfab35fe424f7d6f0b4ea9bef06a52c34933"
+}

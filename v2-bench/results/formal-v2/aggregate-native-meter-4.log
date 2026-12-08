@@ -1,0 +1,13 @@
+[1;32mINFO    [0m trace_commit_cpu [ 3.13s | 0.02% / 100.00% ]
+[1;32mINFO    [0m ┝━ stacked_matrix [ 665µs | 0.02% ]
+[1;32mINFO    [0m ┕━ rs_encode_and_merkle_cpu [ 3.13s | 0.00% / 99.96% ]
+[1;32mINFO    [0m    ┝━ eval_to_coeff_phase [ 88.1ms | 2.81% ]
+[1;32mINFO    [0m    ┝━ transpose_to_rm [ 8.69ms | 0.28% ]
+[1;32mINFO    [0m    ┝━ dft_batch [ 650ms | 20.79% ]
+[1;32mINFO    [0m    ┝━ row_hash [ 1.23s | 39.41% ]
+[1;32mINFO    [0m    ┕━ digest_layers [ 1.15s | 36.67% ]
+[1;32mINFO    [0m execute_metered_cost [ 1.85s | 100.00% ]
+[1;32mINFO    [0m ｉ [info]: instructions_executed=550293849
+Execution output: [30, 47, 219, 233, 179, 208, 8, 106, 96, 249, 169, 49, 87, 174, 120, 114, 5, 119, 191, 193, 39, 205, 246, 92, 61, 84, 59, 188, 218, 235, 53, 38]
+Number of instructions executed: 550293849
+Total cost: 21663454751

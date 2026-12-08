@@ -1,0 +1,7 @@
+rustc 1.94.0-nightly (fe98ddcfc 2026-01-17)
+binary: rustc
+commit-hash: fe98ddcfcfb6f185dbf4adeaf439d8a756da0273
+commit-date: 2026-01-17
+host: x86_64-unknown-linux-gnu
+release: 1.94.0-nightly
+LLVM version: 21.1.8

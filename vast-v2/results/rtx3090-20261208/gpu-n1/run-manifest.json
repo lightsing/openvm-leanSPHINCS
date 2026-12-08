@@ -1,0 +1,162 @@
+{
+  "schema": "openvm-v2-vast-app-run/v1",
+  "created_utc": "2026-12-08T09:29:22.358563+00:00",
+  "n": 1,
+  "modes": [
+    "aggregate-native"
+  ],
+  "outer_samples_per_mode": 1,
+  "freeze": {
+    "path": "/root/openvm-leanSPHINCS/v2-bench/results/freeze-v2/frozen.json",
+    "sha256": "7d0a56c8a2a84f22e886767e8a6413b9141d39fd329d79f2ea0b6b92232470fd",
+    "bytes": 108727
+  },
+  "freeze_sha256_pin": "7d0a56c8a2a84f22e886767e8a6413b9141d39fd329d79f2ea0b6b92232470fd",
+  "expected_cases": {
+    "path": "/root/openvm-leanSPHINCS/v2-bench/results/preflight/inputs1/cases.json",
+    "sha256": "24ea55b76008837d12926562a3575df892f41d278c644042ed9a46a90584f379",
+    "bytes": 14068
+  },
+  "openvm_rev": "15a7ab6baed03d75050dbef2bbad4b4e98fb8dba",
+  "leanvm_rev": "b813e6792f81be77b6b6bef8baae539a0426fe48",
+  "cli_version": "cargo-openvm v2.0.0 (15a7ab6) [cuda]",
+  "app_security": "upstream v2 default app_params_with_100_bits_security(MAX_APP_LOG_STACKED_HEIGHT)",
+  "inner_security_bits": 125,
+  "log_inv_rate": 1,
+  "provenance": {
+    "original_artifacts": {
+      "app_pk": {
+        "path": "/root/openvm-leanSPHINCS/v2-bench/openvm/app.pk",
+        "sha256": "56a609b14339129f1c8b193a64734123875d4b58f058ec2f3b347a16310e73f9",
+        "bytes": 445707,
+        "source_key": "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/openvm/app.pk",
+        "source_sha256": "56a609b14339129f1c8b193a64734123875d4b58f058ec2f3b347a16310e73f9"
+      },
+      "app_vk": {
+        "path": "/root/openvm-leanSPHINCS/v2-bench/openvm/app.vk",
+        "sha256": "0e1797556255146f2fee32a3949b661e98ec63d9d62b2e7fa5140183f48faef5",
+        "bytes": 443669,
+        "source_key": "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/openvm/app.vk",
+        "source_sha256": "0e1797556255146f2fee32a3949b661e98ec63d9d62b2e7fa5140183f48faef5"
+      },
+      "exe": {
+        "path": "/root/openvm-leanSPHINCS/v2-bench/target/openvm/release/v2-comparison-guest.vmexe",
+        "sha256": "20a84dc2e6b58c9afa1fbc09a91c36c81e7fd211715b9189e064a13d3a6b5b79",
+        "bytes": 35860137,
+        "source_key": "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/target/openvm/release/v2-comparison-guest.vmexe",
+        "source_sha256": "20a84dc2e6b58c9afa1fbc09a91c36c81e7fd211715b9189e064a13d3a6b5b79"
+      },
+      "config": {
+        "path": "/root/openvm-leanSPHINCS/v2-bench/openvm.toml",
+        "sha256": "ba4fed82913b7863dd4d4af28cc2a7ae7a7150e42ba2e2bab7e3a93a8f56b6fb",
+        "bytes": 731,
+        "source_key": "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/openvm.toml",
+        "source_sha256": "ba4fed82913b7863dd4d4af28cc2a7ae7a7150e42ba2e2bab7e3a93a8f56b6fb"
+      },
+      "guest_manifest": {
+        "path": "/root/openvm-leanSPHINCS/v2-bench/guest/Cargo.toml",
+        "sha256": "bd88a4d1170ff8c02e3fd197c10ffb2dcf65093e08e222244d457139b90776c4",
+        "bytes": 775,
+        "source_key": "sources:v2-bench/guest/Cargo.toml",
+        "source_sha256": "bd88a4d1170ff8c02e3fd197c10ffb2dcf65093e08e222244d457139b90776c4"
+      },
+      "original_expected_exe": {
+        "path": "/root/openvm-leanSPHINCS/v2-bench/results/freeze-v2/expected-exe.json",
+        "sha256": "2dd139810f69600c89284b7ff55eb252dd2b5a7c85363125f87b9f12219b1e50",
+        "bytes": 3935,
+        "source_key": "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/results/freeze-v2/expected-exe.json",
+        "source_sha256": "2dd139810f69600c89284b7ff55eb252dd2b5a7c85363125f87b9f12219b1e50"
+      }
+    },
+    "cli": {
+      "path": "/root/openvm-cli/bin/cargo-openvm",
+      "sha256": "069b4edc10df3531f34dc052a414e852371a8ed81d64c26db3f562c464667064",
+      "bytes": 54399648
+    },
+    "inspector": {
+      "path": "/root/build-inspector/release/v2-sdk-inspector",
+      "sha256": "ce4bbcd9b2dcf497547bbcdd5abc7f09399f0e94dd9cb7885e4df1309e3dee18",
+      "bytes": 13528840
+    },
+    "runner": {
+      "path": "/root/openvm-leanSPHINCS/vast-v2/run_remote.py",
+      "sha256": "7af44ae006d5d6bffc808e5eba98b68319872f236c516b2d337321abe33274d6",
+      "bytes": 22751
+    },
+    "inputs": {
+      "aggregate-native": {
+        "path": "/root/openvm-leanSPHINCS/v2-bench/results/preflight/inputs1/aggregate-native.json",
+        "sha256": "f10f7ae5bd2142485085b44e2e622372f1335f91e467da520560bcaa0809c91f",
+        "bytes": 472626,
+        "case_name": "aggregate-native",
+        "case_witness_sha256": "0ffe2a612e31377c9130f2a62c10c42e3f6f7c3b9f3dd234688f53fd169f6765",
+        "expected_public_values": "9fd57da500a2d0f328eda7b430071806b1931f9e5f64ccc948651a4d99036f9d"
+      }
+    }
+  },
+  "performance": {
+    "threads": 6,
+    "segment_max_memory_bytes": 2147483648,
+    "gpu_sample_interval_s": 1,
+    "target_dir": "/root/openvm-leanSPHINCS/v2-bench/target",
+    "environment": {
+      "RAYON_NUM_THREADS": "6",
+      "CUDA_VISIBLE_DEVICES": "GPU-07dc20d6-c50e-dd75-7193-0d86dda98445",
+      "CUDA_DEVICE_ORDER": "PCI_BUS_ID",
+      "CUDA_MODULE_LOADING": null,
+      "CUDA_LAUNCH_BLOCKING": null,
+      "OPENVM_RUST_TOOLCHAIN": "nightly-2026-01-18",
+      "RUST_LOG": "info",
+      "RUSTFLAGS": null,
+      "NO_COLOR": "1",
+      "CARGO_TERM_COLOR": "never"
+    }
+  },
+  "hardware": {
+    "os": "Linux-6.8.0-139-generic-x86_64-with-glibc2.39",
+    "arch": "x86_64",
+    "logical_cpu_count": 28,
+    "cpu_affinity": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+    ],
+    "gpu": {
+      "index": "0",
+      "uuid": "GPU-07dc20d6-c50e-dd75-7193-0d86dda98445",
+      "name": "NVIDIA GeForce RTX 3090",
+      "pci.bus_id": "00000000:02:00.0",
+      "driver_version": "595.99.02",
+      "memory.total": "24576"
+    },
+    "cpu_model": "Intel(R) Xeon(R) CPU E5-2690 v4 @ 2.60GHz",
+    "host_memory_kib": "65745188",
+    "cgroup_v2_memory_max": "64628981760",
+    "cgroup_v2_cpu_max": "2687999 100000"
+  }
+}

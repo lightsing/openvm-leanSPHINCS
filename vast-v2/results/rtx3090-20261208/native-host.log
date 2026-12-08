@@ -1,0 +1,6 @@
+batch 128 index 0 warmup=true aggregate=1.696945535s verify=0.024181778s proof=289600 bytes
+batch 128 index 1 warmup=false aggregate=1.653479076s verify=0.032391589s proof=289600 bytes
+batch 128 index 2 warmup=false aggregate=1.655849045s verify=0.024254570s proof=289600 bytes
+batch 128 index 3 warmup=false aggregate=1.569159920s verify=0.024286756s proof=289600 bytes
+batch 128 index 4 warmup=false aggregate=1.559622469s verify=0.024330609s proof=289600 bytes
+batch 128 index 5 warmup=false aggregate=1.572438489s verify=0.025508411s proof=289600 bytes

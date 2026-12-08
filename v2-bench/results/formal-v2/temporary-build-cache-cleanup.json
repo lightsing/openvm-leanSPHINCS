@@ -1,0 +1,8 @@
+{
+  "utc": "2026-12-08T08:54:47.490347+00:00",
+  "removed": "/Users/hhq/workspace/openvm-leanSPHINCS/target/openvm-v2-build",
+  "kind": "This task's disposable isolated CLI compilation cache after installation",
+  "retained": "Installed frozen CLI binary, inspector, guest/host artifacts and all sources/results",
+  "frozen_cli_hash_verified_before_after": true,
+  "purpose": "Recover disk headroom while unrelated builds consume storage"
+}

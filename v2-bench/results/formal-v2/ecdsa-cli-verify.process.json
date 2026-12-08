@@ -1,0 +1,33 @@
+{
+  "command": [
+    "/Users/hhq/workspace/openvm-leanSPHINCS/target/openvm-v2-cli/bin/cargo-openvm",
+    "openvm",
+    "verify",
+    "app",
+    "--app-vk",
+    "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/openvm/app.vk",
+    "--proof",
+    "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/results/formal-v2/ecdsa.app.proof"
+  ],
+  "cwd": "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench",
+  "log": "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/results/formal-v2/ecdsa-cli-verify.log",
+  "exit_code": 0,
+  "process_wall_s": 0.22062933293636888,
+  "process_user_cpu_s": 0.215304,
+  "process_system_cpu_s": 0.004523999999999999,
+  "process_max_rss_bytes": 31358976,
+  "log_sha256": "b5aeec66bb888d45bd6d70ff6c1ac7264d57336ca4b47aed42891c607a73e5da",
+  "resource_source": "wait4 for this independent child process; Darwin bytes, Linux KiB converted",
+  "environment": {
+    "RAYON_NUM_THREADS": "6",
+    "OPENVM_RUST_TOOLCHAIN": "nightly-2026-01-18",
+    "RUSTFLAGS": null,
+    "RUST_LOG": "info",
+    "NO_COLOR": "1",
+    "CARGO_TERM_COLOR": "never"
+  },
+  "reported_internal_spans": [],
+  "instructions": null,
+  "cells": null,
+  "segments_reported": null
+}

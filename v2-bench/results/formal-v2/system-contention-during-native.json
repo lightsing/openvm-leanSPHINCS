@@ -1,0 +1,11 @@
+{
+  "captured_utc": "2026-12-08T08:49:36.462025+00:00",
+  "phase": "aggregate-native outer proof",
+  "columns": "pid elapsed percent_cpu rss_KiB command_binary_path",
+  "observed_processes": [
+    "41590       05:02 567.4 10809856 /Users/hhq/workspace/openvm-leanSPHINCS/target/openvm-v2-cli/bin/cargo-openvm",
+    "45159       01:00   0.0  79728 /Users/hhq/.rustup/toolchains/nightly-2026-03-17-aarch64-apple-darwin/bin/cargo",
+    "47489       00:16  99.1 610272 /Users/hhq/.rustup/toolchains/nightly-2026-03-17-aarch64-apple-darwin/bin/rustc"
+  ],
+  "limitation": "Unrelated Rust compilation observed concurrently after launch. Shared-machine wall time includes resource contention; this snapshot cannot quantify its per-mode impact. No other workloads were stopped."
+}

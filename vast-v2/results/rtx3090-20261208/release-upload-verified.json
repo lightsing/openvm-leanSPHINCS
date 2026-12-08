@@ -1,0 +1,8 @@
+{
+  "release_tag": "vast-v2-rtx3090-128-20261208",
+  "asset_name": "openvm-v2-results.tar.gz",
+  "asset_size": 412986127,
+  "github_digest": "sha256:35f975ebdf9447fb99e9b585f8145d804a1185ac55cc3219dd8267ee1a017073",
+  "state": "uploaded",
+  "digest_matches_downloaded_archive": true
+}

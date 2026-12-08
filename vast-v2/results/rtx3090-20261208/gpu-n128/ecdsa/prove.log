@@ -1,0 +1,511 @@
+[1;32mINFO    [0m transport_pk_to_device [ 333ms | 100.00% ]
+[1;32mINFO    [0m prover.commit [ 66.8ms | 0.00% / 100.00% ] phase: "prover"
+[1;32mINFO    [0m ┕━ stacked_commit [ 66.8ms | 0.04% / 100.00% ]
+[1;32mINFO    [0m    ┝━ ｉ [info]: GPU mem: used=+0 B, current=20.9 MiB, peak=20.9 MiB, in pool=12.0 MiB (prover.stacked_commit:before stacked_commit)
+[1;32mINFO    [0m    ┝━ ｉ [info]: stacked_matrix_dimensions | height: 16777216 | width: 1
+[1;32mINFO    [0m    ┝━ rs_code_matrix [ 6.51ms | 9.73% ]
+[1;32mINFO    [0m    │  ┕━ ｉ [info]: GPU mem: used=+128.0 MiB, current=148.9 MiB, peak=148.9 MiB, in pool=140.0 MiB (prover.rs_code_matrix)
+[1;32mINFO    [0m    ┝━ merkle_tree [ 60.3ms | 90.22% ]
+[1;32mINFO    [0m    │  ┕━ ｉ [info]: GPU mem: used=-32 B, current=148.9 MiB, peak=212.9 MiB, in pool=204.0 MiB (prover.merkle_tree)
+[1;32mINFO    [0m    ┕━ ｉ [info]: GPU mem: used=+128.0 MiB, current=148.9 MiB, peak=212.9 MiB, in pool=204.0 MiB (prover.stacked_commit)
+[1;32mINFO    [0m memory_to_vec_partition [ 114ms | 100.00% ]
+exe commit: 0x007147e33eb317099492587641574f43c6bb5f44600aaa8e5a20ebb18710f24f
+[1;32mINFO    [0m app_prove [ 5.69s | 5.54% / 100.00% ] group: "app_proof"
+[1;32mINFO    [0m ┝━ execute_metered [ 200ms | 3.52% ]
+[1;32mINFO    [0m │  ┝━ ｉ [info]: overshoot: instret    1105000 | total memory (2.0 GiB) > max (2.0 GiB) | main (513.7 MiB) | interaction (1.5 GiB)
+[1;32mINFO    [0m │  ┝━ ｉ [info]: Segment   0 | instret          0 |  1104000 instructions | 1.9 GiB memory (494.0 MiB, 1.4 GiB) |   29120674 interactions |   524288 max height (VmAirWrapper<Rv32BaseAluAdapterAir, BaseAluCoreAir<4, 8>) | 69.80% memory util
+[1;32mINFO    [0m │  ┝━ ｉ [info]: overshoot: instret    2237000 | total memory (2.1 GiB) > max (2.0 GiB) | main (539.2 MiB) | interaction (1.5 GiB)
+[1;32mINFO    [0m │  ┝━ ｉ [info]: Segment   1 | instret    1104000 |  1132000 instructions | 2.0 GiB memory (464.2 MiB, 1.5 GiB) |   33732038 interactions |   524288 max height (VmAirWrapper<Rv32BaseAluAdapterAir, BaseAluCoreAir<4, 8>) | 74.28% memory util
+[1;32mINFO    [0m │  ┝━ ｉ [info]: overshoot: instret    3386000 | total memory (2.1 GiB) > max (2.0 GiB) | main (539.2 MiB) | interaction (1.5 GiB)
+[1;32mINFO    [0m │  ┝━ ｉ [info]: Segment   2 | instret    2236000 |  1149000 instructions | 2.0 GiB memory (464.2 MiB, 1.5 GiB) |   34118519 interactions |   524288 max height (VmAirWrapper<Rv32BaseAluAdapterAir, BaseAluCoreAir<4, 8>) | 75.06% memory util
+[1;32mINFO    [0m │  ┕━ ｉ [info]: Segment   3 | instret    3385000 |     1060 instructions | 90.1 MiB memory (30.0 MiB, 44.2 MiB) |    1086240 interactions |   524288 max height (RangeTupleCheckerAir<2>) | 75.82% memory util [TERMINATED]
+[1;32mINFO    [0m ┝━ ｉ [info]: instructions_executed=3386060
+[1;32mINFO    [0m ┝━ prove_segment [ 1.53s | 0.00% / 26.91% ] segment: 0
+[1;32mINFO    [0m │  ┕━ total_proof [ 1.53s | 0.00% / 26.91% ]
+[1;32mINFO    [0m │     ┝━ vm.transport_init_memory [ 262ms | 0.00% / 4.61% ]
+[1;32mINFO    [0m │     │  ┕━ set_initial_memory [ 262ms | 4.61% ]
+[1;32mINFO    [0m │     │     ┕━ ｉ [info]: GPU mem: used=+4.5 GiB, current=4.6 GiB, peak=4.6 GiB, in pool=4.6 GiB (set initial memory)
+[1;32mINFO    [0m │     ┝━ execute_preflight [ 107ms | 1.84% / 1.88% ]
+[1;32mINFO    [0m │     │  ┝━ ｉ [info]: instructions_executed=1104000
+[1;32mINFO    [0m │     │  ┕━ memory_finalize [ 2.14ms | 0.04% ]
+[1;32mINFO    [0m │     ┝━ trace_gen [ 737ms | 0.19% / 12.95% ]
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 380ms | 6.67% ] air: "VmAirWrapper<Rv32VecHeapAdapterAir<1, 16, 16, 4, 4>, FieldExpressionCoreAir>"
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 224ms | 3.95% ] air: "VmAirWrapper<Rv32VecHeapAdapterAir<2, 16, 16, 4, 4>, FieldExpressionCoreAir>"
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 458µs | 0.01% ] air: "VmAirWrapper<Rv32IsEqualModAdapterAir<2, 8, 4, 32>, ModularIsEqualCoreAir<32, 4, 8>"
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 2.10ms | 0.04% ] air: "VmAirWrapper<Rv32VecHeapAdapterAir<2, 8, 8, 4, 4>, FieldExpressionCoreAir>"
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 516µs | 0.01% ] air: "VmAirWrapper<Rv32VecHeapAdapterAir<2, 8, 8, 4, 4>, FieldExpressionCoreAir>"
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 37.1ms | 0.65% ] air: "VmAirWrapper<Rv32IsEqualModAdapterAir<2, 8, 4, 32>, ModularIsEqualCoreAir<32, 4, 8>"
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 1.68ms | 0.03% ] air: "VmAirWrapper<Rv32VecHeapAdapterAir<2, 8, 8, 4, 4>, FieldExpressionCoreAir>"
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 796µs | 0.01% ] air: "VmAirWrapper<Rv32VecHeapAdapterAir<2, 8, 8, 4, 4>, FieldExpressionCoreAir>"
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 1.30ms | 0.02% / 0.02% ] air: "VmAirWrapper<Rv32MultAdapterAir, DivRemCoreAir<4, 8>"
+[1;32mINFO    [0m │     │  │  ┕━ trace_gen.h2d_records [ 18.3µs | 0.00% ]
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 145µs | 0.00% / 0.00% ] air: "VmAirWrapper<Rv32MultAdapterAir, MultiplicationCoreAir<4, 8>"
+[1;32mINFO    [0m │     │  │  ┕━ trace_gen.h2d_records [ 22.6µs | 0.00% ]
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 1.43ms | 0.03% ] air: "KeccakfOpAir"
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 833µs | 0.01% ] air: "XorinVmAir"
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 236µs | 0.00% / 0.00% ] air: "Rv32HintStoreAir"
+[1;32mINFO    [0m │     │  │  ┕━ trace_gen.h2d_records [ 40.7µs | 0.00% ]
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 177µs | 0.00% / 0.00% ] air: "VmAirWrapper<Rv32RdWriteAdapterAir, Rv32AuipcCoreAir>"
+[1;32mINFO    [0m │     │  │  ┕━ trace_gen.h2d_records [ 74.3µs | 0.00% ]
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 294µs | 0.00% / 0.01% ] air: "VmAirWrapper<Rv32JalrAdapterAir, Rv32JalrCoreAir>"
+[1;32mINFO    [0m │     │  │  ┕━ trace_gen.h2d_records [ 175µs | 0.00% ]
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 227µs | 0.00% / 0.00% ] air: "VmAirWrapper<Rv32CondRdWriteAdapterAir, Rv32JalLuiCoreAir>"
+[1;32mINFO    [0m │     │  │  ┕━ trace_gen.h2d_records [ 113µs | 0.00% ]
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 433µs | 0.00% / 0.01% ] air: "VmAirWrapper<Rv32BranchAdapterAir, BranchLessThanCoreAir<4, 8>"
+[1;32mINFO    [0m │     │  │  ┕━ trace_gen.h2d_records [ 315µs | 0.01% ]
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 1.19ms | 0.00% / 0.02% ] air: "VmAirWrapper<Rv32BranchAdapterAir, BranchEqualCoreAir<4>"
+[1;32mINFO    [0m │     │  │  ┕━ trace_gen.h2d_records [ 1.06ms | 0.02% ]
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 404µs | 0.00% / 0.01% ] air: "VmAirWrapper<Rv32LoadStoreAdapterAir, LoadSignExtendCoreAir<4, 8>"
+[1;32mINFO    [0m │     │  │  ┕━ trace_gen.h2d_records [ 264µs | 0.00% ]
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 6.76ms | 0.05% / 0.12% ] air: "VmAirWrapper<Rv32LoadStoreAdapterAir, LoadStoreCoreAir<4>"
+[1;32mINFO    [0m │     │  │  ┕━ trace_gen.h2d_records [ 4.06ms | 0.07% ]
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 874µs | 0.00% / 0.02% ] air: "VmAirWrapper<Rv32BaseAluAdapterAir, ShiftCoreAir<4, 8>"
+[1;32mINFO    [0m │     │  │  ┕━ trace_gen.h2d_records [ 677µs | 0.01% ]
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 353µs | 0.00% / 0.01% ] air: "VmAirWrapper<Rv32BaseAluAdapterAir, LessThanCoreAir<4, 8>"
+[1;32mINFO    [0m │     │  │  ┕━ trace_gen.h2d_records [ 209µs | 0.00% ]
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 6.15ms | 0.04% / 0.11% ] air: "VmAirWrapper<Rv32BaseAluAdapterAir, BaseAluCoreAir<4, 8>"
+[1;32mINFO    [0m │     │  │  ┕━ trace_gen.h2d_records [ 3.89ms | 0.07% ]
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 83.9µs | 0.00% ] air: "PhantomAir"
+[1;32mINFO    [0m │     │  ┕━ system_trace_gen [ 57.8ms | 0.92% / 1.02% ]
+[1;32mINFO    [0m │     │     ┕━ generate_proving_ctxs [ 5.41ms | 0.10% ]
+[1;32mINFO    [0m │     │        ┝━ ｉ [info]: GPU mem: used=+8.0 MiB, current=4.7 GiB, peak=4.7 GiB, in pool=4.6 GiB (generate mem proving ctxs:merkle update)
+[1;32mINFO    [0m │     │        ┝━ ｉ [info]: GPU mem: used=+11.8 MiB, current=4.7 GiB, peak=4.7 GiB, in pool=4.6 GiB (generate mem proving ctxs:boundary tracegen)
+[1;32mINFO    [0m │     │        ┝━ ｉ [info]: GPU mem: used=+15.8 MiB, current=4.7 GiB, peak=4.7 GiB, in pool=4.6 GiB (generate mem proving ctxs:dropping merkle tree)
+[1;32mINFO    [0m │     │        ┕━ ｉ [info]: GPU mem: used=-4.5 GiB, current=165.7 MiB, peak=4.7 GiB, in pool=4.6 GiB (generate mem proving ctxs)
+[1;32mINFO    [0m │     ┕━ stark_prove_excluding_trace [ 425ms | 0.00% / 7.48% ] phase: "prover"
+[1;32mINFO    [0m │        ┝━ ｉ [info]:  | num_airs_present: 33
+[1;32mINFO    [0m │        ┝━ prover.main_trace_commit [ 72.5ms | 0.00% / 1.27% ] phase: "prover"
+[1;32mINFO    [0m │        │  ┝━ prover.commit [ 72.5ms | 0.00% / 1.27% ] phase: "prover"
+[1;32mINFO    [0m │        │  │  ┕━ stacked_commit [ 72.5ms | 0.00% / 1.27% ]
+[1;32mINFO    [0m │        │  │     ┝━ ｉ [info]: GPU mem: used=+0 B, current=512.7 MiB, peak=4.7 GiB, in pool=4.6 GiB (prover.stacked_commit:before stacked_commit)
+[1;32mINFO    [0m │        │  │     ┝━ ｉ [info]: stacked_matrix_dimensions | height: 16777216 | width: 6
+[1;32mINFO    [0m │        │  │     ┝━ rs_code_matrix [ 1.28ms | 0.02% ]
+[1;32mINFO    [0m │        │  │     │  ┕━ ｉ [info]: GPU mem: used=+768.0 MiB, current=1.3 GiB, peak=1.3 GiB, in pool=4.6 GiB (prover.rs_code_matrix)
+[1;32mINFO    [0m │        │  │     ┝━ merkle_tree [ 71.0ms | 1.25% ]
+[1;32mINFO    [0m │        │  │     │  ┕━ ｉ [info]: GPU mem: used=-640.0 MiB, current=640.7 MiB, peak=1.3 GiB, in pool=4.6 GiB (prover.merkle_tree)
+[1;32mINFO    [0m │        │  │     ┕━ ｉ [info]: GPU mem: used=+128.0 MiB, current=640.7 MiB, peak=1.3 GiB, in pool=4.6 GiB (prover.stacked_commit)
+[1;32mINFO    [0m │        │  ┝━ ｉ [info]: total_trace_cells = 94_015_431 (excluding preprocessed)
+[1;32mINFO    [0m │        │  ┝━ ｉ [info]: preprocessed_trace_cells = 0
+[1;32mINFO    [0m │        │  ┕━ ｉ [info]: main_trace_cells = 94_015_431
+[1;32mINFO    [0m │        ┝━ prover.rap_constraints [ 225ms | 0.00% / 3.95% ] phase: "prover"
+[1;32mINFO    [0m │        │  ┝━ prove_zerocheck_and_logup_gpu [ 225ms | 0.00% / 3.95% ]
+[1;32mINFO    [0m │        │  │  ┝━ prover.rap_constraints.logup_gkr [ 76.6ms | 0.02% / 1.35% ] phase: "prover"
+[1;32mINFO    [0m │        │  │  │  ┝━ ｉ [info]:  | n_global: 22 | n_logup: 22
+[1;32mINFO    [0m │        │  │  │  ┝━ prover.rap_constraints.logup_gkr.input_evals [ 836µs | 0.01% ]
+[1;32mINFO    [0m │        │  │  │  ┕━ fractional_sumcheck_gpu [ 74.7ms | 1.31% ]
+[1;32mINFO    [0m │        │  │  │     ┝━ ｉ [info]: GPU mem: used=+1.2 GiB, current=1.8 GiB, peak=1.9 GiB, in pool=4.6 GiB (prover.logup_zerocheck_prover:fractional_sumcheck_gkr: after building segment tree)
+[1;32mINFO    [0m │        │  │  │     ┕━ ｉ [info]: GPU mem: used=+1.3 GiB, current=2.0 GiB, peak=2.0 GiB, in pool=4.6 GiB (prover.logup_zerocheck_prover:after_fractional_sumcheck_gkr)
+[1;32mINFO    [0m │        │  │  ┝━ prover.rap_constraints.round0 [ 107ms | 0.02% / 1.88% ] phase: "prover"
+[1;32mINFO    [0m │        │  │  │  ┝━ prover.rap_constraints.ple_round0 [ 105ms | 1.85% ]
+[1;32mINFO    [0m │        │  │  │  ┕━ s'_0 -> s_0 cpu interpolations [ 775µs | 0.01% ]
+[1;32mINFO    [0m │        │  │  ┕━ prover.rap_constraints.mle_rounds [ 41.0ms | 0.32% / 0.72% ] phase: "prover"
+[1;32mINFO    [0m │        │  │     ┝━ LogupZerocheck::sumcheck_polys_batch_eval [ 7.29ms | 0.13% ] round: 1
+[1;32mINFO    [0m │        │  │     ┝━ LogupZerocheck::sumcheck_polys_batch_eval [ 4.26ms | 0.07% ] round: 2
+[1;32mINFO    [0m │        │  │     ┝━ LogupZerocheck::sumcheck_polys_batch_eval [ 2.79ms | 0.05% ] round: 3
+[1;32mINFO    [0m │        │  │     ┝━ LogupZerocheck::sumcheck_polys_batch_eval [ 1.91ms | 0.03% ] round: 4
+[1;32mINFO    [0m │        │  │     ┝━ LogupZerocheck::sumcheck_polys_batch_eval [ 1.44ms | 0.03% ] round: 5
+[1;32mINFO    [0m │        │  │     ┝━ LogupZerocheck::sumcheck_polys_batch_eval [ 890µs | 0.02% ] round: 6
+[1;32mINFO    [0m │        │  │     ┝━ LogupZerocheck::sumcheck_polys_batch_eval [ 720µs | 0.01% ] round: 7
+[1;32mINFO    [0m │        │  │     ┝━ LogupZerocheck::sumcheck_polys_batch_eval [ 700µs | 0.01% ] round: 8
+[1;32mINFO    [0m │        │  │     ┝━ LogupZerocheck::sumcheck_polys_batch_eval [ 549µs | 0.01% ] round: 9
+[1;32mINFO    [0m │        │  │     ┝━ LogupZerocheck::sumcheck_polys_batch_eval [ 569µs | 0.01% ] round: 10
+[1;32mINFO    [0m │        │  │     ┝━ LogupZerocheck::sumcheck_polys_batch_eval [ 499µs | 0.01% ] round: 11
+[1;32mINFO    [0m │        │  │     ┝━ LogupZerocheck::sumcheck_polys_batch_eval [ 419µs | 0.01% ] round: 12
+[1;32mINFO    [0m │        │  │     ┝━ LogupZerocheck::sumcheck_polys_batch_eval [ 333µs | 0.01% ] round: 13
+[1;32mINFO    [0m │        │  │     ┝━ LogupZerocheck::sumcheck_polys_batch_eval [ 212µs | 0.00% ] round: 14
+[1;32mINFO    [0m │        │  │     ┝━ LogupZerocheck::sumcheck_polys_batch_eval [ 271µs | 0.00% ] round: 15
+[1;32mINFO    [0m │        │  │     ┕━ ｉ [info]: GPU mem: used=+0 B, current=640.7 MiB, peak=974.5 MiB, in pool=4.6 GiB (prover.logup_zerocheck_prover)
+[1;32mINFO    [0m │        │  ┕━ ｉ [info]: GPU mem: used=+72 B, current=640.7 MiB, peak=974.5 MiB, in pool=4.6 GiB (prover.rap_constraints)
+[1;32mINFO    [0m │        ┕━ prover.openings [ 128ms | 0.00% / 2.26% ] phase: "prover"
+[1;32mINFO    [0m │           ┝━ prover.openings.stacked_reduction [ 22.5ms | 0.00% / 0.40% ] phase: "prover"
+[1;32mINFO    [0m │           │  ┝━ prover.openings.stacked_reduction.round0 [ 6.01ms | 0.11% ] phase: "prover"
+[1;32mINFO    [0m │           │  │  ┕━ ｉ [info]: GPU mem: used=+63.5 MiB, current=704.2 MiB, peak=710.2 MiB, in pool=4.6 GiB (prover.stacked_reduction_new:stacked_reduction_sumcheck round 0)
+[1;32mINFO    [0m │           │  ┝━ prover.openings.stacked_reduction.mle_rounds [ 16.4ms | 0.29% ] phase: "prover"
+[1;32mINFO    [0m │           │  ┕━ ｉ [info]: GPU mem: used=+0 B, current=640.7 MiB, peak=873.2 MiB, in pool=4.6 GiB (prover.stacked_reduction_new)
+[1;32mINFO    [0m │           ┝━ prover.openings.whir [ 106ms | 0.84% / 1.86% ] phase: "prover"
+[1;32mINFO    [0m │           │  ┝━ ｉ [info]: GPU mem: used=+512.0 MiB, current=1.1 GiB, peak=1.1 GiB, in pool=4.6 GiB (prover.prove_whir_opening:before_whir_rounds)
+[1;32mINFO    [0m │           │  ┝━ merkle_tree [ 31.1ms | 0.55% ]
+[1;32mINFO    [0m │           │  │  ┕━ ｉ [info]: GPU mem: used=+64.0 MiB, current=1009.7 MiB, peak=1.4 GiB, in pool=4.6 GiB (prover.merkle_tree)
+[1;32mINFO    [0m │           │  ┝━ rs_code_matrix [ 799µs | 0.01% ]
+[1;32mINFO    [0m │           │  │  ┕━ ｉ [info]: GPU mem: used=+768.0 MiB, current=1.7 GiB, peak=1.7 GiB, in pool=4.6 GiB (prover.rs_code_matrix)
+[1;32mINFO    [0m │           │  ┝━ rs_code_matrix [ 62.5µs | 0.00% ]
+[1;32mINFO    [0m │           │  │  ┕━ ｉ [info]: GPU mem: used=+128.0 MiB, current=1.5 GiB, peak=1.5 GiB, in pool=4.6 GiB (prover.rs_code_matrix)
+[1;32mINFO    [0m │           │  ┝━ batch_open_rows [ 161µs | 0.00% / 0.00% ]
+[1;32mINFO    [0m │           │  │  ┝━ opened_rows_d2h [ 37.3µs | 0.00% ]
+[1;32mINFO    [0m │           │  │  ┕━ opened_rows_d2h [ 19.8µs | 0.00% ]
+[1;32mINFO    [0m │           │  ┝━ ｉ [info]: GPU mem: used=+775.0 MiB, current=1.4 GiB, peak=1.5 GiB, in pool=4.6 GiB (prover.prove_whir_opening:after_initial_whir_round)
+[1;32mINFO    [0m │           │  ┝━ merkle_tree [ 16.9ms | 0.30% ]
+[1;32mINFO    [0m │           │  │  ┕━ ｉ [info]: GPU mem: used=+32.0 MiB, current=634.7 MiB, peak=1.5 GiB, in pool=4.6 GiB (prover.merkle_tree)
+[1;32mINFO    [0m │           │  ┝━ batch_open_rows [ 54.2µs | 0.00% / 0.00% ]
+[1;32mINFO    [0m │           │  │  ┕━ opened_rows_d2h [ 22.1µs | 0.00% ]
+[1;32mINFO    [0m │           │  ┝━ merkle_tree [ 9.03ms | 0.16% ]
+[1;32mINFO    [0m │           │  │  ┕━ ｉ [info]: GPU mem: used=+16.0 MiB, current=391.9 MiB, peak=1.5 GiB, in pool=4.6 GiB (prover.merkle_tree)
+[1;32mINFO    [0m │           │  ┝━ batch_open_rows [ 60.3µs | 0.00% / 0.00% ]
+[1;32mINFO    [0m │           │  │  ┕━ opened_rows_d2h [ 23.1µs | 0.00% ]
+[1;32mINFO    [0m │           │  ┝━ batch_open_rows [ 51.8µs | 0.00% / 0.00% ]
+[1;32mINFO    [0m │           │  │  ┕━ opened_rows_d2h [ 22.7µs | 0.00% ]
+[1;32mINFO    [0m │           │  ┕━ ｉ [info]: GPU mem: used=-490.0 MiB, current=150.7 MiB, peak=1.5 GiB, in pool=4.6 GiB (prover.prove_whir_opening)
+[1;32mINFO    [0m │           ┕━ ｉ [info]: GPU mem: used=-490.0 MiB, current=150.7 MiB, peak=150.7 MiB, in pool=4.6 GiB (prover.openings)
+[1;32mINFO    [0m ┝━ prove_segment [ 1.62s | 0.00% / 28.55% ] segment: 1
+[1;32mINFO    [0m │  ┕━ total_proof [ 1.62s | 0.00% / 28.55% ]
+[1;32mINFO    [0m │     ┝━ vm.transport_init_memory [ 44.7ms | 0.00% / 0.79% ]
+[1;32mINFO    [0m │     │  ┕━ set_initial_memory [ 44.7ms | 0.79% ]
+[1;32mINFO    [0m │     │     ┕━ ｉ [info]: GPU mem: used=+4.5 GiB, current=4.6 GiB, peak=4.6 GiB, in pool=4.6 GiB (set initial memory)
+[1;32mINFO    [0m │     ┝━ execute_preflight [ 174ms | 3.02% / 3.06% ]
+[1;32mINFO    [0m │     │  ┝━ ｉ [info]: instructions_executed=1132000
+[1;32mINFO    [0m │     │  ┕━ memory_finalize [ 1.86ms | 0.03% ]
+[1;32mINFO    [0m │     ┝━ trace_gen [ 968ms | 0.27% / 17.02% ]
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 623ms | 10.96% ] air: "VmAirWrapper<Rv32VecHeapAdapterAir<1, 16, 16, 4, 4>, FieldExpressionCoreAir>"
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 263ms | 4.63% ] air: "VmAirWrapper<Rv32VecHeapAdapterAir<2, 16, 16, 4, 4>, FieldExpressionCoreAir>"
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 489µs | 0.01% ] air: "VmAirWrapper<Rv32IsEqualModAdapterAir<2, 8, 4, 32>, ModularIsEqualCoreAir<32, 4, 8>"
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 2.69ms | 0.05% ] air: "VmAirWrapper<Rv32VecHeapAdapterAir<2, 8, 8, 4, 4>, FieldExpressionCoreAir>"
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 431µs | 0.01% ] air: "VmAirWrapper<Rv32VecHeapAdapterAir<2, 8, 8, 4, 4>, FieldExpressionCoreAir>"
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 39.6ms | 0.70% ] air: "VmAirWrapper<Rv32IsEqualModAdapterAir<2, 8, 4, 32>, ModularIsEqualCoreAir<32, 4, 8>"
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 1.86ms | 0.03% ] air: "VmAirWrapper<Rv32VecHeapAdapterAir<2, 8, 8, 4, 4>, FieldExpressionCoreAir>"
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 872µs | 0.02% ] air: "VmAirWrapper<Rv32VecHeapAdapterAir<2, 8, 8, 4, 4>, FieldExpressionCoreAir>"
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 73.1µs | 0.00% / 0.00% ] air: "VmAirWrapper<Rv32MultAdapterAir, MultiplicationCoreAir<4, 8>"
+[1;32mINFO    [0m │     │  │  ┕━ trace_gen.h2d_records [ 19.0µs | 0.00% ]
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 41.9µs | 0.00% ] air: "KeccakfOpAir"
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 55.1µs | 0.00% ] air: "XorinVmAir"
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 56.9µs | 0.00% / 0.00% ] air: "Rv32HintStoreAir"
+[1;32mINFO    [0m │     │  │  ┕━ trace_gen.h2d_records [ 13.6µs | 0.00% ]
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 113µs | 0.00% / 0.00% ] air: "VmAirWrapper<Rv32RdWriteAdapterAir, Rv32AuipcCoreAir>"
+[1;32mINFO    [0m │     │  │  ┕━ trace_gen.h2d_records [ 81.8µs | 0.00% ]
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 397µs | 0.00% / 0.01% ] air: "VmAirWrapper<Rv32JalrAdapterAir, Rv32JalrCoreAir>"
+[1;32mINFO    [0m │     │  │  ┕━ trace_gen.h2d_records [ 372µs | 0.01% ]
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 181µs | 0.00% / 0.00% ] air: "VmAirWrapper<Rv32CondRdWriteAdapterAir, Rv32JalLuiCoreAir>"
+[1;32mINFO    [0m │     │  │  ┕━ trace_gen.h2d_records [ 156µs | 0.00% ]
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 301µs | 0.00% / 0.01% ] air: "VmAirWrapper<Rv32BranchAdapterAir, BranchLessThanCoreAir<4, 8>"
+[1;32mINFO    [0m │     │  │  ┕━ trace_gen.h2d_records [ 276µs | 0.00% ]
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 939µs | 0.00% / 0.02% ] air: "VmAirWrapper<Rv32BranchAdapterAir, BranchEqualCoreAir<4>"
+[1;32mINFO    [0m │     │  │  ┕━ trace_gen.h2d_records [ 898µs | 0.02% ]
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 383µs | 0.00% / 0.01% ] air: "VmAirWrapper<Rv32LoadStoreAdapterAir, LoadSignExtendCoreAir<4, 8>"
+[1;32mINFO    [0m │     │  │  ┕━ trace_gen.h2d_records [ 354µs | 0.01% ]
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 6.71ms | 0.05% / 0.12% ] air: "VmAirWrapper<Rv32LoadStoreAdapterAir, LoadStoreCoreAir<4>"
+[1;32mINFO    [0m │     │  │  ┕━ trace_gen.h2d_records [ 4.11ms | 0.07% ]
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 987µs | 0.00% / 0.02% ] air: "VmAirWrapper<Rv32BaseAluAdapterAir, ShiftCoreAir<4, 8>"
+[1;32mINFO    [0m │     │  │  ┕━ trace_gen.h2d_records [ 935µs | 0.02% ]
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 275µs | 0.00% / 0.00% ] air: "VmAirWrapper<Rv32BaseAluAdapterAir, LessThanCoreAir<4, 8>"
+[1;32mINFO    [0m │     │  │  ┕━ trace_gen.h2d_records [ 241µs | 0.00% ]
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 5.88ms | 0.04% / 0.10% ] air: "VmAirWrapper<Rv32BaseAluAdapterAir, BaseAluCoreAir<4, 8>"
+[1;32mINFO    [0m │     │  │  ┕━ trace_gen.h2d_records [ 3.72ms | 0.07% ]
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 41.9µs | 0.00% ] air: "PhantomAir"
+[1;32mINFO    [0m │     │  ┕━ system_trace_gen [ 4.00ms | 0.01% / 0.07% ]
+[1;32mINFO    [0m │     │     ┕━ generate_proving_ctxs [ 3.55ms | 0.06% ]
+[1;32mINFO    [0m │     │        ┝━ ｉ [info]: GPU mem: used=+6.1 MiB, current=4.7 GiB, peak=4.7 GiB, in pool=4.6 GiB (generate mem proving ctxs:merkle update)
+[1;32mINFO    [0m │     │        ┝━ ｉ [info]: GPU mem: used=+10.0 MiB, current=4.7 GiB, peak=4.7 GiB, in pool=4.6 GiB (generate mem proving ctxs:boundary tracegen)
+[1;32mINFO    [0m │     │        ┝━ ｉ [info]: GPU mem: used=+14.0 MiB, current=4.7 GiB, peak=4.7 GiB, in pool=4.6 GiB (generate mem proving ctxs:dropping merkle tree)
+[1;32mINFO    [0m │     │        ┕━ ｉ [info]: GPU mem: used=-4.5 GiB, current=165.7 MiB, peak=4.7 GiB, in pool=4.6 GiB (generate mem proving ctxs)
+[1;32mINFO    [0m │     ┕━ stark_prove_excluding_trace [ 437ms | 0.00% / 7.68% ] phase: "prover"
+[1;32mINFO    [0m │        ┝━ ｉ [info]:  | num_airs_present: 32
+[1;32mINFO    [0m │        ┝━ prover.main_trace_commit [ 78.2ms | 0.00% / 1.37% ] phase: "prover"
+[1;32mINFO    [0m │        │  ┝━ prover.commit [ 78.1ms | 0.00% / 1.37% ] phase: "prover"
+[1;32mINFO    [0m │        │  │  ┕━ stacked_commit [ 78.1ms | 0.00% / 1.37% ]
+[1;32mINFO    [0m │        │  │     ┝━ ｉ [info]: GPU mem: used=+0 B, current=560.6 MiB, peak=4.7 GiB, in pool=4.6 GiB (prover.stacked_commit:before stacked_commit)
+[1;32mINFO    [0m │        │  │     ┝━ ｉ [info]: stacked_matrix_dimensions | height: 16777216 | width: 7
+[1;32mINFO    [0m │        │  │     ┝━ rs_code_matrix [ 1.02ms | 0.02% ]
+[1;32mINFO    [0m │        │  │     │  ┕━ ｉ [info]: GPU mem: used=+896.0 MiB, current=1.4 GiB, peak=1.4 GiB, in pool=4.6 GiB (prover.rs_code_matrix)
+[1;32mINFO    [0m │        │  │     ┝━ merkle_tree [ 76.9ms | 1.35% ]
+[1;32mINFO    [0m │        │  │     │  ┕━ ｉ [info]: GPU mem: used=-768.0 MiB, current=688.6 MiB, peak=1.5 GiB, in pool=4.6 GiB (prover.merkle_tree)
+[1;32mINFO    [0m │        │  │     ┕━ ｉ [info]: GPU mem: used=+128.0 MiB, current=688.6 MiB, peak=1.5 GiB, in pool=4.6 GiB (prover.stacked_commit)
+[1;32mINFO    [0m │        │  ┝━ ｉ [info]: total_trace_cells = 105_873_292 (excluding preprocessed)
+[1;32mINFO    [0m │        │  ┝━ ｉ [info]: preprocessed_trace_cells = 0
+[1;32mINFO    [0m │        │  ┕━ ｉ [info]: main_trace_cells = 105_873_292
+[1;32mINFO    [0m │        ┝━ prover.rap_constraints [ 229ms | 0.00% / 4.03% ] phase: "prover"
+[1;32mINFO    [0m │        │  ┝━ prove_zerocheck_and_logup_gpu [ 229ms | 0.00% / 4.03% ]
+[1;32mINFO    [0m │        │  │  ┝━ prover.rap_constraints.logup_gkr [ 77.6ms | 0.02% / 1.36% ] phase: "prover"
+[1;32mINFO    [0m │        │  │  │  ┝━ ｉ [info]:  | n_global: 22 | n_logup: 22
+[1;32mINFO    [0m │        │  │  │  ┝━ prover.rap_constraints.logup_gkr.input_evals [ 733µs | 0.01% ]
+[1;32mINFO    [0m │        │  │  │  ┕━ fractional_sumcheck_gpu [ 75.6ms | 1.33% ]
+[1;32mINFO    [0m │        │  │  │     ┝━ ｉ [info]: GPU mem: used=+1.4 GiB, current=2.0 GiB, peak=2.1 GiB, in pool=4.6 GiB (prover.logup_zerocheck_prover:fractional_sumcheck_gkr: after building segment tree)
+[1;32mINFO    [0m │        │  │  │     ┕━ ｉ [info]: GPU mem: used=+1.5 GiB, current=2.2 GiB, peak=2.2 GiB, in pool=4.6 GiB (prover.logup_zerocheck_prover:after_fractional_sumcheck_gkr)
+[1;32mINFO    [0m │        │  │  ┝━ prover.rap_constraints.round0 [ 109ms | 0.01% / 1.91% ] phase: "prover"
+[1;32mINFO    [0m │        │  │  │  ┝━ prover.rap_constraints.ple_round0 [ 107ms | 1.89% ]
+[1;32mINFO    [0m │        │  │  │  ┕━ s'_0 -> s_0 cpu interpolations [ 786µs | 0.01% ]
+[1;32mINFO    [0m │        │  │  ┕━ prover.rap_constraints.mle_rounds [ 43.0ms | 0.32% / 0.75% ] phase: "prover"
+[1;32mINFO    [0m │        │  │     ┝━ LogupZerocheck::sumcheck_polys_batch_eval [ 8.09ms | 0.14% ] round: 1
+[1;32mINFO    [0m │        │  │     ┝━ LogupZerocheck::sumcheck_polys_batch_eval [ 4.71ms | 0.08% ] round: 2
+[1;32mINFO    [0m │        │  │     ┝━ LogupZerocheck::sumcheck_polys_batch_eval [ 3.02ms | 0.05% ] round: 3
+[1;32mINFO    [0m │        │  │     ┝━ LogupZerocheck::sumcheck_polys_batch_eval [ 2.04ms | 0.04% ] round: 4
+[1;32mINFO    [0m │        │  │     ┝━ LogupZerocheck::sumcheck_polys_batch_eval [ 1.51ms | 0.03% ] round: 5
+[1;32mINFO    [0m │        │  │     ┝━ LogupZerocheck::sumcheck_polys_batch_eval [ 1.02ms | 0.02% ] round: 6
+[1;32mINFO    [0m │        │  │     ┝━ LogupZerocheck::sumcheck_polys_batch_eval [ 721µs | 0.01% ] round: 7
+[1;32mINFO    [0m │        │  │     ┝━ LogupZerocheck::sumcheck_polys_batch_eval [ 620µs | 0.01% ] round: 8
+[1;32mINFO    [0m │        │  │     ┝━ LogupZerocheck::sumcheck_polys_batch_eval [ 642µs | 0.01% ] round: 9
+[1;32mINFO    [0m │        │  │     ┝━ LogupZerocheck::sumcheck_polys_batch_eval [ 594µs | 0.01% ] round: 10
+[1;32mINFO    [0m │        │  │     ┝━ LogupZerocheck::sumcheck_polys_batch_eval [ 546µs | 0.01% ] round: 11
+[1;32mINFO    [0m │        │  │     ┝━ LogupZerocheck::sumcheck_polys_batch_eval [ 447µs | 0.01% ] round: 12
+[1;32mINFO    [0m │        │  │     ┝━ LogupZerocheck::sumcheck_polys_batch_eval [ 363µs | 0.01% ] round: 13
+[1;32mINFO    [0m │        │  │     ┝━ LogupZerocheck::sumcheck_polys_batch_eval [ 313µs | 0.01% ] round: 14
+[1;32mINFO    [0m │        │  │     ┝━ LogupZerocheck::sumcheck_polys_batch_eval [ 281µs | 0.00% ] round: 15
+[1;32mINFO    [0m │        │  │     ┕━ ｉ [info]: GPU mem: used=+0 B, current=688.6 MiB, peak=1.0 GiB, in pool=4.6 GiB (prover.logup_zerocheck_prover)
+[1;32mINFO    [0m │        │  ┕━ ｉ [info]: GPU mem: used=+72 B, current=688.6 MiB, peak=1.0 GiB, in pool=4.6 GiB (prover.rap_constraints)
+[1;32mINFO    [0m │        ┕━ prover.openings [ 129ms | 0.00% / 2.27% ] phase: "prover"
+[1;32mINFO    [0m │           ┝━ prover.openings.stacked_reduction [ 22.9ms | 0.00% / 0.40% ] phase: "prover"
+[1;32mINFO    [0m │           │  ┝━ prover.openings.stacked_reduction.round0 [ 6.45ms | 0.11% ] phase: "prover"
+[1;32mINFO    [0m │           │  │  ┕━ ｉ [info]: GPU mem: used=+63.5 MiB, current=752.1 MiB, peak=758.1 MiB, in pool=4.6 GiB (prover.stacked_reduction_new:stacked_reduction_sumcheck round 0)
+[1;32mINFO    [0m │           │  ┝━ prover.openings.stacked_reduction.mle_rounds [ 16.4ms | 0.29% ] phase: "prover"
+[1;32mINFO    [0m │           │  ┕━ ｉ [info]: GPU mem: used=+0 B, current=688.6 MiB, peak=945.1 MiB, in pool=4.6 GiB (prover.stacked_reduction_new)
+[1;32mINFO    [0m │           ┝━ prover.openings.whir [ 106ms | 0.86% / 1.87% ] phase: "prover"
+[1;32mINFO    [0m │           │  ┝━ ｉ [info]: GPU mem: used=+512.0 MiB, current=1.2 GiB, peak=1.2 GiB, in pool=4.6 GiB (prover.prove_whir_opening:before_whir_rounds)
+[1;32mINFO    [0m │           │  ┝━ merkle_tree [ 30.5ms | 0.54% ]
+[1;32mINFO    [0m │           │  │  ┕━ ｉ [info]: GPU mem: used=+64.0 MiB, current=1.0 GiB, peak=1.4 GiB, in pool=4.6 GiB (prover.merkle_tree)
+[1;32mINFO    [0m │           │  ┝━ rs_code_matrix [ 458µs | 0.01% ]
+[1;32mINFO    [0m │           │  │  ┕━ ｉ [info]: GPU mem: used=+896.0 MiB, current=1.9 GiB, peak=1.9 GiB, in pool=4.6 GiB (prover.rs_code_matrix)
+[1;32mINFO    [0m │           │  ┝━ rs_code_matrix [ 59.6µs | 0.00% ]
+[1;32mINFO    [0m │           │  │  ┕━ ｉ [info]: GPU mem: used=+128.0 MiB, current=1.6 GiB, peak=1.6 GiB, in pool=4.6 GiB (prover.rs_code_matrix)
+[1;32mINFO    [0m │           │  ┝━ batch_open_rows [ 146µs | 0.00% / 0.00% ]
+[1;32mINFO    [0m │           │  │  ┝━ opened_rows_d2h [ 38.5µs | 0.00% ]
+[1;32mINFO    [0m │           │  │  ┕━ opened_rows_d2h [ 19.0µs | 0.00% ]
+[1;32mINFO    [0m │           │  ┝━ ｉ [info]: GPU mem: used=+855.1 MiB, current=1.5 GiB, peak=1.6 GiB, in pool=4.6 GiB (prover.prove_whir_opening:after_initial_whir_round)
+[1;32mINFO    [0m │           │  ┝━ merkle_tree [ 17.4ms | 0.31% ]
+[1;32mINFO    [0m │           │  │  ┕━ ｉ [info]: GPU mem: used=+32.0 MiB, current=634.7 MiB, peak=1.6 GiB, in pool=4.6 GiB (prover.merkle_tree)
+[1;32mINFO    [0m │           │  ┝━ batch_open_rows [ 58.8µs | 0.00% / 0.00% ]
+[1;32mINFO    [0m │           │  │  ┕━ opened_rows_d2h [ 28.0µs | 0.00% ]
+[1;32mINFO    [0m │           │  ┝━ merkle_tree [ 8.90ms | 0.16% ]
+[1;32mINFO    [0m │           │  │  ┕━ ｉ [info]: GPU mem: used=+16.0 MiB, current=391.9 MiB, peak=1.6 GiB, in pool=4.6 GiB (prover.merkle_tree)
+[1;32mINFO    [0m │           │  ┝━ batch_open_rows [ 52.3µs | 0.00% / 0.00% ]
+[1;32mINFO    [0m │           │  │  ┕━ opened_rows_d2h [ 21.4µs | 0.00% ]
+[1;32mINFO    [0m │           │  ┝━ batch_open_rows [ 57.4µs | 0.00% / 0.00% ]
+[1;32mINFO    [0m │           │  │  ┕━ opened_rows_d2h [ 27.2µs | 0.00% ]
+[1;32mINFO    [0m │           │  ┕━ ｉ [info]: GPU mem: used=-537.9 MiB, current=150.7 MiB, peak=1.6 GiB, in pool=4.6 GiB (prover.prove_whir_opening)
+[1;32mINFO    [0m │           ┕━ ｉ [info]: GPU mem: used=-537.9 MiB, current=150.7 MiB, peak=150.7 MiB, in pool=4.6 GiB (prover.openings)
+[1;32mINFO    [0m ┝━ prove_segment [ 1.59s | 0.00% / 27.94% ] segment: 2
+[1;32mINFO    [0m │  ┕━ total_proof [ 1.59s | 0.00% / 27.94% ]
+[1;32mINFO    [0m │     ┝━ vm.transport_init_memory [ 44.9ms | 0.00% / 0.79% ]
+[1;32mINFO    [0m │     │  ┕━ set_initial_memory [ 44.9ms | 0.79% ]
+[1;32mINFO    [0m │     │     ┕━ ｉ [info]: GPU mem: used=+4.5 GiB, current=4.6 GiB, peak=4.6 GiB, in pool=4.6 GiB (set initial memory)
+[1;32mINFO    [0m │     ┝━ execute_preflight [ 144ms | 2.51% / 2.53% ]
+[1;32mINFO    [0m │     │  ┝━ ｉ [info]: instructions_executed=1149000
+[1;32mINFO    [0m │     │  ┕━ memory_finalize [ 1.40ms | 0.02% ]
+[1;32mINFO    [0m │     ┝━ trace_gen [ 964ms | 0.25% / 16.94% ]
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 617ms | 10.84% ] air: "VmAirWrapper<Rv32VecHeapAdapterAir<1, 16, 16, 4, 4>, FieldExpressionCoreAir>"
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 261ms | 4.59% ] air: "VmAirWrapper<Rv32VecHeapAdapterAir<2, 16, 16, 4, 4>, FieldExpressionCoreAir>"
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 594µs | 0.01% ] air: "VmAirWrapper<Rv32IsEqualModAdapterAir<2, 8, 4, 32>, ModularIsEqualCoreAir<32, 4, 8>"
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 2.73ms | 0.05% ] air: "VmAirWrapper<Rv32VecHeapAdapterAir<2, 8, 8, 4, 4>, FieldExpressionCoreAir>"
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 522µs | 0.01% ] air: "VmAirWrapper<Rv32VecHeapAdapterAir<2, 8, 8, 4, 4>, FieldExpressionCoreAir>"
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 40.0ms | 0.70% ] air: "VmAirWrapper<Rv32IsEqualModAdapterAir<2, 8, 4, 32>, ModularIsEqualCoreAir<32, 4, 8>"
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 1.79ms | 0.03% ] air: "VmAirWrapper<Rv32VecHeapAdapterAir<2, 8, 8, 4, 4>, FieldExpressionCoreAir>"
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 838µs | 0.01% ] air: "VmAirWrapper<Rv32VecHeapAdapterAir<2, 8, 8, 4, 4>, FieldExpressionCoreAir>"
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 73.6µs | 0.00% / 0.00% ] air: "VmAirWrapper<Rv32MultAdapterAir, MultiplicationCoreAir<4, 8>"
+[1;32mINFO    [0m │     │  │  ┕━ trace_gen.h2d_records [ 20.5µs | 0.00% ]
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 52.7µs | 0.00% ] air: "KeccakfOpAir"
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 54.8µs | 0.00% ] air: "XorinVmAir"
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 56.3µs | 0.00% / 0.00% ] air: "Rv32HintStoreAir"
+[1;32mINFO    [0m │     │  │  ┕━ trace_gen.h2d_records [ 12.9µs | 0.00% ]
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 95.4µs | 0.00% / 0.00% ] air: "VmAirWrapper<Rv32RdWriteAdapterAir, Rv32AuipcCoreAir>"
+[1;32mINFO    [0m │     │  │  ┕━ trace_gen.h2d_records [ 67.5µs | 0.00% ]
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 425µs | 0.00% / 0.01% ] air: "VmAirWrapper<Rv32JalrAdapterAir, Rv32JalrCoreAir>"
+[1;32mINFO    [0m │     │  │  ┕━ trace_gen.h2d_records [ 398µs | 0.01% ]
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 184µs | 0.00% / 0.00% ] air: "VmAirWrapper<Rv32CondRdWriteAdapterAir, Rv32JalLuiCoreAir>"
+[1;32mINFO    [0m │     │  │  ┕━ trace_gen.h2d_records [ 160µs | 0.00% ]
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 307µs | 0.00% / 0.01% ] air: "VmAirWrapper<Rv32BranchAdapterAir, BranchLessThanCoreAir<4, 8>"
+[1;32mINFO    [0m │     │  │  ┕━ trace_gen.h2d_records [ 282µs | 0.00% ]
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 959µs | 0.00% / 0.02% ] air: "VmAirWrapper<Rv32BranchAdapterAir, BranchEqualCoreAir<4>"
+[1;32mINFO    [0m │     │  │  ┕━ trace_gen.h2d_records [ 919µs | 0.02% ]
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 401µs | 0.00% / 0.01% ] air: "VmAirWrapper<Rv32LoadStoreAdapterAir, LoadSignExtendCoreAir<4, 8>"
+[1;32mINFO    [0m │     │  │  ┕━ trace_gen.h2d_records [ 372µs | 0.01% ]
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 7.59ms | 0.06% / 0.13% ] air: "VmAirWrapper<Rv32LoadStoreAdapterAir, LoadStoreCoreAir<4>"
+[1;32mINFO    [0m │     │  │  ┕━ trace_gen.h2d_records [ 4.19ms | 0.07% ]
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 1.01ms | 0.00% / 0.02% ] air: "VmAirWrapper<Rv32BaseAluAdapterAir, ShiftCoreAir<4, 8>"
+[1;32mINFO    [0m │     │  │  ┕━ trace_gen.h2d_records [ 967µs | 0.02% ]
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 292µs | 0.00% / 0.01% ] air: "VmAirWrapper<Rv32BaseAluAdapterAir, LessThanCoreAir<4, 8>"
+[1;32mINFO    [0m │     │  │  ┕━ trace_gen.h2d_records [ 259µs | 0.00% ]
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 6.45ms | 0.05% / 0.11% ] air: "VmAirWrapper<Rv32BaseAluAdapterAir, BaseAluCoreAir<4, 8>"
+[1;32mINFO    [0m │     │  │  ┕━ trace_gen.h2d_records [ 3.76ms | 0.07% ]
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 40.5µs | 0.00% ] air: "PhantomAir"
+[1;32mINFO    [0m │     │  ┕━ system_trace_gen [ 6.94ms | 0.06% / 0.12% ]
+[1;32mINFO    [0m │     │     ┕━ generate_proving_ctxs [ 3.63ms | 0.06% ]
+[1;32mINFO    [0m │     │        ┝━ ｉ [info]: GPU mem: used=+6.1 MiB, current=4.7 GiB, peak=4.7 GiB, in pool=4.6 GiB (generate mem proving ctxs:merkle update)
+[1;32mINFO    [0m │     │        ┝━ ｉ [info]: GPU mem: used=+10.0 MiB, current=4.7 GiB, peak=4.7 GiB, in pool=4.6 GiB (generate mem proving ctxs:boundary tracegen)
+[1;32mINFO    [0m │     │        ┝━ ｉ [info]: GPU mem: used=+14.0 MiB, current=4.7 GiB, peak=4.7 GiB, in pool=4.6 GiB (generate mem proving ctxs:dropping merkle tree)
+[1;32mINFO    [0m │     │        ┕━ ｉ [info]: GPU mem: used=-4.5 GiB, current=165.7 MiB, peak=4.7 GiB, in pool=4.6 GiB (generate mem proving ctxs)
+[1;32mINFO    [0m │     ┕━ stark_prove_excluding_trace [ 437ms | 0.00% / 7.68% ] phase: "prover"
+[1;32mINFO    [0m │        ┝━ ｉ [info]:  | num_airs_present: 32
+[1;32mINFO    [0m │        ┝━ prover.main_trace_commit [ 77.2ms | 0.00% / 1.36% ] phase: "prover"
+[1;32mINFO    [0m │        │  ┝━ prover.commit [ 77.1ms | 0.00% / 1.36% ] phase: "prover"
+[1;32mINFO    [0m │        │  │  ┕━ stacked_commit [ 77.1ms | 0.00% / 1.36% ]
+[1;32mINFO    [0m │        │  │     ┝━ ｉ [info]: GPU mem: used=+0 B, current=560.6 MiB, peak=4.7 GiB, in pool=4.6 GiB (prover.stacked_commit:before stacked_commit)
+[1;32mINFO    [0m │        │  │     ┝━ ｉ [info]: stacked_matrix_dimensions | height: 16777216 | width: 7
+[1;32mINFO    [0m │        │  │     ┝━ rs_code_matrix [ 1.02ms | 0.02% ]
+[1;32mINFO    [0m │        │  │     │  ┕━ ｉ [info]: GPU mem: used=+896.0 MiB, current=1.4 GiB, peak=1.4 GiB, in pool=4.6 GiB (prover.rs_code_matrix)
+[1;32mINFO    [0m │        │  │     ┝━ merkle_tree [ 75.9ms | 1.33% ]
+[1;32mINFO    [0m │        │  │     │  ┕━ ｉ [info]: GPU mem: used=-768.0 MiB, current=688.6 MiB, peak=1.5 GiB, in pool=4.6 GiB (prover.merkle_tree)
+[1;32mINFO    [0m │        │  │     ┕━ ｉ [info]: GPU mem: used=+128.0 MiB, current=688.6 MiB, peak=1.5 GiB, in pool=4.6 GiB (prover.stacked_commit)
+[1;32mINFO    [0m │        │  ┝━ ｉ [info]: total_trace_cells = 105_873_292 (excluding preprocessed)
+[1;32mINFO    [0m │        │  ┝━ ｉ [info]: preprocessed_trace_cells = 0
+[1;32mINFO    [0m │        │  ┕━ ｉ [info]: main_trace_cells = 105_873_292
+[1;32mINFO    [0m │        ┝━ prover.rap_constraints [ 229ms | 0.00% / 4.02% ] phase: "prover"
+[1;32mINFO    [0m │        │  ┝━ prove_zerocheck_and_logup_gpu [ 229ms | 0.00% / 4.02% ]
+[1;32mINFO    [0m │        │  │  ┝━ prover.rap_constraints.logup_gkr [ 77.2ms | 0.01% / 1.36% ] phase: "prover"
+[1;32mINFO    [0m │        │  │  │  ┝━ ｉ [info]:  | n_global: 22 | n_logup: 22
+[1;32mINFO    [0m │        │  │  │  ┝━ prover.rap_constraints.logup_gkr.input_evals [ 729µs | 0.01% ]
+[1;32mINFO    [0m │        │  │  │  ┕━ fractional_sumcheck_gpu [ 76.2ms | 1.34% ]
+[1;32mINFO    [0m │        │  │  │     ┝━ ｉ [info]: GPU mem: used=+1.4 GiB, current=2.0 GiB, peak=2.1 GiB, in pool=4.6 GiB (prover.logup_zerocheck_prover:fractional_sumcheck_gkr: after building segment tree)
+[1;32mINFO    [0m │        │  │  │     ┕━ ｉ [info]: GPU mem: used=+1.5 GiB, current=2.2 GiB, peak=2.2 GiB, in pool=4.6 GiB (prover.logup_zerocheck_prover:after_fractional_sumcheck_gkr)
+[1;32mINFO    [0m │        │  │  ┝━ prover.rap_constraints.round0 [ 108ms | 0.01% / 1.91% ] phase: "prover"
+[1;32mINFO    [0m │        │  │  │  ┝━ prover.rap_constraints.ple_round0 [ 107ms | 1.88% ]
+[1;32mINFO    [0m │        │  │  │  ┕━ s'_0 -> s_0 cpu interpolations [ 755µs | 0.01% ]
+[1;32mINFO    [0m │        │  │  ┕━ prover.rap_constraints.mle_rounds [ 43.0ms | 0.32% / 0.76% ] phase: "prover"
+[1;32mINFO    [0m │        │  │     ┝━ LogupZerocheck::sumcheck_polys_batch_eval [ 8.06ms | 0.14% ] round: 1
+[1;32mINFO    [0m │        │  │     ┝━ LogupZerocheck::sumcheck_polys_batch_eval [ 4.72ms | 0.08% ] round: 2
+[1;32mINFO    [0m │        │  │     ┝━ LogupZerocheck::sumcheck_polys_batch_eval [ 3.03ms | 0.05% ] round: 3
+[1;32mINFO    [0m │        │  │     ┝━ LogupZerocheck::sumcheck_polys_batch_eval [ 2.06ms | 0.04% ] round: 4
+[1;32mINFO    [0m │        │  │     ┝━ LogupZerocheck::sumcheck_polys_batch_eval [ 1.52ms | 0.03% ] round: 5
+[1;32mINFO    [0m │        │  │     ┝━ LogupZerocheck::sumcheck_polys_batch_eval [ 1000µs | 0.02% ] round: 6
+[1;32mINFO    [0m │        │  │     ┝━ LogupZerocheck::sumcheck_polys_batch_eval [ 706µs | 0.01% ] round: 7
+[1;32mINFO    [0m │        │  │     ┝━ LogupZerocheck::sumcheck_polys_batch_eval [ 612µs | 0.01% ] round: 8
+[1;32mINFO    [0m │        │  │     ┝━ LogupZerocheck::sumcheck_polys_batch_eval [ 645µs | 0.01% ] round: 9
+[1;32mINFO    [0m │        │  │     ┝━ LogupZerocheck::sumcheck_polys_batch_eval [ 601µs | 0.01% ] round: 10
+[1;32mINFO    [0m │        │  │     ┝━ LogupZerocheck::sumcheck_polys_batch_eval [ 532µs | 0.01% ] round: 11
+[1;32mINFO    [0m │        │  │     ┝━ LogupZerocheck::sumcheck_polys_batch_eval [ 425µs | 0.01% ] round: 12
+[1;32mINFO    [0m │        │  │     ┝━ LogupZerocheck::sumcheck_polys_batch_eval [ 371µs | 0.01% ] round: 13
+[1;32mINFO    [0m │        │  │     ┝━ LogupZerocheck::sumcheck_polys_batch_eval [ 312µs | 0.01% ] round: 14
+[1;32mINFO    [0m │        │  │     ┝━ LogupZerocheck::sumcheck_polys_batch_eval [ 280µs | 0.00% ] round: 15
+[1;32mINFO    [0m │        │  │     ┕━ ｉ [info]: GPU mem: used=+0 B, current=688.6 MiB, peak=1.0 GiB, in pool=4.6 GiB (prover.logup_zerocheck_prover)
+[1;32mINFO    [0m │        │  ┕━ ｉ [info]: GPU mem: used=+72 B, current=688.6 MiB, peak=1.0 GiB, in pool=4.6 GiB (prover.rap_constraints)
+[1;32mINFO    [0m │        ┕━ prover.openings [ 131ms | 0.00% / 2.30% ] phase: "prover"
+[1;32mINFO    [0m │           ┝━ prover.openings.stacked_reduction [ 22.5ms | 0.00% / 0.40% ] phase: "prover"
+[1;32mINFO    [0m │           │  ┝━ prover.openings.stacked_reduction.round0 [ 6.33ms | 0.11% ] phase: "prover"
+[1;32mINFO    [0m │           │  │  ┕━ ｉ [info]: GPU mem: used=+63.5 MiB, current=752.1 MiB, peak=758.1 MiB, in pool=4.6 GiB (prover.stacked_reduction_new:stacked_reduction_sumcheck round 0)
+[1;32mINFO    [0m │           │  ┝━ prover.openings.stacked_reduction.mle_rounds [ 16.2ms | 0.28% ] phase: "prover"
+[1;32mINFO    [0m │           │  ┕━ ｉ [info]: GPU mem: used=+0 B, current=688.6 MiB, peak=945.1 MiB, in pool=4.6 GiB (prover.stacked_reduction_new)
+[1;32mINFO    [0m │           ┝━ prover.openings.whir [ 108ms | 0.88% / 1.91% ] phase: "prover"
+[1;32mINFO    [0m │           │  ┝━ ｉ [info]: GPU mem: used=+512.0 MiB, current=1.2 GiB, peak=1.2 GiB, in pool=4.6 GiB (prover.prove_whir_opening:before_whir_rounds)
+[1;32mINFO    [0m │           │  ┝━ merkle_tree [ 31.3ms | 0.55% ]
+[1;32mINFO    [0m │           │  │  ┕━ ｉ [info]: GPU mem: used=+64.0 MiB, current=1.0 GiB, peak=1.4 GiB, in pool=4.6 GiB (prover.merkle_tree)
+[1;32mINFO    [0m │           │  ┝━ rs_code_matrix [ 700µs | 0.01% ]
+[1;32mINFO    [0m │           │  │  ┕━ ｉ [info]: GPU mem: used=+896.0 MiB, current=1.9 GiB, peak=1.9 GiB, in pool=4.6 GiB (prover.rs_code_matrix)
+[1;32mINFO    [0m │           │  ┝━ rs_code_matrix [ 58.2µs | 0.00% ]
+[1;32mINFO    [0m │           │  │  ┕━ ｉ [info]: GPU mem: used=+128.0 MiB, current=1.6 GiB, peak=1.6 GiB, in pool=4.6 GiB (prover.rs_code_matrix)
+[1;32mINFO    [0m │           │  ┝━ batch_open_rows [ 149µs | 0.00% / 0.00% ]
+[1;32mINFO    [0m │           │  │  ┝━ opened_rows_d2h [ 37.9µs | 0.00% ]
+[1;32mINFO    [0m │           │  │  ┕━ opened_rows_d2h [ 21.1µs | 0.00% ]
+[1;32mINFO    [0m │           │  ┝━ ｉ [info]: GPU mem: used=+855.1 MiB, current=1.5 GiB, peak=1.6 GiB, in pool=4.6 GiB (prover.prove_whir_opening:after_initial_whir_round)
+[1;32mINFO    [0m │           │  ┝━ merkle_tree [ 17.2ms | 0.30% ]
+[1;32mINFO    [0m │           │  │  ┕━ ｉ [info]: GPU mem: used=+32.0 MiB, current=634.7 MiB, peak=1.6 GiB, in pool=4.6 GiB (prover.merkle_tree)
+[1;32mINFO    [0m │           │  ┝━ batch_open_rows [ 52.1µs | 0.00% / 0.00% ]
+[1;32mINFO    [0m │           │  │  ┕━ opened_rows_d2h [ 21.0µs | 0.00% ]
+[1;32mINFO    [0m │           │  ┝━ merkle_tree [ 8.68ms | 0.15% ]
+[1;32mINFO    [0m │           │  │  ┕━ ｉ [info]: GPU mem: used=+16.0 MiB, current=391.9 MiB, peak=1.6 GiB, in pool=4.6 GiB (prover.merkle_tree)
+[1;32mINFO    [0m │           │  ┝━ batch_open_rows [ 51.1µs | 0.00% / 0.00% ]
+[1;32mINFO    [0m │           │  │  ┕━ opened_rows_d2h [ 21.3µs | 0.00% ]
+[1;32mINFO    [0m │           │  ┝━ batch_open_rows [ 51.7µs | 0.00% / 0.00% ]
+[1;32mINFO    [0m │           │  │  ┕━ opened_rows_d2h [ 21.4µs | 0.00% ]
+[1;32mINFO    [0m │           │  ┕━ ｉ [info]: GPU mem: used=-537.9 MiB, current=150.7 MiB, peak=1.6 GiB, in pool=4.6 GiB (prover.prove_whir_opening)
+[1;32mINFO    [0m │           ┕━ ｉ [info]: GPU mem: used=-537.9 MiB, current=150.7 MiB, peak=150.7 MiB, in pool=4.6 GiB (prover.openings)
+[1;32mINFO    [0m ┝━ prove_segment [ 429ms | 0.00% / 7.54% ] segment: 3
+[1;32mINFO    [0m │  ┕━ total_proof [ 429ms | 0.00% / 7.54% ]
+[1;32mINFO    [0m │     ┝━ vm.transport_init_memory [ 44.6ms | 0.00% / 0.78% ]
+[1;32mINFO    [0m │     │  ┕━ set_initial_memory [ 44.6ms | 0.78% ]
+[1;32mINFO    [0m │     │     ┕━ ｉ [info]: GPU mem: used=+4.5 GiB, current=4.6 GiB, peak=4.6 GiB, in pool=4.6 GiB (set initial memory)
+[1;32mINFO    [0m │     ┝━ execute_preflight [ 3.73ms | 0.06% / 0.07% ]
+[1;32mINFO    [0m │     │  ┝━ ｉ [info]: instructions_executed=1060
+[1;32mINFO    [0m │     │  ┕━ memory_finalize [ 237µs | 0.00% ]
+[1;32mINFO    [0m │     ┝━ trace_gen [ 149ms | 0.05% / 2.61% ]
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 20.0µs | 0.00% / 0.00% ] air: "VmAirWrapper<Rv32MultAdapterAir, MultiplicationCoreAir<4, 8>"
+[1;32mINFO    [0m │     │  │  ┕━ trace_gen.h2d_records [ 6.88µs | 0.00% ]
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 12.1µs | 0.00% ] air: "KeccakfOpAir"
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 12.6µs | 0.00% ] air: "XorinVmAir"
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 14.2µs | 0.00% / 0.00% ] air: "VmAirWrapper<Rv32RdWriteAdapterAir, Rv32AuipcCoreAir>"
+[1;32mINFO    [0m │     │  │  ┕━ trace_gen.h2d_records [ 4.44µs | 0.00% ]
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 14.0µs | 0.00% / 0.00% ] air: "VmAirWrapper<Rv32JalrAdapterAir, Rv32JalrCoreAir>"
+[1;32mINFO    [0m │     │  │  ┕━ trace_gen.h2d_records [ 4.54µs | 0.00% ]
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 14.2µs | 0.00% / 0.00% ] air: "VmAirWrapper<Rv32CondRdWriteAdapterAir, Rv32JalLuiCoreAir>"
+[1;32mINFO    [0m │     │  │  ┕━ trace_gen.h2d_records [ 4.30µs | 0.00% ]
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 14.6µs | 0.00% / 0.00% ] air: "VmAirWrapper<Rv32BranchAdapterAir, BranchLessThanCoreAir<4, 8>"
+[1;32mINFO    [0m │     │  │  ┕━ trace_gen.h2d_records [ 4.76µs | 0.00% ]
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 14.0µs | 0.00% / 0.00% ] air: "VmAirWrapper<Rv32BranchAdapterAir, BranchEqualCoreAir<4>"
+[1;32mINFO    [0m │     │  │  ┕━ trace_gen.h2d_records [ 4.47µs | 0.00% ]
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 14.3µs | 0.00% / 0.00% ] air: "VmAirWrapper<Rv32LoadStoreAdapterAir, LoadSignExtendCoreAir<4, 8>"
+[1;32mINFO    [0m │     │  │  ┕━ trace_gen.h2d_records [ 4.35µs | 0.00% ]
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 18.7µs | 0.00% / 0.00% ] air: "VmAirWrapper<Rv32LoadStoreAdapterAir, LoadStoreCoreAir<4>"
+[1;32mINFO    [0m │     │  │  ┕━ trace_gen.h2d_records [ 7.32µs | 0.00% ]
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 14.4µs | 0.00% / 0.00% ] air: "VmAirWrapper<Rv32BaseAluAdapterAir, ShiftCoreAir<4, 8>"
+[1;32mINFO    [0m │     │  │  ┕━ trace_gen.h2d_records [ 4.58µs | 0.00% ]
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 14.0µs | 0.00% / 0.00% ] air: "VmAirWrapper<Rv32BaseAluAdapterAir, LessThanCoreAir<4, 8>"
+[1;32mINFO    [0m │     │  │  ┕━ trace_gen.h2d_records [ 4.63µs | 0.00% ]
+[1;32mINFO    [0m │     │  ┝━ single_trace_gen [ 16.6µs | 0.00% / 0.00% ] air: "VmAirWrapper<Rv32BaseAluAdapterAir, BaseAluCoreAir<4, 8>"
+[1;32mINFO    [0m │     │  │  ┕━ trace_gen.h2d_records [ 6.29µs | 0.00% ]
+[1;32mINFO    [0m │     │  ┕━ system_trace_gen [ 145ms | 2.52% / 2.56% ]
+[1;32mINFO    [0m │     │     ┕━ generate_proving_ctxs [ 1.93ms | 0.03% ]
+[1;32mINFO    [0m │     │        ┝━ ｉ [info]: GPU mem: used=-1.7 MiB, current=4.6 GiB, peak=4.6 GiB, in pool=4.6 GiB (generate mem proving ctxs:merkle update)
+[1;32mINFO    [0m │     │        ┝━ ｉ [info]: GPU mem: used=-1.6 MiB, current=4.6 GiB, peak=4.6 GiB, in pool=4.6 GiB (generate mem proving ctxs:boundary tracegen)
+[1;32mINFO    [0m │     │        ┝━ ｉ [info]: GPU mem: used=-1.6 MiB, current=4.6 GiB, peak=4.6 GiB, in pool=4.6 GiB (generate mem proving ctxs:dropping merkle tree)
+[1;32mINFO    [0m │     │        ┕━ ｉ [info]: GPU mem: used=-4.5 GiB, current=150.1 MiB, peak=4.6 GiB, in pool=4.6 GiB (generate mem proving ctxs)
+[1;32mINFO    [0m │     ┕━ stark_prove_excluding_trace [ 232ms | 0.00% / 4.08% ] phase: "prover"
+[1;32mINFO    [0m │        ┝━ ｉ [info]:  | num_airs_present: 22
+[1;32mINFO    [0m │        ┝━ prover.main_trace_commit [ 59.9ms | 0.00% / 1.05% ] phase: "prover"
+[1;32mINFO    [0m │        │  ┝━ prover.commit [ 59.8ms | 0.00% / 1.05% ] phase: "prover"
+[1;32mINFO    [0m │        │  │  ┕━ stacked_commit [ 59.8ms | 0.00% / 1.05% ]
+[1;32mINFO    [0m │        │  │     ┝━ ｉ [info]: GPU mem: used=+0 B, current=167.1 MiB, peak=4.6 GiB, in pool=4.6 GiB (prover.stacked_commit:before stacked_commit)
+[1;32mINFO    [0m │        │  │     ┝━ ｉ [info]: stacked_matrix_dimensions | height: 16777216 | width: 1
+[1;32mINFO    [0m │        │  │     ┝━ rs_code_matrix [ 3.76ms | 0.07% ]
+[1;32mINFO    [0m │        │  │     │  ┕━ ｉ [info]: GPU mem: used=+128.0 MiB, current=295.1 MiB, peak=295.1 MiB, in pool=4.6 GiB (prover.rs_code_matrix)
+[1;32mINFO    [0m │        │  │     ┝━ merkle_tree [ 56.0ms | 0.98% ]
+[1;32mINFO    [0m │        │  │     │  ┕━ ｉ [info]: GPU mem: used=-32 B, current=295.1 MiB, peak=359.1 MiB, in pool=4.6 GiB (prover.merkle_tree)
+[1;32mINFO    [0m │        │  │     ┕━ ｉ [info]: GPU mem: used=+128.0 MiB, current=295.1 MiB, peak=359.1 MiB, in pool=4.6 GiB (prover.stacked_commit)
+[1;32mINFO    [0m │        │  ┝━ ｉ [info]: total_trace_cells = 6_738_638 (excluding preprocessed)
+[1;32mINFO    [0m │        │  ┝━ ｉ [info]: preprocessed_trace_cells = 0
+[1;32mINFO    [0m │        │  ┕━ ｉ [info]: main_trace_cells = 6_738_638
+[1;32mINFO    [0m │        ┝━ prover.rap_constraints [ 72.8ms | 0.00% / 1.28% ] phase: "prover"
+[1;32mINFO    [0m │        │  ┝━ prove_zerocheck_and_logup_gpu [ 72.8ms | 0.00% / 1.28% ]
+[1;32mINFO    [0m │        │  │  ┝━ prover.rap_constraints.logup_gkr [ 13.8ms | 0.01% / 0.24% ] phase: "prover"
+[1;32mINFO    [0m │        │  │  │  ┝━ ｉ [info]:  | n_global: 17 | n_logup: 17
+[1;32mINFO    [0m │        │  │  │  ┝━ prover.rap_constraints.logup_gkr.input_evals [ 204µs | 0.00% ]
+[1;32mINFO    [0m │        │  │  │  ┕━ fractional_sumcheck_gpu [ 13.1ms | 0.23% ]
+[1;32mINFO    [0m │        │  │  │     ┝━ ｉ [info]: GPU mem: used=+38.0 MiB, current=333.1 MiB, peak=346.2 MiB, in pool=4.6 GiB (prover.logup_zerocheck_prover:fractional_sumcheck_gkr: after building segment tree)
+[1;32mINFO    [0m │        │  │  │     ┕━ ｉ [info]: GPU mem: used=+166.1 MiB, current=461.2 MiB, peak=461.3 MiB, in pool=4.6 GiB (prover.logup_zerocheck_prover:after_fractional_sumcheck_gkr)
+[1;32mINFO    [0m │        │  │  ┝━ prover.rap_constraints.round0 [ 46.2ms | 0.00% / 0.81% ] phase: "prover"
+[1;32mINFO    [0m │        │  │  │  ┝━ prover.rap_constraints.ple_round0 [ 45.5ms | 0.80% ]
+[1;32mINFO    [0m │        │  │  │  ┕━ s'_0 -> s_0 cpu interpolations [ 422µs | 0.01% ]
+[1;32mINFO    [0m │        │  │  ┕━ prover.rap_constraints.mle_rounds [ 12.8ms | 0.15% / 0.23% ] phase: "prover"
+[1;32mINFO    [0m │        │  │     ┝━ LogupZerocheck::sumcheck_polys_batch_eval [ 807µs | 0.01% ] round: 1
+[1;32mINFO    [0m │        │  │     ┝━ LogupZerocheck::sumcheck_polys_batch_eval [ 638µs | 0.01% ] round: 2
+[1;32mINFO    [0m │        │  │     ┝━ LogupZerocheck::sumcheck_polys_batch_eval [ 495µs | 0.01% ] round: 3
+[1;32mINFO    [0m │        │  │     ┝━ LogupZerocheck::sumcheck_polys_batch_eval [ 387µs | 0.01% ] round: 4
+[1;32mINFO    [0m │        │  │     ┝━ LogupZerocheck::sumcheck_polys_batch_eval [ 371µs | 0.01% ] round: 5
+[1;32mINFO    [0m │        │  │     ┝━ LogupZerocheck::sumcheck_polys_batch_eval [ 323µs | 0.01% ] round: 6
+[1;32mINFO    [0m │        │  │     ┝━ LogupZerocheck::sumcheck_polys_batch_eval [ 182µs | 0.00% ] round: 7
+[1;32mINFO    [0m │        │  │     ┝━ LogupZerocheck::sumcheck_polys_batch_eval [ 169µs | 0.00% ] round: 8
+[1;32mINFO    [0m │        │  │     ┝━ LogupZerocheck::sumcheck_polys_batch_eval [ 150µs | 0.00% ] round: 9
+[1;32mINFO    [0m │        │  │     ┝━ LogupZerocheck::sumcheck_polys_batch_eval [ 152µs | 0.00% ] round: 10
+[1;32mINFO    [0m │        │  │     ┝━ LogupZerocheck::sumcheck_polys_batch_eval [ 146µs | 0.00% ] round: 11
+[1;32mINFO    [0m │        │  │     ┝━ LogupZerocheck::sumcheck_polys_batch_eval [ 143µs | 0.00% ] round: 12
+[1;32mINFO    [0m │        │  │     ┝━ LogupZerocheck::sumcheck_polys_batch_eval [ 211µs | 0.00% ] round: 13
+[1;32mINFO    [0m │        │  │     ┝━ LogupZerocheck::sumcheck_polys_batch_eval [ 127µs | 0.00% ] round: 14
+[1;32mINFO    [0m │        │  │     ┝━ LogupZerocheck::sumcheck_polys_batch_eval [ 195µs | 0.00% ] round: 15
+[1;32mINFO    [0m │        │  │     ┕━ ｉ [info]: GPU mem: used=+0 B, current=295.1 MiB, peak=343.5 MiB, in pool=4.6 GiB (prover.logup_zerocheck_prover)
+[1;32mINFO    [0m │        │  ┕━ ｉ [info]: GPU mem: used=+72 B, current=295.1 MiB, peak=343.5 MiB, in pool=4.6 GiB (prover.rap_constraints)
+[1;32mINFO    [0m │        ┕━ prover.openings [ 99.2ms | 0.00% / 1.74% ] phase: "prover"
+[1;32mINFO    [0m │           ┝━ prover.openings.stacked_reduction [ 10.8ms | 0.00% / 0.19% ] phase: "prover"
+[1;32mINFO    [0m │           │  ┝━ prover.openings.stacked_reduction.round0 [ 1.12ms | 0.02% ] phase: "prover"
+[1;32mINFO    [0m │           │  │  ┕━ ｉ [info]: GPU mem: used=+9.3 MiB, current=304.4 MiB, peak=310.4 MiB, in pool=4.6 GiB (prover.stacked_reduction_new:stacked_reduction_sumcheck round 0)
+[1;32mINFO    [0m │           │  ┝━ prover.openings.stacked_reduction.mle_rounds [ 9.65ms | 0.17% ] phase: "prover"
+[1;32mINFO    [0m │           │  ┕━ ｉ [info]: GPU mem: used=+0 B, current=295.1 MiB, peak=353.4 MiB, in pool=4.6 GiB (prover.stacked_reduction_new)
+[1;32mINFO    [0m │           ┝━ prover.openings.whir [ 88.4ms | 0.53% / 1.55% ] phase: "prover"
+[1;32mINFO    [0m │           │  ┝━ ｉ [info]: GPU mem: used=+512.0 MiB, current=807.1 MiB, peak=807.1 MiB, in pool=4.6 GiB (prover.prove_whir_opening:before_whir_rounds)
+[1;32mINFO    [0m │           │  ┝━ merkle_tree [ 30.3ms | 0.53% ]
+[1;32mINFO    [0m │           │  │  ┕━ ｉ [info]: GPU mem: used=+64.0 MiB, current=664.1 MiB, peak=1.0 GiB, in pool=4.6 GiB (prover.merkle_tree)
+[1;32mINFO    [0m │           │  ┝━ rs_code_matrix [ 3.73ms | 0.07% ]
+[1;32mINFO    [0m │           │  │  ┕━ ｉ [info]: GPU mem: used=+128.0 MiB, current=792.1 MiB, peak=792.1 MiB, in pool=4.6 GiB (prover.rs_code_matrix)
+[1;32mINFO    [0m │           │  ┝━ rs_code_matrix [ 71.3µs | 0.00% ]
+[1;32mINFO    [0m │           │  │  ┕━ ｉ [info]: GPU mem: used=+128.0 MiB, current=901.9 MiB, peak=901.9 MiB, in pool=4.6 GiB (prover.rs_code_matrix)
+[1;32mINFO    [0m │           │  ┝━ batch_open_rows [ 93.9µs | 0.00% / 0.00% ]
+[1;32mINFO    [0m │           │  │  ┝━ opened_rows_d2h [ 18.8µs | 0.00% ]
+[1;32mINFO    [0m │           │  │  ┕━ opened_rows_d2h [ 15.8µs | 0.00% ]
+[1;32mINFO    [0m │           │  ┝━ ｉ [info]: GPU mem: used=+478.8 MiB, current=773.9 MiB, peak=902.2 MiB, in pool=4.6 GiB (prover.prove_whir_opening:after_initial_whir_round)
+[1;32mINFO    [0m │           │  ┝━ merkle_tree [ 15.8ms | 0.28% ]
+[1;32mINFO    [0m │           │  │  ┕━ ｉ [info]: GPU mem: used=+32.0 MiB, current=632.9 MiB, peak=902.2 MiB, in pool=4.6 GiB (prover.merkle_tree)
+[1;32mINFO    [0m │           │  ┝━ batch_open_rows [ 44.7µs | 0.00% / 0.00% ]
+[1;32mINFO    [0m │           │  │  ┕━ opened_rows_d2h [ 18.2µs | 0.00% ]
+[1;32mINFO    [0m │           │  ┝━ merkle_tree [ 8.24ms | 0.14% ]
+[1;32mINFO    [0m │           │  │  ┕━ ｉ [info]: GPU mem: used=+16.0 MiB, current=390.1 MiB, peak=902.2 MiB, in pool=4.6 GiB (prover.merkle_tree)
+[1;32mINFO    [0m │           │  ┝━ batch_open_rows [ 40.7µs | 0.00% / 0.00% ]
+[1;32mINFO    [0m │           │  │  ┕━ opened_rows_d2h [ 17.2µs | 0.00% ]
+[1;32mINFO    [0m │           │  ┝━ batch_open_rows [ 42.9µs | 0.00% / 0.00% ]
+[1;32mINFO    [0m │           │  │  ┕━ opened_rows_d2h [ 18.9µs | 0.00% ]
+[1;32mINFO    [0m │           │  ┕━ ｉ [info]: GPU mem: used=-146.2 MiB, current=148.9 MiB, peak=902.2 MiB, in pool=4.6 GiB (prover.prove_whir_opening)
+[1;32mINFO    [0m │           ┕━ ｉ [info]: GPU mem: used=-146.2 MiB, current=148.9 MiB, peak=148.9 MiB, in pool=4.6 GiB (prover.openings)
+[1;32mINFO    [0m ┕━ compute_user_public_values_proof [ 51.4µs | 0.00% ]
+App proof completed! Writing App proof to /root/results/gpu-n128/ecdsa/app.proof

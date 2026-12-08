@@ -1,0 +1,18 @@
+{
+  "native_proof": "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/results/formal-v2/native/proofs/21b361f9c2fe5b3e50a5cd15b538eb560a531899bcae1c4aa71260debf3cb9e5.proof",
+  "native_proof_sha256": "21b361f9c2fe5b3e50a5cd15b538eb560a531899bcae1c4aa71260debf3cb9e5",
+  "cases_sha256": "b3e150cde1621cf232153f08ed03f92d20079ed87a3e8169d29acda6ff0936a5",
+  "input_sha256": {
+    "ecdsa": "a690af0eda6fed00c5753a4d682050180195cda7313d886c9694e8efffaaf480",
+    "direct": "769e1ecaa7484748d305a5dbf81d8fb474d6fa916ee64d20a571775eaa4ed3ac",
+    "aggregate-software": "64ea8d0d69fbefa182b93c00d5bb9c048f323b3e2eac42e10f97cdc2f6f5576a",
+    "aggregate-native": "61c16c248f5e5a74d8c8dd6dc456fc1e89a3a75f6957c862a0e93550df5e108c"
+  },
+  "expected_outputs": {
+    "ecdsa": "0298ac763ba3dbd2e0c741b081f4e02710b0682983caa8ab79ab224ca3905fa7",
+    "direct": "1e2fdbe9b3d0086a60f9a93157ae78720577bfc127cdf65c3d543bbcdaeb3526",
+    "aggregate-software": "1e2fdbe9b3d0086a60f9a93157ae78720577bfc127cdf65c3d543bbcdaeb3526",
+    "aggregate-native": "1e2fdbe9b3d0086a60f9a93157ae78720577bfc127cdf65c3d543bbcdaeb3526"
+  },
+  "proof_repeat_index": 1
+}

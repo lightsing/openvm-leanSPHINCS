@@ -1,0 +1,17 @@
+{
+  "started_at_utc": "2026-12-08T08:44:34.028614+00:00",
+  "orchestrator": "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/results/resume-native.py",
+  "orchestrator_sha256": "1ad564acb688faecc66041b06c8eff78edbdececbe7b6c0d1d00a4bf12a9d0a4",
+  "freeze": "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/results/freeze-v2/frozen.json",
+  "freeze_sha256": "7d0a56c8a2a84f22e886767e8a6413b9141d39fd329d79f2ea0b6b92232470fd",
+  "frozen_harness_sha256": "b6c25ff3233d0f6578fb85717472918137145136bd49c03310c5e5e8aebd98ee",
+  "fresh_input_references_sha256": "449fae906036baaea2aa17f2d2d3fb681a6bf4a2d5736a48eac984532136b074",
+  "cancel_receipt_sha256": "ec6c4d13b6d4958d5e72cf55aa6b40bc6433fb1a00c259e31c135bc380323e4e",
+  "action": "native outer prove + CLI verify + bound SDK verify only",
+  "reused_guest_samples": 48,
+  "reused_completed_outer": [
+    "ecdsa",
+    "direct"
+  ],
+  "all_four_outer_completed": false
+}

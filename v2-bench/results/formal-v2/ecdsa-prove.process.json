@@ -1,0 +1,74 @@
+{
+  "command": [
+    "/Users/hhq/workspace/openvm-leanSPHINCS/target/openvm-v2-cli/bin/cargo-openvm",
+    "openvm",
+    "prove",
+    "app",
+    "--manifest-path",
+    "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/guest/Cargo.toml",
+    "--target-dir",
+    "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/target",
+    "--app-pk",
+    "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/openvm/app.pk",
+    "--exe",
+    "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/target/openvm/release/v2-comparison-guest.vmexe",
+    "--config",
+    "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/openvm.toml",
+    "--input",
+    "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/results/formal-v2/inputs128/ecdsa.json",
+    "--segment-max-memory",
+    "2147483648",
+    "--proof",
+    "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/results/formal-v2/ecdsa.app.proof"
+  ],
+  "cwd": "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench",
+  "log": "/Users/hhq/workspace/openvm-leanSPHINCS/v2-bench/results/formal-v2/ecdsa-prove.log",
+  "exit_code": 0,
+  "process_wall_s": 70.45562754105777,
+  "process_user_cpu_s": 346.11974,
+  "process_system_cpu_s": 9.053942,
+  "process_max_rss_bytes": 11419697152,
+  "log_sha256": "9055c200aa69393919e249f5063f7be0b2f92cfaa9277bb5640a0bafd565c6c1",
+  "resource_source": "wait4 for this independent child process; Darwin bytes, Linux KiB converted",
+  "environment": {
+    "RAYON_NUM_THREADS": "6",
+    "OPENVM_RUST_TOOLCHAIN": "nightly-2026-01-18",
+    "RUSTFLAGS": null,
+    "RUST_LOG": "info",
+    "NO_COLOR": "1",
+    "CARGO_TERM_COLOR": "never"
+  },
+  "reported_internal_spans": [
+    {
+      "span": "app_prove",
+      "seconds": 66.1
+    },
+    {
+      "span": "execute_metered",
+      "seconds": 0.115
+    },
+    {
+      "span": "prove_segment",
+      "seconds": 16.3
+    },
+    {
+      "span": "prove_segment",
+      "seconds": 13.3
+    },
+    {
+      "span": "prove_segment",
+      "seconds": 13.3
+    },
+    {
+      "span": "prove_segment",
+      "seconds": 13.2
+    },
+    {
+      "span": "prove_segment",
+      "seconds": 9.77
+    }
+  ],
+  "instructions": null,
+  "cells": null,
+  "segments_reported": null
+}

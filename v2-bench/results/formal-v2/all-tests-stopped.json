@@ -1,0 +1,24 @@
+{
+  "status": "all_task_tests_stopped_by_user",
+  "user_request": "停掉所有的测试",
+  "recorded_utc": "2026-12-08T09:06:25.267764+00:00",
+  "native_outer_status": "user_cancelled_incomplete",
+  "native_observed_elapsed_lower_bound_s": 1274,
+  "native_observed_ps_etime": "21:14",
+  "native_elapsed_is_not_completed_prove_time": true,
+  "native_parent_exit_code": 143,
+  "native_prover_pid": 41590,
+  "native_parent_pid": 41558,
+  "native_partial_log_sha256": "bf94eedf52d1ac4509220171d2c98975b5dbf893ee568af7b563d1512593ca22",
+  "verified_outer_modes": [
+    "ecdsa",
+    "direct"
+  ],
+  "cancelled_outer_modes": [
+    "aggregate-software",
+    "aggregate-native"
+  ],
+  "all_four_outer_completed": false,
+  "completed_guest_samples_preserved": 48,
+  "no_further_testing_requested": true
+}

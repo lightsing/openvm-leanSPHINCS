@@ -1,0 +1,40 @@
+{
+  "command": [
+    "/root/build-inspector/release/v2-sdk-inspector",
+    "freeze",
+    "/root/openvm-leanSPHINCS/v2-bench/openvm/app.pk",
+    "/root/openvm-leanSPHINCS/v2-bench/openvm/app.vk",
+    "/root/openvm-leanSPHINCS/v2-bench/target/openvm/release/v2-comparison-guest.vmexe",
+    "/root/results/gpu-n128/expected-exe.json"
+  ],
+  "cwd": "/root/openvm-leanSPHINCS/v2-bench",
+  "started_utc": "2026-12-08T09:34:24.488656+00:00",
+  "ended_utc": "2026-12-08T09:34:46.412402+00:00",
+  "exit_code": 0,
+  "process_wall_s": 21.923730463720858,
+  "environment": {
+    "RAYON_NUM_THREADS": "6",
+    "CUDA_VISIBLE_DEVICES": "GPU-07dc20d6-c50e-dd75-7193-0d86dda98445",
+    "CUDA_DEVICE_ORDER": "PCI_BUS_ID",
+    "CUDA_MODULE_LOADING": null,
+    "CUDA_LAUNCH_BLOCKING": null,
+    "OPENVM_RUST_TOOLCHAIN": "nightly-2026-01-18",
+    "RUST_LOG": "info",
+    "RUSTFLAGS": null,
+    "NO_COLOR": "1",
+    "CARGO_TERM_COLOR": "never"
+  },
+  "process_user_cpu_s": 111.314242,
+  "process_system_cpu_s": 1.7110189999999998,
+  "process_max_rss_bytes": 2053844992,
+  "resource_source": "wait4 for this child; Linux KiB converted to bytes",
+  "error": null,
+  "log": {
+    "path": "/root/results/gpu-n128/expected-exe.log",
+    "sha256": "8f1f7dbd8f3628082c57560f4de5053af66bf19690f3c9f8871017a6c41f6ebe",
+    "bytes": 211
+  },
+  "spans": [],
+  "app_prove_s": null,
+  "segments_reported": null
+}

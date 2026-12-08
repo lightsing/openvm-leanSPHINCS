@@ -1,0 +1,3 @@
+069b4edc10df3531f34dc052a414e852371a8ed81d64c26db3f562c464667064  /root/openvm-cli/bin/cargo-openvm
+ce4bbcd9b2dcf497547bbcdd5abc7f09399f0e94dd9cb7885e4df1309e3dee18  /root/build-inspector/release/v2-sdk-inspector
+b4f79bbeeb4a76dc14d42c9ddc0678bad0a74ccfda1ea98fd82eb4fc03206fbe  /root/build-native/release/native
